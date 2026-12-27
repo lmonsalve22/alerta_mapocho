@@ -1,0 +1,3927 @@
+{
+ "fuente": "Copernicus Sentinel-2 L2A, vía Earth Search (Element 84) en AWS",
+ "min_pixeles": 10,
+ "hasta": "2027-03-31",
+ "tramos": [
+  {
+   "id": "san-francisco",
+   "nombre": "Río San Francisco",
+   "medible": false,
+   "control": false
+  },
+  {
+   "id": "lo-barnechea",
+   "nombre": "Mapocho en Lo Barnechea",
+   "medible": true,
+   "control": false
+  },
+  {
+   "id": "centro",
+   "nombre": "Mapocho centro",
+   "medible": true,
+   "control": false
+  },
+  {
+   "id": "aguas-abajo",
+   "nombre": "Mapocho aguas abajo hasta el Maipo",
+   "medible": true,
+   "control": false
+  },
+  {
+   "id": "control-maipo",
+   "nombre": "Maipo antes de recibir al Mapocho (control)",
+   "medible": true,
+   "control": true
+  }
+ ],
+ "cajas": {
+  "aguas-abajo": [
+   -71.033706,
+   -33.726768,
+   -70.771306,
+   -33.399634
+  ],
+  "control-maipo": [
+   -71.038445,
+   -33.817041,
+   -70.689043,
+   -33.649738
+  ],
+  "centro": [
+   -70.793617,
+   -33.446714,
+   -70.50675,
+   -33.355814
+  ],
+  "lo-barnechea": [
+   -70.528627,
+   -33.383184,
+   -70.386194,
+   -33.352399
+  ],
+  "san-francisco": [
+   -70.408757,
+   -33.383949,
+   -70.2805,
+   -33.203905
+  ],
+  "general": [
+   -71.038445,
+   -33.821909,
+   -70.2805,
+   -33.195385
+  ]
+ },
+ "fechas": [
+  {
+   "fecha": "2023-10-02",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20231002_0_L2A",
+    "S2A_19HCD_20231002_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-10-05",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20231005_0_L2A",
+    "S2A_19HCC_20231005_1_L2A",
+    "S2A_19HCD_20231005_0_L2A",
+    "S2A_19HCD_20231005_1_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20231005_0_L2A",
+     "hora": "2023-10-05T14:52:20.244000Z",
+     "nubes": 4.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20231005_0_L2A"
+    },
+    {
+     "id": "S2A_19HCC_20231005_1_L2A",
+     "hora": "2023-10-05T14:52:20.512000Z",
+     "nubes": 3.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20231005_1_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20231005_0_L2A",
+     "hora": "2023-10-05T14:52:05.689000Z",
+     "nubes": 0.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20231005_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20231005_1_L2A",
+     "hora": "2023-10-05T14:52:06.720000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20231005_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2023-10-05/aguas-abajo.webp",
+    "control-maipo": "img/2023-10-05/control-maipo.webp",
+    "centro": "img/2023-10-05/centro.webp",
+    "lo-barnechea": "img/2023-10-05/lo-barnechea.webp",
+    "san-francisco": "img/2023-10-05/san-francisco.webp",
+    "general": "img/2023-10-05/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.842
+   }
+  },
+  {
+   "fecha": "2023-10-07",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20231007_0_L2A",
+    "S2B_19HCD_20231007_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-10-10",
+   "periodo": "base",
+   "estado": "nublado",
+   "revisados": [
+    "S2B_19HCC_20231010_0_L2A",
+    "S2B_19HCD_20231010_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20231010_0_L2A",
+     "hora": "2023-10-10T14:52:20.775000Z",
+     "nubes": 97.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20231010_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20231010_0_L2A",
+     "hora": "2023-10-10T14:52:06.208000Z",
+     "nubes": 98.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20231010_0_L2A"
+    }
+   ],
+   "imagenes": {},
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2023-10-12",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20231012_0_L2A",
+    "S2A_19HCD_20231012_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-10-15",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20231015_0_L2A",
+    "S2A_19HCD_20231015_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20231015_0_L2A",
+     "hora": "2023-10-15T14:52:17.918000Z",
+     "nubes": 0.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20231015_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20231015_0_L2A",
+     "hora": "2023-10-15T14:52:03.341000Z",
+     "nubes": 46.9,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20231015_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2023-10-15/aguas-abajo.webp",
+    "control-maipo": "img/2023-10-15/control-maipo.webp",
+    "centro": "img/2023-10-15/centro.webp",
+    "lo-barnechea": "img/2023-10-15/lo-barnechea.webp",
+    "san-francisco": "img/2023-10-15/san-francisco.webp",
+    "general": "img/2023-10-15/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.559
+   }
+  },
+  {
+   "fecha": "2023-10-17",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20231017_0_L2A",
+    "S2B_19HCD_20231017_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-10-20",
+   "periodo": "base",
+   "estado": "nublado",
+   "revisados": [
+    "S2B_19HCC_20231020_0_L2A",
+    "S2B_19HCD_20231020_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20231020_0_L2A",
+     "hora": "2023-10-20T14:52:21.144000Z",
+     "nubes": 98.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20231020_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20231020_0_L2A",
+     "hora": "2023-10-20T14:52:06.579000Z",
+     "nubes": 99.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20231020_0_L2A"
+    }
+   ],
+   "imagenes": {},
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2023-10-22",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20231022_0_L2A",
+    "S2A_19HCD_20231022_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-10-25",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20231025_0_L2A",
+    "S2A_19HCD_20231025_1_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20231025_0_L2A",
+     "hora": "2023-10-25T14:52:19.218000Z",
+     "nubes": 58.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20231025_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20231025_1_L2A",
+     "hora": "2023-10-25T14:52:05.801000Z",
+     "nubes": 48.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20231025_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "control-maipo": "img/2023-10-25/control-maipo.webp",
+    "general": "img/2023-10-25/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.109,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2023-10-27",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20231027_0_L2A",
+    "S2B_19HCD_20231027_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-10-30",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20231030_0_L2A",
+    "S2B_19HCD_20231030_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20231030_0_L2A",
+     "hora": "2023-10-30T14:52:21.337000Z",
+     "nubes": 88.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20231030_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20231030_0_L2A",
+     "hora": "2023-10-30T14:52:06.781000Z",
+     "nubes": 97.9,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20231030_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "control-maipo": "img/2023-10-30/control-maipo.webp",
+    "general": "img/2023-10-30/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.123,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2023-11-01",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20231101_0_L2A",
+    "S2A_19HCD_20231101_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-11-04",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20231104_0_L2A",
+    "S2A_19HCD_20231104_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20231104_0_L2A",
+     "hora": "2023-11-04T14:52:18.307000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20231104_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20231104_0_L2A",
+     "hora": "2023-11-04T14:52:03.741000Z",
+     "nubes": 0.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20231104_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2023-11-04/aguas-abajo.webp",
+    "control-maipo": "img/2023-11-04/control-maipo.webp",
+    "centro": "img/2023-11-04/centro.webp",
+    "lo-barnechea": "img/2023-11-04/lo-barnechea.webp",
+    "san-francisco": "img/2023-11-04/san-francisco.webp",
+    "general": "img/2023-11-04/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.904
+   }
+  },
+  {
+   "fecha": "2023-11-06",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20231106_0_L2A",
+    "S2B_19HCD_20231106_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-11-09",
+   "periodo": "base",
+   "estado": "nublado",
+   "revisados": [
+    "S2B_19HCC_20231109_0_L2A",
+    "S2B_19HCD_20231109_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20231109_0_L2A",
+     "hora": "2023-11-09T14:52:21.105000Z",
+     "nubes": 89.9,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20231109_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20231109_0_L2A",
+     "hora": "2023-11-09T14:52:06.551000Z",
+     "nubes": 84.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20231109_0_L2A"
+    }
+   ],
+   "imagenes": {},
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2023-11-11",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20231111_0_L2A",
+    "S2A_19HCD_20231111_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-11-14",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20231114_0_L2A",
+    "S2A_19HCD_20231114_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20231114_0_L2A",
+     "hora": "2023-11-14T14:52:18.002000Z",
+     "nubes": 76.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20231114_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20231114_0_L2A",
+     "hora": "2023-11-14T14:52:03.448000Z",
+     "nubes": 69.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20231114_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "san-francisco": "img/2023-11-14/san-francisco.webp",
+    "general": "img/2023-11-14/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.015,
+    "control-maipo": 0.0,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.145
+   }
+  },
+  {
+   "fecha": "2023-11-16",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20231116_0_L2A",
+    "S2B_19HCD_20231116_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-11-19",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20231119_0_L2A",
+    "S2B_19HCD_20231119_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20231119_0_L2A",
+     "hora": "2023-11-19T14:52:16.570000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20231119_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20231119_0_L2A",
+     "hora": "2023-11-19T14:52:01.993000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20231119_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2023-11-19/aguas-abajo.webp",
+    "control-maipo": "img/2023-11-19/control-maipo.webp",
+    "centro": "img/2023-11-19/centro.webp",
+    "lo-barnechea": "img/2023-11-19/lo-barnechea.webp",
+    "san-francisco": "img/2023-11-19/san-francisco.webp",
+    "general": "img/2023-11-19/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.915
+   }
+  },
+  {
+   "fecha": "2023-11-21",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20231121_0_L2A",
+    "S2A_19HCD_20231121_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-11-24",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20231124_0_L2A",
+    "S2A_19HCC_20231124_1_L2A",
+    "S2A_19HCD_20231124_0_L2A",
+    "S2A_19HCD_20231124_1_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20231124_0_L2A",
+     "hora": "2023-11-24T14:52:14.125000Z",
+     "nubes": 3.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20231124_0_L2A"
+    },
+    {
+     "id": "S2A_19HCC_20231124_1_L2A",
+     "hora": "2023-11-24T14:52:14.423000Z",
+     "nubes": 3.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20231124_1_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20231124_0_L2A",
+     "hora": "2023-11-24T14:51:59.546000Z",
+     "nubes": 5.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20231124_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20231124_1_L2A",
+     "hora": "2023-11-24T14:52:00.571000Z",
+     "nubes": 7.7,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20231124_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2023-11-24/aguas-abajo.webp",
+    "control-maipo": "img/2023-11-24/control-maipo.webp",
+    "centro": "img/2023-11-24/centro.webp",
+    "lo-barnechea": "img/2023-11-24/lo-barnechea.webp",
+    "san-francisco": "img/2023-11-24/san-francisco.webp",
+    "general": "img/2023-11-24/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.834
+   }
+  },
+  {
+   "fecha": "2023-11-26",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20231126_0_L2A",
+    "S2B_19HCD_20231126_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-11-29",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20231129_0_L2A",
+    "S2B_19HCD_20231129_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20231129_0_L2A",
+     "hora": "2023-11-29T14:52:16.008000Z",
+     "nubes": 0.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20231129_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20231129_0_L2A",
+     "hora": "2023-11-29T14:52:01.432000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20231129_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2023-11-29/aguas-abajo.webp",
+    "control-maipo": "img/2023-11-29/control-maipo.webp",
+    "centro": "img/2023-11-29/centro.webp",
+    "lo-barnechea": "img/2023-11-29/lo-barnechea.webp",
+    "san-francisco": "img/2023-11-29/san-francisco.webp",
+    "general": "img/2023-11-29/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.946
+   }
+  },
+  {
+   "fecha": "2023-12-01",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20231201_0_L2A",
+    "S2A_19HCD_20231201_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-12-04",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20231204_0_L2A",
+    "S2A_19HCD_20231204_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20231204_0_L2A",
+     "hora": "2023-12-04T14:52:12.218000Z",
+     "nubes": 13.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20231204_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20231204_0_L2A",
+     "hora": "2023-12-04T14:51:57.639000Z",
+     "nubes": 3.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20231204_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2023-12-04/aguas-abajo.webp",
+    "control-maipo": "img/2023-12-04/control-maipo.webp",
+    "centro": "img/2023-12-04/centro.webp",
+    "lo-barnechea": "img/2023-12-04/lo-barnechea.webp",
+    "san-francisco": "img/2023-12-04/san-francisco.webp",
+    "general": "img/2023-12-04/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.942
+   }
+  },
+  {
+   "fecha": "2023-12-06",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20231206_0_L2A",
+    "S2B_19HCD_20231206_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-12-09",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20231209_0_L2A",
+    "S2B_19HCD_20231209_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20231209_0_L2A",
+     "hora": "2023-12-09T14:52:15.522000Z",
+     "nubes": 0.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20231209_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20231209_0_L2A",
+     "hora": "2023-12-09T14:52:00.944000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20231209_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2023-12-09/aguas-abajo.webp",
+    "control-maipo": "img/2023-12-09/control-maipo.webp",
+    "centro": "img/2023-12-09/centro.webp",
+    "lo-barnechea": "img/2023-12-09/lo-barnechea.webp",
+    "san-francisco": "img/2023-12-09/san-francisco.webp",
+    "general": "img/2023-12-09/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.963
+   }
+  },
+  {
+   "fecha": "2023-12-11",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20231211_0_L2A",
+    "S2A_19HCD_20231211_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-12-14",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20231214_0_L2A",
+    "S2A_19HCD_20231214_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20231214_0_L2A",
+     "hora": "2023-12-14T14:52:14.945000Z",
+     "nubes": 0.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20231214_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20231214_0_L2A",
+     "hora": "2023-12-14T14:52:00.389000Z",
+     "nubes": 5.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20231214_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2023-12-14/aguas-abajo.webp",
+    "control-maipo": "img/2023-12-14/control-maipo.webp",
+    "centro": "img/2023-12-14/centro.webp",
+    "lo-barnechea": "img/2023-12-14/lo-barnechea.webp",
+    "san-francisco": "img/2023-12-14/san-francisco.webp",
+    "general": "img/2023-12-14/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.971
+   }
+  },
+  {
+   "fecha": "2023-12-16",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20231216_0_L2A",
+    "S2B_19HCD_20231216_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-12-19",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20231219_0_L2A",
+    "S2B_19HCD_20231219_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20231219_0_L2A",
+     "hora": "2023-12-19T14:52:19.545000Z",
+     "nubes": 3.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20231219_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20231219_0_L2A",
+     "hora": "2023-12-19T14:52:04.985000Z",
+     "nubes": 0.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20231219_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2023-12-19/aguas-abajo.webp",
+    "control-maipo": "img/2023-12-19/control-maipo.webp",
+    "centro": "img/2023-12-19/centro.webp",
+    "lo-barnechea": "img/2023-12-19/lo-barnechea.webp",
+    "san-francisco": "img/2023-12-19/san-francisco.webp",
+    "general": "img/2023-12-19/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.975
+   }
+  },
+  {
+   "fecha": "2023-12-21",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20231221_1_L2A",
+    "S2A_19HCD_20231221_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-12-24",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20231224_0_L2A",
+    "S2A_19HCD_20231224_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20231224_0_L2A",
+     "hora": "2023-12-24T14:52:15.897000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20231224_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20231224_0_L2A",
+     "hora": "2023-12-24T14:52:01.342000Z",
+     "nubes": 0.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20231224_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2023-12-24/aguas-abajo.webp",
+    "control-maipo": "img/2023-12-24/control-maipo.webp",
+    "centro": "img/2023-12-24/centro.webp",
+    "lo-barnechea": "img/2023-12-24/lo-barnechea.webp",
+    "san-francisco": "img/2023-12-24/san-francisco.webp",
+    "general": "img/2023-12-24/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.988
+   }
+  },
+  {
+   "fecha": "2023-12-26",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20231226_0_L2A",
+    "S2B_19HCD_20231226_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2023-12-29",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20231229_0_L2A",
+    "S2B_19HCD_20231229_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20231229_0_L2A",
+     "hora": "2023-12-29T14:52:20.394000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20231229_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20231229_0_L2A",
+     "hora": "2023-12-29T14:52:05.837000Z",
+     "nubes": 3.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20231229_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2023-12-29/aguas-abajo.webp",
+    "control-maipo": "img/2023-12-29/control-maipo.webp",
+    "centro": "img/2023-12-29/centro.webp",
+    "lo-barnechea": "img/2023-12-29/lo-barnechea.webp",
+    "san-francisco": "img/2023-12-29/san-francisco.webp",
+    "general": "img/2023-12-29/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.997,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2023-12-31",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20231231_0_L2A",
+    "S2A_19HCD_20231231_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-10-01",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20241001_0_L2A",
+    "S2B_19HCD_20241001_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-10-04",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20241004_0_L2A",
+    "S2B_19HCD_20241004_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20241004_0_L2A",
+     "hora": "2024-10-04T14:52:20.117000Z",
+     "nubes": 20.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20241004_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20241004_0_L2A",
+     "hora": "2024-10-04T14:52:05.562000Z",
+     "nubes": 0.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20241004_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-10-04/aguas-abajo.webp",
+    "control-maipo": "img/2024-10-04/control-maipo.webp",
+    "centro": "img/2024-10-04/centro.webp",
+    "lo-barnechea": "img/2024-10-04/lo-barnechea.webp",
+    "san-francisco": "img/2024-10-04/san-francisco.webp",
+    "general": "img/2024-10-04/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 0.648,
+    "san-francisco": 0.834
+   }
+  },
+  {
+   "fecha": "2024-10-06",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20241006_0_L2A",
+    "S2A_19HCD_20241006_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-10-09",
+   "periodo": "base",
+   "estado": "nublado",
+   "revisados": [
+    "S2A_19HCC_20241009_0_L2A",
+    "S2A_19HCD_20241009_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20241009_0_L2A",
+     "hora": "2024-10-09T14:52:15.868000Z",
+     "nubes": 79.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20241009_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20241009_0_L2A",
+     "hora": "2024-10-09T14:52:01.288000Z",
+     "nubes": 91.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20241009_0_L2A"
+    }
+   ],
+   "imagenes": {},
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2024-10-11",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20241011_0_L2A",
+    "S2B_19HCC_20241011_1_L2A",
+    "S2B_19HCD_20241011_0_L2A",
+    "S2B_19HCD_20241011_1_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-10-14",
+   "periodo": "base",
+   "estado": "nublado",
+   "revisados": [
+    "S2B_19HCC_20241014_0_L2A",
+    "S2B_19HCC_20241014_1_L2A",
+    "S2B_19HCD_20241014_0_L2A",
+    "S2B_19HCD_20241014_1_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20241014_0_L2A",
+     "hora": "2024-10-14T14:52:12.875000Z",
+     "nubes": 96.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20241014_0_L2A"
+    },
+    {
+     "id": "S2B_19HCC_20241014_1_L2A",
+     "hora": "2024-10-14T14:52:19.477000Z",
+     "nubes": 84.7,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20241014_1_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20241014_0_L2A",
+     "hora": "2024-10-14T14:52:13.054000Z",
+     "nubes": 100,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20241014_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20241014_1_L2A",
+     "hora": "2024-10-14T14:52:04.029000Z",
+     "nubes": 95.9,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20241014_1_L2A"
+    }
+   ],
+   "imagenes": {},
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2024-10-16",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20241016_0_L2A",
+    "S2A_19HCD_20241016_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-10-19",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20241019_0_L2A",
+    "S2A_19HCD_20241019_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20241019_0_L2A",
+     "hora": "2024-10-19T14:52:19.119000Z",
+     "nubes": 8.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20241019_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20241019_0_L2A",
+     "hora": "2024-10-19T14:52:04.555000Z",
+     "nubes": 3.9,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20241019_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-10-19/aguas-abajo.webp",
+    "control-maipo": "img/2024-10-19/control-maipo.webp",
+    "centro": "img/2024-10-19/centro.webp",
+    "lo-barnechea": "img/2024-10-19/lo-barnechea.webp",
+    "san-francisco": "img/2024-10-19/san-francisco.webp",
+    "general": "img/2024-10-19/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.879,
+    "control-maipo": 0.859,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.865
+   }
+  },
+  {
+   "fecha": "2024-10-21",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20241021_0_L2A",
+    "S2B_19HCD_20241021_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-10-24",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20241024_0_L2A",
+    "S2B_19HCD_20241024_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20241024_0_L2A",
+     "hora": "2024-10-24T14:52:19.850000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20241024_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20241024_0_L2A",
+     "hora": "2024-10-24T14:52:05.302000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20241024_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-10-24/aguas-abajo.webp",
+    "control-maipo": "img/2024-10-24/control-maipo.webp",
+    "centro": "img/2024-10-24/centro.webp",
+    "lo-barnechea": "img/2024-10-24/lo-barnechea.webp",
+    "san-francisco": "img/2024-10-24/san-francisco.webp",
+    "general": "img/2024-10-24/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.875
+   }
+  },
+  {
+   "fecha": "2024-10-26",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20241026_0_L2A",
+    "S2A_19HCD_20241026_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-10-29",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20241029_0_L2A",
+    "S2A_19HCD_20241029_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20241029_0_L2A",
+     "hora": "2024-10-29T14:52:19.759000Z",
+     "nubes": 18.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20241029_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20241029_0_L2A",
+     "hora": "2024-10-29T14:52:05.203000Z",
+     "nubes": 5.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20241029_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-10-29/aguas-abajo.webp",
+    "control-maipo": "img/2024-10-29/control-maipo.webp",
+    "centro": "img/2024-10-29/centro.webp",
+    "lo-barnechea": "img/2024-10-29/lo-barnechea.webp",
+    "san-francisco": "img/2024-10-29/san-francisco.webp",
+    "general": "img/2024-10-29/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.735,
+    "control-maipo": 0.498,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.896
+   }
+  },
+  {
+   "fecha": "2024-10-31",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20241031_0_L2A",
+    "S2B_19HCD_20241031_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-11-03",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20241103_0_L2A",
+    "S2B_19HCD_20241103_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20241103_0_L2A",
+     "hora": "2024-11-03T14:52:16.541000Z",
+     "nubes": 94.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20241103_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20241103_0_L2A",
+     "hora": "2024-11-03T14:52:01.974000Z",
+     "nubes": 85.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20241103_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-11-03/aguas-abajo.webp",
+    "general": "img/2024-11-03/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.162,
+    "control-maipo": 0.09,
+    "centro": 0.003,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2024-11-05",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20241105_0_L2A",
+    "S2A_19HCD_20241105_0_L2A",
+    "S2C_19HCC_20241105_1_L2A",
+    "S2C_19HCD_20241105_1_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-11-08",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20241108_0_L2A",
+    "S2A_19HCD_20241108_0_L2A",
+    "S2C_19HCC_20241108_1_L2A",
+    "S2C_19HCD_20241108_1_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20241108_0_L2A",
+     "hora": "2024-11-08T14:52:16.153000Z",
+     "nubes": 21.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20241108_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20241108_0_L2A",
+     "hora": "2024-11-08T14:52:01.589000Z",
+     "nubes": 15.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20241108_0_L2A"
+    },
+    {
+     "id": "S2C_19HCC_20241108_1_L2A",
+     "hora": "2024-11-08T14:52:43.595000Z",
+     "nubes": 21.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20241108_1_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20241108_1_L2A",
+     "hora": "2024-11-08T14:52:29.037000Z",
+     "nubes": 15.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20241108_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-11-08/aguas-abajo.webp",
+    "control-maipo": "img/2024-11-08/control-maipo.webp",
+    "centro": "img/2024-11-08/centro.webp",
+    "lo-barnechea": "img/2024-11-08/lo-barnechea.webp",
+    "san-francisco": "img/2024-11-08/san-francisco.webp",
+    "general": "img/2024-11-08/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.745,
+    "control-maipo": 0.772,
+    "centro": 0.837,
+    "lo-barnechea": 0.197,
+    "san-francisco": 0.376
+   }
+  },
+  {
+   "fecha": "2024-11-10",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20241110_0_L2A",
+    "S2B_19HCD_20241110_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-11-13",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20241113_0_L2A",
+    "S2B_19HCD_20241113_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20241113_0_L2A",
+     "hora": "2024-11-13T14:52:14.823000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20241113_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20241113_0_L2A",
+     "hora": "2024-11-13T14:52:00.246000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20241113_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-11-13/aguas-abajo.webp",
+    "control-maipo": "img/2024-11-13/control-maipo.webp",
+    "centro": "img/2024-11-13/centro.webp",
+    "lo-barnechea": "img/2024-11-13/lo-barnechea.webp",
+    "san-francisco": "img/2024-11-13/san-francisco.webp",
+    "general": "img/2024-11-13/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.925
+   }
+  },
+  {
+   "fecha": "2024-11-15",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20241115_0_L2A",
+    "S2A_19HCD_20241115_0_L2A",
+    "S2C_19HCC_20241115_1_L2A",
+    "S2C_19HCD_20241115_1_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-11-18",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20241118_0_L2A",
+    "S2A_19HCD_20241118_0_L2A",
+    "S2C_19HCC_20241118_1_L2A",
+    "S2C_19HCD_20241118_1_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20241118_0_L2A",
+     "hora": "2024-11-18T14:52:18.863000Z",
+     "nubes": 39.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20241118_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20241118_0_L2A",
+     "hora": "2024-11-18T14:52:04.306000Z",
+     "nubes": 3.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20241118_0_L2A"
+    },
+    {
+     "id": "S2C_19HCC_20241118_1_L2A",
+     "hora": "2024-11-18T14:52:46.154000Z",
+     "nubes": 39.7,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20241118_1_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20241118_1_L2A",
+     "hora": "2024-11-18T14:52:31.606000Z",
+     "nubes": 3.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20241118_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-11-18/aguas-abajo.webp",
+    "control-maipo": "img/2024-11-18/control-maipo.webp",
+    "centro": "img/2024-11-18/centro.webp",
+    "lo-barnechea": "img/2024-11-18/lo-barnechea.webp",
+    "san-francisco": "img/2024-11-18/san-francisco.webp",
+    "general": "img/2024-11-18/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.981,
+    "control-maipo": 0.908,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.944
+   }
+  },
+  {
+   "fecha": "2024-11-20",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20241120_0_L2A",
+    "S2B_19HCD_20241120_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-11-23",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20241123_0_L2A",
+    "S2B_19HCD_20241123_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20241123_0_L2A",
+     "hora": "2024-11-23T14:52:20.003000Z",
+     "nubes": 0.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20241123_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20241123_0_L2A",
+     "hora": "2024-11-23T14:52:05.463000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20241123_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-11-23/aguas-abajo.webp",
+    "control-maipo": "img/2024-11-23/control-maipo.webp",
+    "centro": "img/2024-11-23/centro.webp",
+    "lo-barnechea": "img/2024-11-23/lo-barnechea.webp",
+    "san-francisco": "img/2024-11-23/san-francisco.webp",
+    "general": "img/2024-11-23/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.944
+   }
+  },
+  {
+   "fecha": "2024-11-25",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20241125_0_L2A",
+    "S2A_19HCD_20241125_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-11-28",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20241128_0_L2A",
+    "S2A_19HCD_20241128_0_L2A",
+    "S2C_19HCC_20241128_1_L2A",
+    "S2C_19HCD_20241128_1_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20241128_0_L2A",
+     "hora": "2024-11-28T14:52:17.440000Z",
+     "nubes": 6.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20241128_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20241128_0_L2A",
+     "hora": "2024-11-28T14:52:02.879000Z",
+     "nubes": 1.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20241128_0_L2A"
+    },
+    {
+     "id": "S2C_19HCC_20241128_1_L2A",
+     "hora": "2024-11-28T14:52:45.005000Z",
+     "nubes": 6.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20241128_1_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20241128_1_L2A",
+     "hora": "2024-11-28T14:52:30.447000Z",
+     "nubes": 1.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20241128_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-11-28/aguas-abajo.webp",
+    "control-maipo": "img/2024-11-28/control-maipo.webp",
+    "centro": "img/2024-11-28/centro.webp",
+    "lo-barnechea": "img/2024-11-28/lo-barnechea.webp",
+    "san-francisco": "img/2024-11-28/san-francisco.webp",
+    "general": "img/2024-11-28/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.921
+   }
+  },
+  {
+   "fecha": "2024-11-30",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20241130_0_L2A",
+    "S2B_19HCD_20241130_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-12-03",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20241203_0_L2A",
+    "S2B_19HCD_20241203_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20241203_0_L2A",
+     "hora": "2024-12-03T14:52:19.846000Z",
+     "nubes": 0.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20241203_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20241203_0_L2A",
+     "hora": "2024-12-03T14:52:05.298000Z",
+     "nubes": 0.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20241203_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-12-03/aguas-abajo.webp",
+    "control-maipo": "img/2024-12-03/control-maipo.webp",
+    "centro": "img/2024-12-03/centro.webp",
+    "lo-barnechea": "img/2024-12-03/lo-barnechea.webp",
+    "san-francisco": "img/2024-12-03/san-francisco.webp",
+    "general": "img/2024-12-03/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.973
+   }
+  },
+  {
+   "fecha": "2024-12-05",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20241205_0_L2A",
+    "S2A_19HCD_20241205_0_L2A",
+    "S2C_19HCC_20241205_1_L2A",
+    "S2C_19HCD_20241205_1_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-12-08",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20241208_0_L2A",
+    "S2A_19HCD_20241208_0_L2A",
+    "S2C_19HCC_20241208_1_L2A",
+    "S2C_19HCD_20241208_1_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20241208_0_L2A",
+     "hora": "2024-12-08T14:52:20.325000Z",
+     "nubes": 0.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20241208_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20241208_0_L2A",
+     "hora": "2024-12-08T14:52:05.771000Z",
+     "nubes": 0.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20241208_0_L2A"
+    },
+    {
+     "id": "S2C_19HCC_20241208_1_L2A",
+     "hora": "2024-12-08T14:52:47.652000Z",
+     "nubes": 0.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20241208_1_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20241208_1_L2A",
+     "hora": "2024-12-08T14:52:33.105000Z",
+     "nubes": 0.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20241208_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-12-08/aguas-abajo.webp",
+    "control-maipo": "img/2024-12-08/control-maipo.webp",
+    "centro": "img/2024-12-08/centro.webp",
+    "lo-barnechea": "img/2024-12-08/lo-barnechea.webp",
+    "san-francisco": "img/2024-12-08/san-francisco.webp",
+    "general": "img/2024-12-08/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.981
+   }
+  },
+  {
+   "fecha": "2024-12-10",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20241210_0_L2A",
+    "S2B_19HCD_20241210_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-12-13",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20241213_0_L2A",
+    "S2B_19HCD_20241213_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20241213_0_L2A",
+     "hora": "2024-12-13T14:52:20.432000Z",
+     "nubes": 0.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20241213_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20241213_0_L2A",
+     "hora": "2024-12-13T14:52:05.872000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20241213_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-12-13/aguas-abajo.webp",
+    "control-maipo": "img/2024-12-13/control-maipo.webp",
+    "centro": "img/2024-12-13/centro.webp",
+    "lo-barnechea": "img/2024-12-13/lo-barnechea.webp",
+    "san-francisco": "img/2024-12-13/san-francisco.webp",
+    "general": "img/2024-12-13/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.985
+   }
+  },
+  {
+   "fecha": "2024-12-15",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20241215_0_L2A",
+    "S2A_19HCD_20241215_0_L2A",
+    "S2C_19HCC_20241215_1_L2A",
+    "S2C_19HCC_20241215_2_L2A",
+    "S2C_19HCD_20241215_1_L2A",
+    "S2C_19HCD_20241215_2_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-12-18",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20241218_0_L2A",
+    "S2A_19HCD_20241218_0_L2A",
+    "S2C_19HCC_20241218_1_L2A",
+    "S2C_19HCC_20241218_2_L2A",
+    "S2C_19HCD_20241218_1_L2A",
+    "S2C_19HCD_20241218_2_L2A",
+    "S2C_19HCD_20241218_3_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20241218_0_L2A",
+     "hora": "2024-12-18T14:52:17.899000Z",
+     "nubes": 1.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20241218_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20241218_0_L2A",
+     "hora": "2024-12-18T14:52:03.334000Z",
+     "nubes": 4.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20241218_0_L2A"
+    },
+    {
+     "id": "S2C_19HCC_20241218_1_L2A",
+     "hora": "2024-12-18T14:52:45.421000Z",
+     "nubes": 1.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20241218_1_L2A"
+    },
+    {
+     "id": "S2C_19HCC_20241218_2_L2A",
+     "hora": "2024-12-18T14:52:45.421000Z",
+     "nubes": 1.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20241218_2_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20241218_1_L2A",
+     "hora": "2024-12-18T14:52:30.860000Z",
+     "nubes": 4.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20241218_1_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20241218_2_L2A",
+     "hora": "2024-12-18T14:52:30.860000Z",
+     "nubes": 4.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20241218_2_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20241218_3_L2A",
+     "hora": "2024-12-18T14:52:30.860000Z",
+     "nubes": 4.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20241218_3_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-12-18/aguas-abajo.webp",
+    "control-maipo": "img/2024-12-18/control-maipo.webp",
+    "centro": "img/2024-12-18/centro.webp",
+    "lo-barnechea": "img/2024-12-18/lo-barnechea.webp",
+    "san-francisco": "img/2024-12-18/san-francisco.webp",
+    "general": "img/2024-12-18/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.96
+   }
+  },
+  {
+   "fecha": "2024-12-20",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20241220_0_L2A",
+    "S2B_19HCD_20241220_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-12-23",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20241223_0_L2A",
+    "S2B_19HCD_20241223_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20241223_0_L2A",
+     "hora": "2024-12-23T14:52:20.634000Z",
+     "nubes": 2.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20241223_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20241223_0_L2A",
+     "hora": "2024-12-23T14:52:06.073000Z",
+     "nubes": 9.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20241223_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-12-23/aguas-abajo.webp",
+    "control-maipo": "img/2024-12-23/control-maipo.webp",
+    "centro": "img/2024-12-23/centro.webp",
+    "lo-barnechea": "img/2024-12-23/lo-barnechea.webp",
+    "san-francisco": "img/2024-12-23/san-francisco.webp",
+    "general": "img/2024-12-23/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.983
+   }
+  },
+  {
+   "fecha": "2024-12-25",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20241225_0_L2A",
+    "S2A_19HCD_20241225_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2024-12-28",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20241228_0_L2A",
+    "S2A_19HCD_20241228_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20241228_0_L2A",
+     "hora": "2024-12-28T14:52:20.155000Z",
+     "nubes": 3.7,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20241228_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20241228_0_L2A",
+     "hora": "2024-12-28T14:52:05.603000Z",
+     "nubes": 2.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20241228_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-12-28/aguas-abajo.webp",
+    "control-maipo": "img/2024-12-28/control-maipo.webp",
+    "centro": "img/2024-12-28/centro.webp",
+    "lo-barnechea": "img/2024-12-28/lo-barnechea.webp",
+    "san-francisco": "img/2024-12-28/san-francisco.webp",
+    "general": "img/2024-12-28/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2024-12-30",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20241230_0_L2A",
+    "S2B_19HCD_20241230_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-10-01",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20251001_0_L2A",
+    "S2C_19HCD_20251001_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-10-03",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20251003_0_L2A",
+    "S2A_19HCD_20251003_1_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-10-04",
+   "periodo": "base",
+   "estado": "nublado",
+   "revisados": [
+    "S2C_19HCC_20251004_0_L2A",
+    "S2C_19HCD_20251004_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20251004_0_L2A",
+     "hora": "2025-10-04T14:52:34.250000Z",
+     "nubes": 79.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20251004_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20251004_0_L2A",
+     "hora": "2025-10-04T14:52:19.699000Z",
+     "nubes": 89.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20251004_0_L2A"
+    }
+   ],
+   "imagenes": {},
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.033,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2025-10-06",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20251006_1_L2A",
+    "S2A_19HCD_20251006_1_L2A",
+    "S2B_19HCC_20251006_0_L2A",
+    "S2B_19HCD_20251006_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20251006_1_L2A",
+     "hora": "2025-10-06T14:52:34.720000Z",
+     "nubes": 1.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20251006_1_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20251006_1_L2A",
+     "hora": "2025-10-06T14:52:20.161000Z",
+     "nubes": 0.9,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20251006_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-10-06/aguas-abajo.webp",
+    "control-maipo": "img/2025-10-06/control-maipo.webp",
+    "centro": "img/2025-10-06/centro.webp",
+    "lo-barnechea": "img/2025-10-06/lo-barnechea.webp",
+    "san-francisco": "img/2025-10-06/san-francisco.webp",
+    "general": "img/2025-10-06/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.882
+   }
+  },
+  {
+   "fecha": "2025-10-09",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20251009_0_L2A",
+    "S2B_19HCD_20251009_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20251009_0_L2A",
+     "hora": "2025-10-09T14:52:17.330000Z",
+     "nubes": 3.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20251009_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20251009_0_L2A",
+     "hora": "2025-10-09T14:52:02.758000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20251009_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-10-09/aguas-abajo.webp",
+    "control-maipo": "img/2025-10-09/control-maipo.webp",
+    "centro": "img/2025-10-09/centro.webp",
+    "lo-barnechea": "img/2025-10-09/lo-barnechea.webp",
+    "san-francisco": "img/2025-10-09/san-francisco.webp",
+    "general": "img/2025-10-09/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.927
+   }
+  },
+  {
+   "fecha": "2025-10-11",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20251011_0_L2A",
+    "S2C_19HCD_20251011_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-10-14",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20251014_0_L2A",
+    "S2C_19HCD_20251014_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20251014_0_L2A",
+     "hora": "2025-10-14T14:52:30.632000Z",
+     "nubes": 0.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20251014_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20251014_0_L2A",
+     "hora": "2025-10-14T14:52:16.064000Z",
+     "nubes": 1.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20251014_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-10-14/aguas-abajo.webp",
+    "control-maipo": "img/2025-10-14/control-maipo.webp",
+    "centro": "img/2025-10-14/centro.webp",
+    "lo-barnechea": "img/2025-10-14/lo-barnechea.webp",
+    "san-francisco": "img/2025-10-14/san-francisco.webp",
+    "general": "img/2025-10-14/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.938
+   }
+  },
+  {
+   "fecha": "2025-10-16",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20251016_0_L2A",
+    "S2B_19HCD_20251016_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-10-19",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20251019_0_L2A",
+    "S2B_19HCD_20251019_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20251019_0_L2A",
+     "hora": "2025-10-19T14:52:19.287000Z",
+     "nubes": 92.9,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20251019_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20251019_0_L2A",
+     "hora": "2025-10-19T14:52:04.729000Z",
+     "nubes": 94.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20251019_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "centro": "img/2025-10-19/centro.webp",
+    "general": "img/2025-10-19/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.146,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2025-10-21",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20251021_0_L2A",
+    "S2C_19HCD_20251021_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-10-23",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20251023_0_L2A",
+    "S2A_19HCD_20251023_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-10-24",
+   "periodo": "base",
+   "estado": "nublado",
+   "revisados": [
+    "S2C_19HCC_20251024_0_L2A",
+    "S2C_19HCD_20251024_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20251024_0_L2A",
+     "hora": "2025-10-24T14:52:31.797000Z",
+     "nubes": 95.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20251024_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20251024_0_L2A",
+     "hora": "2025-10-24T14:52:17.242000Z",
+     "nubes": 98.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20251024_0_L2A"
+    }
+   ],
+   "imagenes": {},
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2025-10-26",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20251026_1_L2A",
+    "S2A_19HCD_20251026_1_L2A",
+    "S2B_19HCC_20251026_0_L2A",
+    "S2B_19HCD_20251026_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20251026_1_L2A",
+     "hora": "2025-10-26T14:52:35.439000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20251026_1_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20251026_1_L2A",
+     "hora": "2025-10-26T14:52:20.889000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20251026_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-10-26/aguas-abajo.webp",
+    "control-maipo": "img/2025-10-26/control-maipo.webp",
+    "centro": "img/2025-10-26/centro.webp",
+    "lo-barnechea": "img/2025-10-26/lo-barnechea.webp",
+    "san-francisco": "img/2025-10-26/san-francisco.webp",
+    "general": "img/2025-10-26/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.944
+   }
+  },
+  {
+   "fecha": "2025-10-29",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20251029_0_L2A",
+    "S2B_19HCD_20251029_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20251029_0_L2A",
+     "hora": "2025-10-29T14:52:17.833000Z",
+     "nubes": 25.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20251029_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20251029_0_L2A",
+     "hora": "2025-10-29T14:52:03.271000Z",
+     "nubes": 19.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20251029_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-10-29/aguas-abajo.webp",
+    "control-maipo": "img/2025-10-29/control-maipo.webp",
+    "centro": "img/2025-10-29/centro.webp",
+    "lo-barnechea": "img/2025-10-29/lo-barnechea.webp",
+    "san-francisco": "img/2025-10-29/san-francisco.webp",
+    "general": "img/2025-10-29/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.814,
+    "control-maipo": 0.632,
+    "centro": 0.534,
+    "lo-barnechea": 0.25,
+    "san-francisco": 0.846
+   }
+  },
+  {
+   "fecha": "2025-10-31",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20251031_0_L2A",
+    "S2C_19HCD_20251031_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-11-03",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20251103_0_L2A",
+    "S2C_19HCD_20251103_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20251103_0_L2A",
+     "hora": "2025-11-03T14:52:31.778000Z",
+     "nubes": 39.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20251103_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20251103_0_L2A",
+     "hora": "2025-11-03T14:52:17.228000Z",
+     "nubes": 19.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20251103_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-11-03/aguas-abajo.webp",
+    "control-maipo": "img/2025-11-03/control-maipo.webp",
+    "centro": "img/2025-11-03/centro.webp",
+    "lo-barnechea": "img/2025-11-03/lo-barnechea.webp",
+    "san-francisco": "img/2025-11-03/san-francisco.webp",
+    "general": "img/2025-11-03/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.305,
+    "control-maipo": 0.601,
+    "centro": 0.501,
+    "lo-barnechea": 0.966,
+    "san-francisco": 0.958
+   }
+  },
+  {
+   "fecha": "2025-11-05",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20251105_0_L2A",
+    "S2B_19HCD_20251105_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-11-08",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20251108_0_L2A",
+    "S2B_19HCD_20251108_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20251108_0_L2A",
+     "hora": "2025-11-08T14:52:14.934000Z",
+     "nubes": 31.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20251108_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20251108_0_L2A",
+     "hora": "2025-11-08T14:52:00.355000Z",
+     "nubes": 0.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20251108_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-11-08/aguas-abajo.webp",
+    "control-maipo": "img/2025-11-08/control-maipo.webp",
+    "centro": "img/2025-11-08/centro.webp",
+    "lo-barnechea": "img/2025-11-08/lo-barnechea.webp",
+    "san-francisco": "img/2025-11-08/san-francisco.webp",
+    "general": "img/2025-11-08/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.946
+   }
+  },
+  {
+   "fecha": "2025-11-10",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20251110_0_L2A",
+    "S2C_19HCD_20251110_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-11-12",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20251112_0_L2A",
+    "S2A_19HCD_20251112_1_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-11-13",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20251113_0_L2A",
+    "S2C_19HCD_20251113_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20251113_0_L2A",
+     "hora": "2025-11-13T14:52:28.431000Z",
+     "nubes": 12.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20251113_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20251113_0_L2A",
+     "hora": "2025-11-13T14:52:13.872000Z",
+     "nubes": 14.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20251113_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-11-13/aguas-abajo.webp",
+    "control-maipo": "img/2025-11-13/control-maipo.webp",
+    "centro": "img/2025-11-13/centro.webp",
+    "lo-barnechea": "img/2025-11-13/lo-barnechea.webp",
+    "san-francisco": "img/2025-11-13/san-francisco.webp",
+    "general": "img/2025-11-13/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.918,
+    "control-maipo": 0.303,
+    "centro": 0.804,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.934
+   }
+  },
+  {
+   "fecha": "2025-11-15",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20251115_1_L2A",
+    "S2A_19HCD_20251115_1_L2A",
+    "S2B_19HCC_20251115_0_L2A",
+    "S2B_19HCD_20251115_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20251115_1_L2A",
+     "hora": "2025-11-15T14:52:34.454000Z",
+     "nubes": 31.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20251115_1_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20251115_1_L2A",
+     "hora": "2025-11-15T14:52:19.890000Z",
+     "nubes": 9.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20251115_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-11-15/aguas-abajo.webp",
+    "centro": "img/2025-11-15/centro.webp",
+    "lo-barnechea": "img/2025-11-15/lo-barnechea.webp",
+    "san-francisco": "img/2025-11-15/san-francisco.webp",
+    "general": "img/2025-11-15/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.351,
+    "control-maipo": 0.005,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.983
+   }
+  },
+  {
+   "fecha": "2025-11-18",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20251118_0_L2A",
+    "S2B_19HCD_20251118_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20251118_0_L2A",
+     "hora": "2025-11-18T14:52:14.675000Z",
+     "nubes": 0.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20251118_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20251118_0_L2A",
+     "hora": "2025-11-18T14:52:00.102000Z",
+     "nubes": 1.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20251118_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-11-18/aguas-abajo.webp",
+    "control-maipo": "img/2025-11-18/control-maipo.webp",
+    "centro": "img/2025-11-18/centro.webp",
+    "lo-barnechea": "img/2025-11-18/lo-barnechea.webp",
+    "san-francisco": "img/2025-11-18/san-francisco.webp",
+    "general": "img/2025-11-18/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.987
+   }
+  },
+  {
+   "fecha": "2025-11-20",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20251120_0_L2A",
+    "S2C_19HCD_20251120_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-11-23",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20251123_0_L2A",
+    "S2C_19HCD_20251123_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20251123_0_L2A",
+     "hora": "2025-11-23T14:52:28.769000Z",
+     "nubes": 3.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20251123_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20251123_0_L2A",
+     "hora": "2025-11-23T14:52:14.219000Z",
+     "nubes": 1.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20251123_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-11-23/aguas-abajo.webp",
+    "control-maipo": "img/2025-11-23/control-maipo.webp",
+    "centro": "img/2025-11-23/centro.webp",
+    "lo-barnechea": "img/2025-11-23/lo-barnechea.webp",
+    "san-francisco": "img/2025-11-23/san-francisco.webp",
+    "general": "img/2025-11-23/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.994
+   }
+  },
+  {
+   "fecha": "2025-11-25",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20251125_0_L2A",
+    "S2B_19HCD_20251125_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-11-28",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20251128_0_L2A",
+    "S2B_19HCD_20251128_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20251128_0_L2A",
+     "hora": "2025-11-28T14:52:11.867000Z",
+     "nubes": 17.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20251128_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20251128_0_L2A",
+     "hora": "2025-11-28T14:51:57.282000Z",
+     "nubes": 4.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20251128_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-11-28/aguas-abajo.webp",
+    "control-maipo": "img/2025-11-28/control-maipo.webp",
+    "centro": "img/2025-11-28/centro.webp",
+    "lo-barnechea": "img/2025-11-28/lo-barnechea.webp",
+    "san-francisco": "img/2025-11-28/san-francisco.webp",
+    "general": "img/2025-11-28/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.79,
+    "control-maipo": 0.977,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2025-11-30",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20251130_0_L2A",
+    "S2C_19HCD_20251130_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-12-02",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20251202_0_L2A",
+    "S2A_19HCD_20251202_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-12-03",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20251203_0_L2A",
+    "S2C_19HCD_20251203_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20251203_0_L2A",
+     "hora": "2025-12-03T14:52:26.559000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20251203_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20251203_0_L2A",
+     "hora": "2025-12-03T14:52:12.006000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20251203_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-12-03/aguas-abajo.webp",
+    "control-maipo": "img/2025-12-03/control-maipo.webp",
+    "centro": "img/2025-12-03/centro.webp",
+    "lo-barnechea": "img/2025-12-03/lo-barnechea.webp",
+    "san-francisco": "img/2025-12-03/san-francisco.webp",
+    "general": "img/2025-12-03/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2025-12-05",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20251205_1_L2A",
+    "S2A_19HCD_20251205_1_L2A",
+    "S2B_19HCC_20251205_0_L2A",
+    "S2B_19HCD_20251205_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20251205_1_L2A",
+     "hora": "2025-12-05T14:52:35.094000Z",
+     "nubes": 2.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20251205_1_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20251205_1_L2A",
+     "hora": "2025-12-05T14:52:20.518000Z",
+     "nubes": 7.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20251205_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-12-05/aguas-abajo.webp",
+    "control-maipo": "img/2025-12-05/control-maipo.webp",
+    "centro": "img/2025-12-05/centro.webp",
+    "lo-barnechea": "img/2025-12-05/lo-barnechea.webp",
+    "san-francisco": "img/2025-12-05/san-francisco.webp",
+    "general": "img/2025-12-05/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.99
+   }
+  },
+  {
+   "fecha": "2025-12-08",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20251208_0_L2A",
+    "S2B_19HCD_20251208_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20251208_0_L2A",
+     "hora": "2025-12-08T14:52:16.275000Z",
+     "nubes": 0.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20251208_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20251208_0_L2A",
+     "hora": "2025-12-08T14:52:01.716000Z",
+     "nubes": 1.9,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20251208_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-12-08/aguas-abajo.webp",
+    "control-maipo": "img/2025-12-08/control-maipo.webp",
+    "centro": "img/2025-12-08/centro.webp",
+    "lo-barnechea": "img/2025-12-08/lo-barnechea.webp",
+    "san-francisco": "img/2025-12-08/san-francisco.webp",
+    "general": "img/2025-12-08/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.996
+   }
+  },
+  {
+   "fecha": "2025-12-10",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20251210_0_L2A",
+    "S2C_19HCD_20251210_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-12-13",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20251213_0_L2A",
+    "S2C_19HCD_20251213_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20251213_0_L2A",
+     "hora": "2025-12-13T14:52:27.384000Z",
+     "nubes": 58.9,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20251213_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20251213_0_L2A",
+     "hora": "2025-12-13T14:52:12.843000Z",
+     "nubes": 4.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20251213_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-12-13/aguas-abajo.webp",
+    "control-maipo": "img/2025-12-13/control-maipo.webp",
+    "centro": "img/2025-12-13/centro.webp",
+    "lo-barnechea": "img/2025-12-13/lo-barnechea.webp",
+    "san-francisco": "img/2025-12-13/san-francisco.webp",
+    "general": "img/2025-12-13/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.905,
+    "control-maipo": 0.671,
+    "centro": 0.967,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2025-12-15",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20251215_0_L2A",
+    "S2B_19HCD_20251215_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-12-18",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20251218_0_L2A",
+    "S2B_19HCD_20251218_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20251218_0_L2A",
+     "hora": "2025-12-18T14:52:16.994000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20251218_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20251218_0_L2A",
+     "hora": "2025-12-18T14:52:02.427000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20251218_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-12-18/aguas-abajo.webp",
+    "control-maipo": "img/2025-12-18/control-maipo.webp",
+    "centro": "img/2025-12-18/centro.webp",
+    "lo-barnechea": "img/2025-12-18/lo-barnechea.webp",
+    "san-francisco": "img/2025-12-18/san-francisco.webp",
+    "general": "img/2025-12-18/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2025-12-20",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20251220_0_L2A",
+    "S2C_19HCD_20251220_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-12-22",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20251222_0_L2A",
+    "S2A_19HCD_20251222_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2025-12-23",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20251223_0_L2A",
+    "S2C_19HCD_20251223_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20251223_0_L2A",
+     "hora": "2025-12-23T14:52:26.724000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20251223_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20251223_0_L2A",
+     "hora": "2025-12-23T14:52:12.178000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20251223_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-12-23/aguas-abajo.webp",
+    "control-maipo": "img/2025-12-23/control-maipo.webp",
+    "centro": "img/2025-12-23/centro.webp",
+    "lo-barnechea": "img/2025-12-23/lo-barnechea.webp",
+    "san-francisco": "img/2025-12-23/san-francisco.webp",
+    "general": "img/2025-12-23/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2025-12-25",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20251225_1_L2A",
+    "S2A_19HCD_20251225_1_L2A",
+    "S2B_19HCC_20251225_0_L2A",
+    "S2B_19HCD_20251225_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20251225_1_L2A",
+     "hora": "2025-12-25T14:52:36.574000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20251225_1_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20251225_1_L2A",
+     "hora": "2025-12-25T14:52:24.115000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20251225_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-12-25/aguas-abajo.webp",
+    "control-maipo": "img/2025-12-25/control-maipo.webp",
+    "centro": "img/2025-12-25/centro.webp",
+    "lo-barnechea": "img/2025-12-25/lo-barnechea.webp",
+    "san-francisco": "img/2025-12-25/san-francisco.webp",
+    "general": "img/2025-12-25/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2025-12-28",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20251228_0_L2A",
+    "S2B_19HCD_20251228_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20251228_0_L2A",
+     "hora": "2025-12-28T14:52:18.489000Z",
+     "nubes": 0.7,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20251228_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20251228_0_L2A",
+     "hora": "2025-12-28T14:52:03.927000Z",
+     "nubes": 3.9,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20251228_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-12-28/aguas-abajo.webp",
+    "control-maipo": "img/2025-12-28/control-maipo.webp",
+    "centro": "img/2025-12-28/centro.webp",
+    "lo-barnechea": "img/2025-12-28/lo-barnechea.webp",
+    "san-francisco": "img/2025-12-28/san-francisco.webp",
+    "general": "img/2025-12-28/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.983
+   }
+  },
+  {
+   "fecha": "2025-12-30",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20251230_0_L2A",
+    "S2C_19HCD_20251230_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-10-01",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20261001_0_L2A",
+    "S2B_19HCD_20261001_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-10-04",
+   "periodo": "actual",
+   "estado": "nublado",
+   "revisados": [
+    "S2B_19HCC_20261004_0_L2A",
+    "S2B_19HCD_20261004_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20261004_0_L2A",
+     "hora": "2026-10-04T14:52:18.798000Z",
+     "nubes": 88.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20261004_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20261004_0_L2A",
+     "hora": "2026-10-04T14:52:04.240000Z",
+     "nubes": 92.9,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20261004_0_L2A"
+    }
+   ],
+   "imagenes": {},
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2026-10-06",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20261006_0_L2A",
+    "S2C_19HCD_20261006_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-10-09",
+   "periodo": "actual",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20261009_0_L2A",
+    "S2C_19HCD_20261009_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20261009_0_L2A",
+     "hora": "2026-10-09T14:52:20.667000Z",
+     "nubes": 37.9,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20261009_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20261009_0_L2A",
+     "hora": "2026-10-09T14:52:06.125000Z",
+     "nubes": 26.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20261009_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-10-09/aguas-abajo.webp",
+    "control-maipo": "img/2026-10-09/control-maipo.webp",
+    "centro": "img/2026-10-09/centro.webp",
+    "lo-barnechea": "img/2026-10-09/lo-barnechea.webp",
+    "san-francisco": "img/2026-10-09/san-francisco.webp",
+    "general": "img/2026-10-09/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.498,
+    "control-maipo": 0.467,
+    "centro": 0.12,
+    "lo-barnechea": 0.261,
+    "san-francisco": 0.645
+   }
+  },
+  {
+   "fecha": "2026-10-11",
+   "periodo": "actual",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20261011_1_L2A",
+    "S2A_19HCD_20261011_1_L2A",
+    "S2B_19HCC_20261011_0_L2A",
+    "S2B_19HCD_20261011_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20261011_1_L2A",
+     "hora": "2026-10-11T14:52:31.084000Z",
+     "nubes": 81.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20261011_1_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20261011_1_L2A",
+     "hora": "2026-10-11T14:52:16.523000Z",
+     "nubes": 76.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20261011_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "centro": "img/2026-10-11/centro.webp",
+    "lo-barnechea": "img/2026-10-11/lo-barnechea.webp",
+    "san-francisco": "img/2026-10-11/san-francisco.webp",
+    "general": "img/2026-10-11/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.023,
+    "control-maipo": 0.0,
+    "centro": 0.526,
+    "lo-barnechea": 0.818,
+    "san-francisco": 0.443
+   }
+  },
+  {
+   "fecha": "2026-10-14",
+   "periodo": "actual",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20261014_0_L2A",
+    "S2B_19HCD_20261014_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20261014_0_L2A",
+     "hora": "2026-10-14T14:52:17.828000Z",
+     "nubes": 3.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20261014_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20261014_0_L2A",
+     "hora": "2026-10-14T14:52:03.264000Z",
+     "nubes": 2.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20261014_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-10-14/aguas-abajo.webp",
+    "control-maipo": "img/2026-10-14/control-maipo.webp",
+    "centro": "img/2026-10-14/centro.webp",
+    "lo-barnechea": "img/2026-10-14/lo-barnechea.webp",
+    "san-francisco": "img/2026-10-14/san-francisco.webp",
+    "general": "img/2026-10-14/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.794
+   }
+  },
+  {
+   "fecha": "2026-10-16",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20261016_0_L2A",
+    "S2C_19HCD_20261016_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-10-18",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20261018_0_L2A",
+    "S2A_19HCD_20261018_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-10-19",
+   "periodo": "actual",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20261019_0_L2A",
+    "S2C_19HCD_20261019_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20261019_0_L2A",
+     "hora": "2026-10-19T14:52:19.475000Z",
+     "nubes": 98.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20261019_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20261019_0_L2A",
+     "hora": "2026-10-19T14:52:04.923000Z",
+     "nubes": 92.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20261019_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "centro": "img/2026-10-19/centro.webp",
+    "general": "img/2026-10-19/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.12,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2026-10-21",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20261021_0_L2A",
+    "S2B_19HCD_20261021_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-10-24",
+   "periodo": "actual",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20261024_0_L2A",
+    "S2B_19HCD_20261024_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20261024_0_L2A",
+     "hora": "2026-10-24T14:52:19.311000Z",
+     "nubes": 89.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20261024_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20261024_0_L2A",
+     "hora": "2026-10-24T14:52:04.755000Z",
+     "nubes": 67.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20261024_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-10-24/aguas-abajo.webp",
+    "control-maipo": "img/2026-10-24/control-maipo.webp",
+    "general": "img/2026-10-24/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.351,
+    "control-maipo": 0.141,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2026-10-26",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20261026_0_L2A",
+    "S2C_19HCD_20261026_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-10-29",
+   "periodo": "actual",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20261029_0_L2A",
+    "S2C_19HCD_20261029_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20261029_0_L2A",
+     "hora": "2026-10-29T14:52:16.805000Z",
+     "nubes": 46.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20261029_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20261029_0_L2A",
+     "hora": "2026-10-29T14:52:02.238000Z",
+     "nubes": 30.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20261029_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "lo-barnechea": "img/2026-10-29/lo-barnechea.webp",
+    "san-francisco": "img/2026-10-29/san-francisco.webp",
+    "general": "img/2026-10-29/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.008,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.823
+   }
+  },
+  {
+   "fecha": "2026-10-31",
+   "periodo": "actual",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20261031_1_L2A",
+    "S2A_19HCD_20261031_1_L2A",
+    "S2B_19HCC_20261031_0_L2A",
+    "S2B_19HCD_20261031_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20261031_1_L2A",
+     "hora": "2026-10-31T14:52:25.081000Z",
+     "nubes": 63.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20261031_1_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20261031_1_L2A",
+     "hora": "2026-10-31T14:52:10.500000Z",
+     "nubes": 60.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20261031_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "san-francisco": "img/2026-10-31/san-francisco.webp",
+    "general": "img/2026-10-31/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.191
+   }
+  },
+  {
+   "fecha": "2026-11-03",
+   "periodo": "actual",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20261103_0_L2A",
+    "S2B_19HCD_20261103_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20261103_0_L2A",
+     "hora": "2026-11-03T14:52:19.862000Z",
+     "nubes": 69.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20261103_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20261103_0_L2A",
+     "hora": "2026-11-03T14:52:05.304000Z",
+     "nubes": 60.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20261103_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-11-03/aguas-abajo.webp",
+    "control-maipo": "img/2026-11-03/control-maipo.webp",
+    "san-francisco": "img/2026-11-03/san-francisco.webp",
+    "general": "img/2026-11-03/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.237,
+    "control-maipo": 0.126,
+    "centro": 0.0,
+    "lo-barnechea": 0.019,
+    "san-francisco": 0.11
+   }
+  },
+  {
+   "fecha": "2026-11-05",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20261105_0_L2A",
+    "S2C_19HCD_20261105_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-11-08",
+   "periodo": "actual",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20261108_0_L2A",
+    "S2C_19HCC_20261108_1_L2A",
+    "S2C_19HCD_20261108_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20261108_0_L2A",
+     "hora": "2026-11-08T14:52:18.087000Z",
+     "nubes": 0.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20261108_0_L2A"
+    },
+    {
+     "id": "S2C_19HCC_20261108_1_L2A",
+     "hora": "2026-11-08T14:52:11.578000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20261108_1_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20261108_0_L2A",
+     "hora": "2026-11-08T14:52:00.707000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20261108_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-11-08/aguas-abajo.webp",
+    "control-maipo": "img/2026-11-08/control-maipo.webp",
+    "centro": "img/2026-11-08/centro.webp",
+    "lo-barnechea": "img/2026-11-08/lo-barnechea.webp",
+    "san-francisco": "img/2026-11-08/san-francisco.webp",
+    "general": "img/2026-11-08/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.83
+   }
+  },
+  {
+   "fecha": "2026-11-10",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20261110_0_L2A",
+    "S2B_19HCD_20261110_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-11-13",
+   "periodo": "actual",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20261113_0_L2A",
+    "S2B_19HCD_20261113_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20261113_0_L2A",
+     "hora": "2026-11-13T14:52:19.333000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20261113_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20261113_0_L2A",
+     "hora": "2026-11-13T14:52:04.761000Z",
+     "nubes": 1.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20261113_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-11-13/aguas-abajo.webp",
+    "control-maipo": "img/2026-11-13/control-maipo.webp",
+    "centro": "img/2026-11-13/centro.webp",
+    "lo-barnechea": "img/2026-11-13/lo-barnechea.webp",
+    "san-francisco": "img/2026-11-13/san-francisco.webp",
+    "general": "img/2026-11-13/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.84
+   }
+  },
+  {
+   "fecha": "2026-11-15",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20261115_0_L2A",
+    "S2C_19HCD_20261115_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-11-20",
+   "periodo": "actual",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20261120_1_L2A",
+    "S2A_19HCD_20261120_1_L2A",
+    "S2B_19HCC_20261120_0_L2A",
+    "S2B_19HCD_20261120_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20261120_1_L2A",
+     "hora": "2026-11-20T14:52:24.524000Z",
+     "nubes": 28.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20261120_1_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20261120_1_L2A",
+     "hora": "2026-11-20T14:52:09.971000Z",
+     "nubes": 80.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20261120_1_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-11-20/aguas-abajo.webp",
+    "control-maipo": "img/2026-11-20/control-maipo.webp",
+    "general": "img/2026-11-20/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.527,
+    "control-maipo": 0.272,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.056
+   }
+  },
+  {
+   "fecha": "2026-11-23",
+   "periodo": "actual",
+   "estado": "nublado",
+   "revisados": [
+    "S2B_19HCC_20261123_0_L2A",
+    "S2B_19HCD_20261123_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20261123_0_L2A",
+     "hora": "2026-11-23T14:52:21.371000Z",
+     "nubes": 79.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20261123_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20261123_0_L2A",
+     "hora": "2026-11-23T14:52:06.812000Z",
+     "nubes": 94.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20261123_0_L2A"
+    }
+   ],
+   "imagenes": {},
+   "despejado": {
+    "aguas-abajo": 0.02,
+    "control-maipo": 0.003,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2026-11-25",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20261125_0_L2A",
+    "S2C_19HCD_20261125_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-11-27",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20261127_0_L2A",
+    "S2A_19HCD_20261127_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-11-28",
+   "periodo": "actual",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20261128_0_L2A",
+    "S2C_19HCD_20261128_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20261128_0_L2A",
+     "hora": "2026-11-28T14:52:18.608000Z",
+     "nubes": 7.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20261128_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20261128_0_L2A",
+     "hora": "2026-11-28T14:52:04.048000Z",
+     "nubes": 0.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20261128_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-11-28/aguas-abajo.webp",
+    "control-maipo": "img/2026-11-28/control-maipo.webp",
+    "centro": "img/2026-11-28/centro.webp",
+    "lo-barnechea": "img/2026-11-28/lo-barnechea.webp",
+    "san-francisco": "img/2026-11-28/san-francisco.webp",
+    "general": "img/2026-11-28/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 0.884
+   }
+  },
+  {
+   "fecha": "2026-11-30",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20261130_0_L2A",
+    "S2B_19HCD_20261130_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-12-03",
+   "periodo": "actual",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20261203_0_L2A",
+    "S2B_19HCD_20261203_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20261203_0_L2A",
+     "hora": "2026-12-03T14:52:21.989000Z",
+     "nubes": 33.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20261203_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20261203_0_L2A",
+     "hora": "2026-12-03T14:52:07.428000Z",
+     "nubes": 31.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20261203_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-12-03/aguas-abajo.webp",
+    "control-maipo": "img/2026-12-03/control-maipo.webp",
+    "centro": "img/2026-12-03/centro.webp",
+    "lo-barnechea": "img/2026-12-03/lo-barnechea.webp",
+    "san-francisco": "img/2026-12-03/san-francisco.webp",
+    "general": "img/2026-12-03/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.105,
+    "control-maipo": 0.43,
+    "centro": 0.181,
+    "lo-barnechea": 0.545,
+    "san-francisco": 0.586
+   }
+  },
+  {
+   "fecha": "2026-12-05",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20261205_0_L2A",
+    "S2C_19HCD_20261205_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-12-08",
+   "periodo": "actual",
+   "estado": "nublado",
+   "revisados": [
+    "S2C_19HCC_20261208_0_L2A",
+    "S2C_19HCD_20261208_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20261208_0_L2A",
+     "hora": "2026-12-08T14:52:18.093000Z",
+     "nubes": 82.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20261208_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20261208_0_L2A",
+     "hora": "2026-12-08T14:52:03.525000Z",
+     "nubes": 81.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20261208_0_L2A"
+    }
+   ],
+   "imagenes": {},
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.085
+   }
+  },
+  {
+   "fecha": "2026-12-10",
+   "periodo": "actual",
+   "estado": "nublado",
+   "revisados": [
+    "S2A_19HCC_20261210_1_L2A",
+    "S2A_19HCD_20261210_1_L2A",
+    "S2B_19HCC_20261210_0_L2A",
+    "S2B_19HCD_20261210_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20261210_1_L2A",
+     "hora": "2026-12-10T14:52:20.786000Z",
+     "nubes": 99.9,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20261210_1_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20261210_1_L2A",
+     "hora": "2026-12-10T14:52:06.212000Z",
+     "nubes": 99.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20261210_1_L2A"
+    }
+   ],
+   "imagenes": {},
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2026-12-13",
+   "periodo": "actual",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20261213_0_L2A",
+    "S2B_19HCD_20261213_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20261213_0_L2A",
+     "hora": "2026-12-13T14:52:21.041000Z",
+     "nubes": 82.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20261213_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20261213_0_L2A",
+     "hora": "2026-12-13T14:52:06.469000Z",
+     "nubes": 71.7,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20261213_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-12-13/aguas-abajo.webp",
+    "control-maipo": "img/2026-12-13/control-maipo.webp",
+    "general": "img/2026-12-13/general.webp"
+   },
+   "despejado": {
+    "aguas-abajo": 0.115,
+    "control-maipo": 0.176,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.006
+   }
+  },
+  {
+   "fecha": "2026-12-15",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20261215_0_L2A",
+    "S2C_19HCD_20261215_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-12-17",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20261217_0_L2A",
+    "S2A_19HCD_20261217_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-12-18",
+   "periodo": "actual",
+   "estado": "nublado",
+   "revisados": [
+    "S2C_19HCC_20261218_0_L2A",
+    "S2C_19HCD_20261218_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20261218_0_L2A",
+     "hora": "2026-12-18T14:52:19.353000Z",
+     "nubes": 61.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20261218_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20261218_0_L2A",
+     "hora": "2026-12-18T14:52:04.787000Z",
+     "nubes": 98.7,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20261218_0_L2A"
+    }
+   ],
+   "imagenes": {},
+   "despejado": {
+    "aguas-abajo": 0.041,
+    "control-maipo": 0.018,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2026-12-20",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20261220_0_L2A",
+    "S2B_19HCD_20261220_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  },
+  {
+   "fecha": "2026-12-23",
+   "periodo": "actual",
+   "estado": "nublado",
+   "revisados": [
+    "S2B_19HCC_20261223_0_L2A",
+    "S2B_19HCD_20261223_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20261223_0_L2A",
+     "hora": "2026-12-23T14:52:20.946000Z",
+     "nubes": 100.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20261223_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20261223_0_L2A",
+     "hora": "2026-12-23T14:52:06.369000Z",
+     "nubes": 100.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20261223_0_L2A"
+    }
+   ],
+   "imagenes": {},
+   "despejado": {
+    "aguas-abajo": 0.0,
+    "control-maipo": 0.0,
+    "centro": 0.0,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.0
+   }
+  },
+  {
+   "fecha": "2026-12-25",
+   "periodo": "actual",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20261225_0_L2A",
+    "S2C_19HCD_20261225_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {}
+  }
+ ]
+}
