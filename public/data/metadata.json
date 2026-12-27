@@ -67,10 +67,10 @@
    -33.203905
   ],
   "general": [
-   -71.038445,
-   -33.821909,
-   -70.2805,
-   -33.195385
+   -71.027438,
+   -33.81278,
+   -70.291358,
+   -33.204572
   ]
  },
  "fechas": [
@@ -126,9 +126,27 @@
     "control-maipo": "img/2023-10-05/control-maipo.webp",
     "centro": "img/2023-10-05/centro.webp",
     "lo-barnechea": "img/2023-10-05/lo-barnechea.webp",
-    "san-francisco": "img/2023-10-05/san-francisco.webp",
-    "general": "img/2023-10-05/general.webp"
+    "san-francisco": "img/2023-10-05/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2023-10-05/aguas-abajo.webp",
+     "agua/2023-10-05/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2023-10-05/control-maipo.webp",
+     "agua/2023-10-05/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2023-10-05/centro.webp",
+     "agua/2023-10-05/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2023-10-05/lo-barnechea.webp",
+     "agua/2023-10-05/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -217,9 +235,27 @@
     "control-maipo": "img/2023-10-15/control-maipo.webp",
     "centro": "img/2023-10-15/centro.webp",
     "lo-barnechea": "img/2023-10-15/lo-barnechea.webp",
-    "san-francisco": "img/2023-10-15/san-francisco.webp",
-    "general": "img/2023-10-15/general.webp"
+    "san-francisco": "img/2023-10-15/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2023-10-15/aguas-abajo.webp",
+     "agua/2023-10-15/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2023-10-15/control-maipo.webp",
+     "agua/2023-10-15/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2023-10-15/centro.webp",
+     "agua/2023-10-15/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2023-10-15/lo-barnechea.webp",
+     "agua/2023-10-15/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -304,9 +340,15 @@
     }
    ],
    "imagenes": {
-    "control-maipo": "img/2023-10-25/control-maipo.webp",
-    "general": "img/2023-10-25/general.webp"
+    "control-maipo": "img/2023-10-25/control-maipo.webp"
    },
+   "agua": {
+    "control-maipo": [
+     "agua/2023-10-25/control-maipo.webp",
+     "agua/2023-10-25/control-maipo-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.0,
     "control-maipo": 0.109,
@@ -349,9 +391,15 @@
     }
    ],
    "imagenes": {
-    "control-maipo": "img/2023-10-30/control-maipo.webp",
-    "general": "img/2023-10-30/general.webp"
+    "control-maipo": "img/2023-10-30/control-maipo.webp"
    },
+   "agua": {
+    "control-maipo": [
+     "agua/2023-10-30/control-maipo.webp",
+     "agua/2023-10-30/control-maipo-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.0,
     "control-maipo": 0.123,
@@ -398,9 +446,27 @@
     "control-maipo": "img/2023-11-04/control-maipo.webp",
     "centro": "img/2023-11-04/centro.webp",
     "lo-barnechea": "img/2023-11-04/lo-barnechea.webp",
-    "san-francisco": "img/2023-11-04/san-francisco.webp",
-    "general": "img/2023-11-04/general.webp"
+    "san-francisco": "img/2023-11-04/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2023-11-04/aguas-abajo.webp",
+     "agua/2023-11-04/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2023-11-04/control-maipo.webp",
+     "agua/2023-11-04/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2023-11-04/centro.webp",
+     "agua/2023-11-04/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2023-11-04/lo-barnechea.webp",
+     "agua/2023-11-04/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -485,9 +551,10 @@
     }
    ],
    "imagenes": {
-    "san-francisco": "img/2023-11-14/san-francisco.webp",
-    "general": "img/2023-11-14/general.webp"
+    "san-francisco": "img/2023-11-14/san-francisco.webp"
    },
+   "agua": {},
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.015,
     "control-maipo": 0.0,
@@ -534,9 +601,27 @@
     "control-maipo": "img/2023-11-19/control-maipo.webp",
     "centro": "img/2023-11-19/centro.webp",
     "lo-barnechea": "img/2023-11-19/lo-barnechea.webp",
-    "san-francisco": "img/2023-11-19/san-francisco.webp",
-    "general": "img/2023-11-19/general.webp"
+    "san-francisco": "img/2023-11-19/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2023-11-19/aguas-abajo.webp",
+     "agua/2023-11-19/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2023-11-19/control-maipo.webp",
+     "agua/2023-11-19/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2023-11-19/centro.webp",
+     "agua/2023-11-19/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2023-11-19/lo-barnechea.webp",
+     "agua/2023-11-19/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -597,9 +682,27 @@
     "control-maipo": "img/2023-11-24/control-maipo.webp",
     "centro": "img/2023-11-24/centro.webp",
     "lo-barnechea": "img/2023-11-24/lo-barnechea.webp",
-    "san-francisco": "img/2023-11-24/san-francisco.webp",
-    "general": "img/2023-11-24/general.webp"
+    "san-francisco": "img/2023-11-24/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2023-11-24/aguas-abajo.webp",
+     "agua/2023-11-24/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2023-11-24/control-maipo.webp",
+     "agua/2023-11-24/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2023-11-24/centro.webp",
+     "agua/2023-11-24/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2023-11-24/lo-barnechea.webp",
+     "agua/2023-11-24/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -646,9 +749,27 @@
     "control-maipo": "img/2023-11-29/control-maipo.webp",
     "centro": "img/2023-11-29/centro.webp",
     "lo-barnechea": "img/2023-11-29/lo-barnechea.webp",
-    "san-francisco": "img/2023-11-29/san-francisco.webp",
-    "general": "img/2023-11-29/general.webp"
+    "san-francisco": "img/2023-11-29/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2023-11-29/aguas-abajo.webp",
+     "agua/2023-11-29/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2023-11-29/control-maipo.webp",
+     "agua/2023-11-29/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2023-11-29/centro.webp",
+     "agua/2023-11-29/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2023-11-29/lo-barnechea.webp",
+     "agua/2023-11-29/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -695,9 +816,27 @@
     "control-maipo": "img/2023-12-04/control-maipo.webp",
     "centro": "img/2023-12-04/centro.webp",
     "lo-barnechea": "img/2023-12-04/lo-barnechea.webp",
-    "san-francisco": "img/2023-12-04/san-francisco.webp",
-    "general": "img/2023-12-04/general.webp"
+    "san-francisco": "img/2023-12-04/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2023-12-04/aguas-abajo.webp",
+     "agua/2023-12-04/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2023-12-04/control-maipo.webp",
+     "agua/2023-12-04/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2023-12-04/centro.webp",
+     "agua/2023-12-04/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2023-12-04/lo-barnechea.webp",
+     "agua/2023-12-04/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -744,9 +883,27 @@
     "control-maipo": "img/2023-12-09/control-maipo.webp",
     "centro": "img/2023-12-09/centro.webp",
     "lo-barnechea": "img/2023-12-09/lo-barnechea.webp",
-    "san-francisco": "img/2023-12-09/san-francisco.webp",
-    "general": "img/2023-12-09/general.webp"
+    "san-francisco": "img/2023-12-09/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2023-12-09/aguas-abajo.webp",
+     "agua/2023-12-09/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2023-12-09/control-maipo.webp",
+     "agua/2023-12-09/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2023-12-09/centro.webp",
+     "agua/2023-12-09/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2023-12-09/lo-barnechea.webp",
+     "agua/2023-12-09/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -793,9 +950,27 @@
     "control-maipo": "img/2023-12-14/control-maipo.webp",
     "centro": "img/2023-12-14/centro.webp",
     "lo-barnechea": "img/2023-12-14/lo-barnechea.webp",
-    "san-francisco": "img/2023-12-14/san-francisco.webp",
-    "general": "img/2023-12-14/general.webp"
+    "san-francisco": "img/2023-12-14/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2023-12-14/aguas-abajo.webp",
+     "agua/2023-12-14/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2023-12-14/control-maipo.webp",
+     "agua/2023-12-14/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2023-12-14/centro.webp",
+     "agua/2023-12-14/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2023-12-14/lo-barnechea.webp",
+     "agua/2023-12-14/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -842,9 +1017,27 @@
     "control-maipo": "img/2023-12-19/control-maipo.webp",
     "centro": "img/2023-12-19/centro.webp",
     "lo-barnechea": "img/2023-12-19/lo-barnechea.webp",
-    "san-francisco": "img/2023-12-19/san-francisco.webp",
-    "general": "img/2023-12-19/general.webp"
+    "san-francisco": "img/2023-12-19/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2023-12-19/aguas-abajo.webp",
+     "agua/2023-12-19/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2023-12-19/control-maipo.webp",
+     "agua/2023-12-19/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2023-12-19/centro.webp",
+     "agua/2023-12-19/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2023-12-19/lo-barnechea.webp",
+     "agua/2023-12-19/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -891,9 +1084,27 @@
     "control-maipo": "img/2023-12-24/control-maipo.webp",
     "centro": "img/2023-12-24/centro.webp",
     "lo-barnechea": "img/2023-12-24/lo-barnechea.webp",
-    "san-francisco": "img/2023-12-24/san-francisco.webp",
-    "general": "img/2023-12-24/general.webp"
+    "san-francisco": "img/2023-12-24/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2023-12-24/aguas-abajo.webp",
+     "agua/2023-12-24/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2023-12-24/control-maipo.webp",
+     "agua/2023-12-24/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2023-12-24/centro.webp",
+     "agua/2023-12-24/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2023-12-24/lo-barnechea.webp",
+     "agua/2023-12-24/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -940,9 +1151,27 @@
     "control-maipo": "img/2023-12-29/control-maipo.webp",
     "centro": "img/2023-12-29/centro.webp",
     "lo-barnechea": "img/2023-12-29/lo-barnechea.webp",
-    "san-francisco": "img/2023-12-29/san-francisco.webp",
-    "general": "img/2023-12-29/general.webp"
+    "san-francisco": "img/2023-12-29/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2023-12-29/aguas-abajo.webp",
+     "agua/2023-12-29/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2023-12-29/control-maipo.webp",
+     "agua/2023-12-29/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2023-12-29/centro.webp",
+     "agua/2023-12-29/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2023-12-29/lo-barnechea.webp",
+     "agua/2023-12-29/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.997,
     "control-maipo": 1.0,
@@ -1000,9 +1229,27 @@
     "control-maipo": "img/2024-10-04/control-maipo.webp",
     "centro": "img/2024-10-04/centro.webp",
     "lo-barnechea": "img/2024-10-04/lo-barnechea.webp",
-    "san-francisco": "img/2024-10-04/san-francisco.webp",
-    "general": "img/2024-10-04/general.webp"
+    "san-francisco": "img/2024-10-04/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-10-04/aguas-abajo.webp",
+     "agua/2024-10-04/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-10-04/control-maipo.webp",
+     "agua/2024-10-04/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-10-04/centro.webp",
+     "agua/2024-10-04/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-10-04/lo-barnechea.webp",
+     "agua/2024-10-04/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -1149,9 +1396,27 @@
     "control-maipo": "img/2024-10-19/control-maipo.webp",
     "centro": "img/2024-10-19/centro.webp",
     "lo-barnechea": "img/2024-10-19/lo-barnechea.webp",
-    "san-francisco": "img/2024-10-19/san-francisco.webp",
-    "general": "img/2024-10-19/general.webp"
+    "san-francisco": "img/2024-10-19/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-10-19/aguas-abajo.webp",
+     "agua/2024-10-19/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-10-19/control-maipo.webp",
+     "agua/2024-10-19/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-10-19/centro.webp",
+     "agua/2024-10-19/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-10-19/lo-barnechea.webp",
+     "agua/2024-10-19/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.879,
     "control-maipo": 0.859,
@@ -1198,9 +1463,27 @@
     "control-maipo": "img/2024-10-24/control-maipo.webp",
     "centro": "img/2024-10-24/centro.webp",
     "lo-barnechea": "img/2024-10-24/lo-barnechea.webp",
-    "san-francisco": "img/2024-10-24/san-francisco.webp",
-    "general": "img/2024-10-24/general.webp"
+    "san-francisco": "img/2024-10-24/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-10-24/aguas-abajo.webp",
+     "agua/2024-10-24/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-10-24/control-maipo.webp",
+     "agua/2024-10-24/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-10-24/centro.webp",
+     "agua/2024-10-24/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-10-24/lo-barnechea.webp",
+     "agua/2024-10-24/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -1247,9 +1530,27 @@
     "control-maipo": "img/2024-10-29/control-maipo.webp",
     "centro": "img/2024-10-29/centro.webp",
     "lo-barnechea": "img/2024-10-29/lo-barnechea.webp",
-    "san-francisco": "img/2024-10-29/san-francisco.webp",
-    "general": "img/2024-10-29/general.webp"
+    "san-francisco": "img/2024-10-29/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-10-29/aguas-abajo.webp",
+     "agua/2024-10-29/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-10-29/control-maipo.webp",
+     "agua/2024-10-29/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-10-29/centro.webp",
+     "agua/2024-10-29/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-10-29/lo-barnechea.webp",
+     "agua/2024-10-29/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.735,
     "control-maipo": 0.498,
@@ -1292,9 +1593,15 @@
     }
    ],
    "imagenes": {
-    "aguas-abajo": "img/2024-11-03/aguas-abajo.webp",
-    "general": "img/2024-11-03/general.webp"
+    "aguas-abajo": "img/2024-11-03/aguas-abajo.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-11-03/aguas-abajo.webp",
+     "agua/2024-11-03/aguas-abajo-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.162,
     "control-maipo": 0.09,
@@ -1357,9 +1664,27 @@
     "control-maipo": "img/2024-11-08/control-maipo.webp",
     "centro": "img/2024-11-08/centro.webp",
     "lo-barnechea": "img/2024-11-08/lo-barnechea.webp",
-    "san-francisco": "img/2024-11-08/san-francisco.webp",
-    "general": "img/2024-11-08/general.webp"
+    "san-francisco": "img/2024-11-08/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-11-08/aguas-abajo.webp",
+     "agua/2024-11-08/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-11-08/control-maipo.webp",
+     "agua/2024-11-08/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-11-08/centro.webp",
+     "agua/2024-11-08/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-11-08/lo-barnechea.webp",
+     "agua/2024-11-08/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.745,
     "control-maipo": 0.772,
@@ -1406,9 +1731,27 @@
     "control-maipo": "img/2024-11-13/control-maipo.webp",
     "centro": "img/2024-11-13/centro.webp",
     "lo-barnechea": "img/2024-11-13/lo-barnechea.webp",
-    "san-francisco": "img/2024-11-13/san-francisco.webp",
-    "general": "img/2024-11-13/general.webp"
+    "san-francisco": "img/2024-11-13/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-11-13/aguas-abajo.webp",
+     "agua/2024-11-13/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-11-13/control-maipo.webp",
+     "agua/2024-11-13/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-11-13/centro.webp",
+     "agua/2024-11-13/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-11-13/lo-barnechea.webp",
+     "agua/2024-11-13/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -1471,9 +1814,27 @@
     "control-maipo": "img/2024-11-18/control-maipo.webp",
     "centro": "img/2024-11-18/centro.webp",
     "lo-barnechea": "img/2024-11-18/lo-barnechea.webp",
-    "san-francisco": "img/2024-11-18/san-francisco.webp",
-    "general": "img/2024-11-18/general.webp"
+    "san-francisco": "img/2024-11-18/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-11-18/aguas-abajo.webp",
+     "agua/2024-11-18/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-11-18/control-maipo.webp",
+     "agua/2024-11-18/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-11-18/centro.webp",
+     "agua/2024-11-18/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-11-18/lo-barnechea.webp",
+     "agua/2024-11-18/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.981,
     "control-maipo": 0.908,
@@ -1520,9 +1881,27 @@
     "control-maipo": "img/2024-11-23/control-maipo.webp",
     "centro": "img/2024-11-23/centro.webp",
     "lo-barnechea": "img/2024-11-23/lo-barnechea.webp",
-    "san-francisco": "img/2024-11-23/san-francisco.webp",
-    "general": "img/2024-11-23/general.webp"
+    "san-francisco": "img/2024-11-23/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-11-23/aguas-abajo.webp",
+     "agua/2024-11-23/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-11-23/control-maipo.webp",
+     "agua/2024-11-23/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-11-23/centro.webp",
+     "agua/2024-11-23/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-11-23/lo-barnechea.webp",
+     "agua/2024-11-23/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -1583,9 +1962,27 @@
     "control-maipo": "img/2024-11-28/control-maipo.webp",
     "centro": "img/2024-11-28/centro.webp",
     "lo-barnechea": "img/2024-11-28/lo-barnechea.webp",
-    "san-francisco": "img/2024-11-28/san-francisco.webp",
-    "general": "img/2024-11-28/general.webp"
+    "san-francisco": "img/2024-11-28/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-11-28/aguas-abajo.webp",
+     "agua/2024-11-28/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-11-28/control-maipo.webp",
+     "agua/2024-11-28/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-11-28/centro.webp",
+     "agua/2024-11-28/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-11-28/lo-barnechea.webp",
+     "agua/2024-11-28/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -1632,9 +2029,27 @@
     "control-maipo": "img/2024-12-03/control-maipo.webp",
     "centro": "img/2024-12-03/centro.webp",
     "lo-barnechea": "img/2024-12-03/lo-barnechea.webp",
-    "san-francisco": "img/2024-12-03/san-francisco.webp",
-    "general": "img/2024-12-03/general.webp"
+    "san-francisco": "img/2024-12-03/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-12-03/aguas-abajo.webp",
+     "agua/2024-12-03/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-12-03/control-maipo.webp",
+     "agua/2024-12-03/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-12-03/centro.webp",
+     "agua/2024-12-03/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-12-03/lo-barnechea.webp",
+     "agua/2024-12-03/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -1697,9 +2112,27 @@
     "control-maipo": "img/2024-12-08/control-maipo.webp",
     "centro": "img/2024-12-08/centro.webp",
     "lo-barnechea": "img/2024-12-08/lo-barnechea.webp",
-    "san-francisco": "img/2024-12-08/san-francisco.webp",
-    "general": "img/2024-12-08/general.webp"
+    "san-francisco": "img/2024-12-08/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-12-08/aguas-abajo.webp",
+     "agua/2024-12-08/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-12-08/control-maipo.webp",
+     "agua/2024-12-08/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-12-08/centro.webp",
+     "agua/2024-12-08/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-12-08/lo-barnechea.webp",
+     "agua/2024-12-08/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -1746,9 +2179,27 @@
     "control-maipo": "img/2024-12-13/control-maipo.webp",
     "centro": "img/2024-12-13/centro.webp",
     "lo-barnechea": "img/2024-12-13/lo-barnechea.webp",
-    "san-francisco": "img/2024-12-13/san-francisco.webp",
-    "general": "img/2024-12-13/general.webp"
+    "san-francisco": "img/2024-12-13/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-12-13/aguas-abajo.webp",
+     "agua/2024-12-13/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-12-13/control-maipo.webp",
+     "agua/2024-12-13/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-12-13/centro.webp",
+     "agua/2024-12-13/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-12-13/lo-barnechea.webp",
+     "agua/2024-12-13/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -1834,9 +2285,27 @@
     "control-maipo": "img/2024-12-18/control-maipo.webp",
     "centro": "img/2024-12-18/centro.webp",
     "lo-barnechea": "img/2024-12-18/lo-barnechea.webp",
-    "san-francisco": "img/2024-12-18/san-francisco.webp",
-    "general": "img/2024-12-18/general.webp"
+    "san-francisco": "img/2024-12-18/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-12-18/aguas-abajo.webp",
+     "agua/2024-12-18/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-12-18/control-maipo.webp",
+     "agua/2024-12-18/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-12-18/centro.webp",
+     "agua/2024-12-18/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-12-18/lo-barnechea.webp",
+     "agua/2024-12-18/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -1883,9 +2352,27 @@
     "control-maipo": "img/2024-12-23/control-maipo.webp",
     "centro": "img/2024-12-23/centro.webp",
     "lo-barnechea": "img/2024-12-23/lo-barnechea.webp",
-    "san-francisco": "img/2024-12-23/san-francisco.webp",
-    "general": "img/2024-12-23/general.webp"
+    "san-francisco": "img/2024-12-23/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-12-23/aguas-abajo.webp",
+     "agua/2024-12-23/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-12-23/control-maipo.webp",
+     "agua/2024-12-23/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-12-23/centro.webp",
+     "agua/2024-12-23/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-12-23/lo-barnechea.webp",
+     "agua/2024-12-23/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -1932,9 +2419,27 @@
     "control-maipo": "img/2024-12-28/control-maipo.webp",
     "centro": "img/2024-12-28/centro.webp",
     "lo-barnechea": "img/2024-12-28/lo-barnechea.webp",
-    "san-francisco": "img/2024-12-28/san-francisco.webp",
-    "general": "img/2024-12-28/general.webp"
+    "san-francisco": "img/2024-12-28/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-12-28/aguas-abajo.webp",
+     "agua/2024-12-28/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-12-28/control-maipo.webp",
+     "agua/2024-12-28/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-12-28/centro.webp",
+     "agua/2024-12-28/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-12-28/lo-barnechea.webp",
+     "agua/2024-12-28/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -2036,9 +2541,27 @@
     "control-maipo": "img/2025-10-06/control-maipo.webp",
     "centro": "img/2025-10-06/centro.webp",
     "lo-barnechea": "img/2025-10-06/lo-barnechea.webp",
-    "san-francisco": "img/2025-10-06/san-francisco.webp",
-    "general": "img/2025-10-06/general.webp"
+    "san-francisco": "img/2025-10-06/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-10-06/aguas-abajo.webp",
+     "agua/2025-10-06/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-10-06/control-maipo.webp",
+     "agua/2025-10-06/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-10-06/centro.webp",
+     "agua/2025-10-06/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-10-06/lo-barnechea.webp",
+     "agua/2025-10-06/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -2074,9 +2597,27 @@
     "control-maipo": "img/2025-10-09/control-maipo.webp",
     "centro": "img/2025-10-09/centro.webp",
     "lo-barnechea": "img/2025-10-09/lo-barnechea.webp",
-    "san-francisco": "img/2025-10-09/san-francisco.webp",
-    "general": "img/2025-10-09/general.webp"
+    "san-francisco": "img/2025-10-09/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-10-09/aguas-abajo.webp",
+     "agua/2025-10-09/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-10-09/control-maipo.webp",
+     "agua/2025-10-09/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-10-09/centro.webp",
+     "agua/2025-10-09/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-10-09/lo-barnechea.webp",
+     "agua/2025-10-09/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -2123,9 +2664,27 @@
     "control-maipo": "img/2025-10-14/control-maipo.webp",
     "centro": "img/2025-10-14/centro.webp",
     "lo-barnechea": "img/2025-10-14/lo-barnechea.webp",
-    "san-francisco": "img/2025-10-14/san-francisco.webp",
-    "general": "img/2025-10-14/general.webp"
+    "san-francisco": "img/2025-10-14/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-10-14/aguas-abajo.webp",
+     "agua/2025-10-14/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-10-14/control-maipo.webp",
+     "agua/2025-10-14/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-10-14/centro.webp",
+     "agua/2025-10-14/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-10-14/lo-barnechea.webp",
+     "agua/2025-10-14/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -2168,9 +2727,15 @@
     }
    ],
    "imagenes": {
-    "centro": "img/2025-10-19/centro.webp",
-    "general": "img/2025-10-19/general.webp"
+    "centro": "img/2025-10-19/centro.webp"
    },
+   "agua": {
+    "centro": [
+     "agua/2025-10-19/centro.webp",
+     "agua/2025-10-19/centro-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.0,
     "control-maipo": 0.0,
@@ -2261,9 +2826,27 @@
     "control-maipo": "img/2025-10-26/control-maipo.webp",
     "centro": "img/2025-10-26/centro.webp",
     "lo-barnechea": "img/2025-10-26/lo-barnechea.webp",
-    "san-francisco": "img/2025-10-26/san-francisco.webp",
-    "general": "img/2025-10-26/general.webp"
+    "san-francisco": "img/2025-10-26/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-10-26/aguas-abajo.webp",
+     "agua/2025-10-26/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-10-26/control-maipo.webp",
+     "agua/2025-10-26/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-10-26/centro.webp",
+     "agua/2025-10-26/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-10-26/lo-barnechea.webp",
+     "agua/2025-10-26/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -2299,9 +2882,27 @@
     "control-maipo": "img/2025-10-29/control-maipo.webp",
     "centro": "img/2025-10-29/centro.webp",
     "lo-barnechea": "img/2025-10-29/lo-barnechea.webp",
-    "san-francisco": "img/2025-10-29/san-francisco.webp",
-    "general": "img/2025-10-29/general.webp"
+    "san-francisco": "img/2025-10-29/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-10-29/aguas-abajo.webp",
+     "agua/2025-10-29/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-10-29/control-maipo.webp",
+     "agua/2025-10-29/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-10-29/centro.webp",
+     "agua/2025-10-29/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-10-29/lo-barnechea.webp",
+     "agua/2025-10-29/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.814,
     "control-maipo": 0.632,
@@ -2348,9 +2949,27 @@
     "control-maipo": "img/2025-11-03/control-maipo.webp",
     "centro": "img/2025-11-03/centro.webp",
     "lo-barnechea": "img/2025-11-03/lo-barnechea.webp",
-    "san-francisco": "img/2025-11-03/san-francisco.webp",
-    "general": "img/2025-11-03/general.webp"
+    "san-francisco": "img/2025-11-03/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-11-03/aguas-abajo.webp",
+     "agua/2025-11-03/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-11-03/control-maipo.webp",
+     "agua/2025-11-03/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-11-03/centro.webp",
+     "agua/2025-11-03/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-11-03/lo-barnechea.webp",
+     "agua/2025-11-03/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.305,
     "control-maipo": 0.601,
@@ -2397,9 +3016,27 @@
     "control-maipo": "img/2025-11-08/control-maipo.webp",
     "centro": "img/2025-11-08/centro.webp",
     "lo-barnechea": "img/2025-11-08/lo-barnechea.webp",
-    "san-francisco": "img/2025-11-08/san-francisco.webp",
-    "general": "img/2025-11-08/general.webp"
+    "san-francisco": "img/2025-11-08/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-11-08/aguas-abajo.webp",
+     "agua/2025-11-08/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-11-08/control-maipo.webp",
+     "agua/2025-11-08/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-11-08/centro.webp",
+     "agua/2025-11-08/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-11-08/lo-barnechea.webp",
+     "agua/2025-11-08/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -2457,9 +3094,27 @@
     "control-maipo": "img/2025-11-13/control-maipo.webp",
     "centro": "img/2025-11-13/centro.webp",
     "lo-barnechea": "img/2025-11-13/lo-barnechea.webp",
-    "san-francisco": "img/2025-11-13/san-francisco.webp",
-    "general": "img/2025-11-13/general.webp"
+    "san-francisco": "img/2025-11-13/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-11-13/aguas-abajo.webp",
+     "agua/2025-11-13/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-11-13/control-maipo.webp",
+     "agua/2025-11-13/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-11-13/centro.webp",
+     "agua/2025-11-13/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-11-13/lo-barnechea.webp",
+     "agua/2025-11-13/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.918,
     "control-maipo": 0.303,
@@ -2496,9 +3151,23 @@
     "aguas-abajo": "img/2025-11-15/aguas-abajo.webp",
     "centro": "img/2025-11-15/centro.webp",
     "lo-barnechea": "img/2025-11-15/lo-barnechea.webp",
-    "san-francisco": "img/2025-11-15/san-francisco.webp",
-    "general": "img/2025-11-15/general.webp"
+    "san-francisco": "img/2025-11-15/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-11-15/aguas-abajo.webp",
+     "agua/2025-11-15/aguas-abajo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-11-15/centro.webp",
+     "agua/2025-11-15/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-11-15/lo-barnechea.webp",
+     "agua/2025-11-15/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.351,
     "control-maipo": 0.005,
@@ -2534,9 +3203,27 @@
     "control-maipo": "img/2025-11-18/control-maipo.webp",
     "centro": "img/2025-11-18/centro.webp",
     "lo-barnechea": "img/2025-11-18/lo-barnechea.webp",
-    "san-francisco": "img/2025-11-18/san-francisco.webp",
-    "general": "img/2025-11-18/general.webp"
+    "san-francisco": "img/2025-11-18/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-11-18/aguas-abajo.webp",
+     "agua/2025-11-18/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-11-18/control-maipo.webp",
+     "agua/2025-11-18/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-11-18/centro.webp",
+     "agua/2025-11-18/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-11-18/lo-barnechea.webp",
+     "agua/2025-11-18/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -2583,9 +3270,27 @@
     "control-maipo": "img/2025-11-23/control-maipo.webp",
     "centro": "img/2025-11-23/centro.webp",
     "lo-barnechea": "img/2025-11-23/lo-barnechea.webp",
-    "san-francisco": "img/2025-11-23/san-francisco.webp",
-    "general": "img/2025-11-23/general.webp"
+    "san-francisco": "img/2025-11-23/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-11-23/aguas-abajo.webp",
+     "agua/2025-11-23/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-11-23/control-maipo.webp",
+     "agua/2025-11-23/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-11-23/centro.webp",
+     "agua/2025-11-23/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-11-23/lo-barnechea.webp",
+     "agua/2025-11-23/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -2632,9 +3337,27 @@
     "control-maipo": "img/2025-11-28/control-maipo.webp",
     "centro": "img/2025-11-28/centro.webp",
     "lo-barnechea": "img/2025-11-28/lo-barnechea.webp",
-    "san-francisco": "img/2025-11-28/san-francisco.webp",
-    "general": "img/2025-11-28/general.webp"
+    "san-francisco": "img/2025-11-28/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-11-28/aguas-abajo.webp",
+     "agua/2025-11-28/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-11-28/control-maipo.webp",
+     "agua/2025-11-28/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-11-28/centro.webp",
+     "agua/2025-11-28/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-11-28/lo-barnechea.webp",
+     "agua/2025-11-28/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.79,
     "control-maipo": 0.977,
@@ -2692,9 +3415,27 @@
     "control-maipo": "img/2025-12-03/control-maipo.webp",
     "centro": "img/2025-12-03/centro.webp",
     "lo-barnechea": "img/2025-12-03/lo-barnechea.webp",
-    "san-francisco": "img/2025-12-03/san-francisco.webp",
-    "general": "img/2025-12-03/general.webp"
+    "san-francisco": "img/2025-12-03/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-12-03/aguas-abajo.webp",
+     "agua/2025-12-03/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-12-03/control-maipo.webp",
+     "agua/2025-12-03/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-12-03/centro.webp",
+     "agua/2025-12-03/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-12-03/lo-barnechea.webp",
+     "agua/2025-12-03/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -2732,9 +3473,27 @@
     "control-maipo": "img/2025-12-05/control-maipo.webp",
     "centro": "img/2025-12-05/centro.webp",
     "lo-barnechea": "img/2025-12-05/lo-barnechea.webp",
-    "san-francisco": "img/2025-12-05/san-francisco.webp",
-    "general": "img/2025-12-05/general.webp"
+    "san-francisco": "img/2025-12-05/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-12-05/aguas-abajo.webp",
+     "agua/2025-12-05/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-12-05/control-maipo.webp",
+     "agua/2025-12-05/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-12-05/centro.webp",
+     "agua/2025-12-05/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-12-05/lo-barnechea.webp",
+     "agua/2025-12-05/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -2770,9 +3529,27 @@
     "control-maipo": "img/2025-12-08/control-maipo.webp",
     "centro": "img/2025-12-08/centro.webp",
     "lo-barnechea": "img/2025-12-08/lo-barnechea.webp",
-    "san-francisco": "img/2025-12-08/san-francisco.webp",
-    "general": "img/2025-12-08/general.webp"
+    "san-francisco": "img/2025-12-08/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-12-08/aguas-abajo.webp",
+     "agua/2025-12-08/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-12-08/control-maipo.webp",
+     "agua/2025-12-08/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-12-08/centro.webp",
+     "agua/2025-12-08/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-12-08/lo-barnechea.webp",
+     "agua/2025-12-08/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -2819,9 +3596,27 @@
     "control-maipo": "img/2025-12-13/control-maipo.webp",
     "centro": "img/2025-12-13/centro.webp",
     "lo-barnechea": "img/2025-12-13/lo-barnechea.webp",
-    "san-francisco": "img/2025-12-13/san-francisco.webp",
-    "general": "img/2025-12-13/general.webp"
+    "san-francisco": "img/2025-12-13/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-12-13/aguas-abajo.webp",
+     "agua/2025-12-13/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-12-13/control-maipo.webp",
+     "agua/2025-12-13/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-12-13/centro.webp",
+     "agua/2025-12-13/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-12-13/lo-barnechea.webp",
+     "agua/2025-12-13/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.905,
     "control-maipo": 0.671,
@@ -2868,9 +3663,27 @@
     "control-maipo": "img/2025-12-18/control-maipo.webp",
     "centro": "img/2025-12-18/centro.webp",
     "lo-barnechea": "img/2025-12-18/lo-barnechea.webp",
-    "san-francisco": "img/2025-12-18/san-francisco.webp",
-    "general": "img/2025-12-18/general.webp"
+    "san-francisco": "img/2025-12-18/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-12-18/aguas-abajo.webp",
+     "agua/2025-12-18/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-12-18/control-maipo.webp",
+     "agua/2025-12-18/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-12-18/centro.webp",
+     "agua/2025-12-18/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-12-18/lo-barnechea.webp",
+     "agua/2025-12-18/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -2928,9 +3741,27 @@
     "control-maipo": "img/2025-12-23/control-maipo.webp",
     "centro": "img/2025-12-23/centro.webp",
     "lo-barnechea": "img/2025-12-23/lo-barnechea.webp",
-    "san-francisco": "img/2025-12-23/san-francisco.webp",
-    "general": "img/2025-12-23/general.webp"
+    "san-francisco": "img/2025-12-23/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-12-23/aguas-abajo.webp",
+     "agua/2025-12-23/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-12-23/control-maipo.webp",
+     "agua/2025-12-23/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-12-23/centro.webp",
+     "agua/2025-12-23/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-12-23/lo-barnechea.webp",
+     "agua/2025-12-23/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -2968,9 +3799,27 @@
     "control-maipo": "img/2025-12-25/control-maipo.webp",
     "centro": "img/2025-12-25/centro.webp",
     "lo-barnechea": "img/2025-12-25/lo-barnechea.webp",
-    "san-francisco": "img/2025-12-25/san-francisco.webp",
-    "general": "img/2025-12-25/general.webp"
+    "san-francisco": "img/2025-12-25/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-12-25/aguas-abajo.webp",
+     "agua/2025-12-25/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-12-25/control-maipo.webp",
+     "agua/2025-12-25/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-12-25/centro.webp",
+     "agua/2025-12-25/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-12-25/lo-barnechea.webp",
+     "agua/2025-12-25/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -3006,9 +3855,27 @@
     "control-maipo": "img/2025-12-28/control-maipo.webp",
     "centro": "img/2025-12-28/centro.webp",
     "lo-barnechea": "img/2025-12-28/lo-barnechea.webp",
-    "san-francisco": "img/2025-12-28/san-francisco.webp",
-    "general": "img/2025-12-28/general.webp"
+    "san-francisco": "img/2025-12-28/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-12-28/aguas-abajo.webp",
+     "agua/2025-12-28/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-12-28/control-maipo.webp",
+     "agua/2025-12-28/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-12-28/centro.webp",
+     "agua/2025-12-28/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-12-28/lo-barnechea.webp",
+     "agua/2025-12-28/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -3108,9 +3975,27 @@
     "control-maipo": "img/2026-10-09/control-maipo.webp",
     "centro": "img/2026-10-09/centro.webp",
     "lo-barnechea": "img/2026-10-09/lo-barnechea.webp",
-    "san-francisco": "img/2026-10-09/san-francisco.webp",
-    "general": "img/2026-10-09/general.webp"
+    "san-francisco": "img/2026-10-09/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-10-09/aguas-abajo.webp",
+     "agua/2026-10-09/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-10-09/control-maipo.webp",
+     "agua/2026-10-09/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2026-10-09/centro.webp",
+     "agua/2026-10-09/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2026-10-09/lo-barnechea.webp",
+     "agua/2026-10-09/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.498,
     "control-maipo": 0.467,
@@ -3146,9 +4031,19 @@
    "imagenes": {
     "centro": "img/2026-10-11/centro.webp",
     "lo-barnechea": "img/2026-10-11/lo-barnechea.webp",
-    "san-francisco": "img/2026-10-11/san-francisco.webp",
-    "general": "img/2026-10-11/general.webp"
+    "san-francisco": "img/2026-10-11/san-francisco.webp"
    },
+   "agua": {
+    "centro": [
+     "agua/2026-10-11/centro.webp",
+     "agua/2026-10-11/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2026-10-11/lo-barnechea.webp",
+     "agua/2026-10-11/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.023,
     "control-maipo": 0.0,
@@ -3184,9 +4079,27 @@
     "control-maipo": "img/2026-10-14/control-maipo.webp",
     "centro": "img/2026-10-14/centro.webp",
     "lo-barnechea": "img/2026-10-14/lo-barnechea.webp",
-    "san-francisco": "img/2026-10-14/san-francisco.webp",
-    "general": "img/2026-10-14/general.webp"
+    "san-francisco": "img/2026-10-14/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-10-14/aguas-abajo.webp",
+     "agua/2026-10-14/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-10-14/control-maipo.webp",
+     "agua/2026-10-14/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2026-10-14/centro.webp",
+     "agua/2026-10-14/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2026-10-14/lo-barnechea.webp",
+     "agua/2026-10-14/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -3240,9 +4153,15 @@
     }
    ],
    "imagenes": {
-    "centro": "img/2026-10-19/centro.webp",
-    "general": "img/2026-10-19/general.webp"
+    "centro": "img/2026-10-19/centro.webp"
    },
+   "agua": {
+    "centro": [
+     "agua/2026-10-19/centro.webp",
+     "agua/2026-10-19/centro-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.0,
     "control-maipo": 0.0,
@@ -3286,9 +4205,19 @@
    ],
    "imagenes": {
     "aguas-abajo": "img/2026-10-24/aguas-abajo.webp",
-    "control-maipo": "img/2026-10-24/control-maipo.webp",
-    "general": "img/2026-10-24/general.webp"
+    "control-maipo": "img/2026-10-24/control-maipo.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-10-24/aguas-abajo.webp",
+     "agua/2026-10-24/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-10-24/control-maipo.webp",
+     "agua/2026-10-24/control-maipo-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.351,
     "control-maipo": 0.141,
@@ -3332,9 +4261,15 @@
    ],
    "imagenes": {
     "lo-barnechea": "img/2026-10-29/lo-barnechea.webp",
-    "san-francisco": "img/2026-10-29/san-francisco.webp",
-    "general": "img/2026-10-29/general.webp"
+    "san-francisco": "img/2026-10-29/san-francisco.webp"
    },
+   "agua": {
+    "lo-barnechea": [
+     "agua/2026-10-29/lo-barnechea.webp",
+     "agua/2026-10-29/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.0,
     "control-maipo": 0.0,
@@ -3368,9 +4303,10 @@
     }
    ],
    "imagenes": {
-    "san-francisco": "img/2026-10-31/san-francisco.webp",
-    "general": "img/2026-10-31/general.webp"
+    "san-francisco": "img/2026-10-31/san-francisco.webp"
    },
+   "agua": {},
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.0,
     "control-maipo": 0.0,
@@ -3404,9 +4340,19 @@
    "imagenes": {
     "aguas-abajo": "img/2026-11-03/aguas-abajo.webp",
     "control-maipo": "img/2026-11-03/control-maipo.webp",
-    "san-francisco": "img/2026-11-03/san-francisco.webp",
-    "general": "img/2026-11-03/general.webp"
+    "san-francisco": "img/2026-11-03/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-11-03/aguas-abajo.webp",
+     "agua/2026-11-03/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-11-03/control-maipo.webp",
+     "agua/2026-11-03/control-maipo-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.237,
     "control-maipo": 0.126,
@@ -3460,9 +4406,27 @@
     "control-maipo": "img/2026-11-08/control-maipo.webp",
     "centro": "img/2026-11-08/centro.webp",
     "lo-barnechea": "img/2026-11-08/lo-barnechea.webp",
-    "san-francisco": "img/2026-11-08/san-francisco.webp",
-    "general": "img/2026-11-08/general.webp"
+    "san-francisco": "img/2026-11-08/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-11-08/aguas-abajo.webp",
+     "agua/2026-11-08/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-11-08/control-maipo.webp",
+     "agua/2026-11-08/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2026-11-08/centro.webp",
+     "agua/2026-11-08/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2026-11-08/lo-barnechea.webp",
+     "agua/2026-11-08/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -3509,9 +4473,27 @@
     "control-maipo": "img/2026-11-13/control-maipo.webp",
     "centro": "img/2026-11-13/centro.webp",
     "lo-barnechea": "img/2026-11-13/lo-barnechea.webp",
-    "san-francisco": "img/2026-11-13/san-francisco.webp",
-    "general": "img/2026-11-13/general.webp"
+    "san-francisco": "img/2026-11-13/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-11-13/aguas-abajo.webp",
+     "agua/2026-11-13/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-11-13/control-maipo.webp",
+     "agua/2026-11-13/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2026-11-13/centro.webp",
+     "agua/2026-11-13/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2026-11-13/lo-barnechea.webp",
+     "agua/2026-11-13/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -3557,9 +4539,19 @@
    ],
    "imagenes": {
     "aguas-abajo": "img/2026-11-20/aguas-abajo.webp",
-    "control-maipo": "img/2026-11-20/control-maipo.webp",
-    "general": "img/2026-11-20/general.webp"
+    "control-maipo": "img/2026-11-20/control-maipo.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-11-20/aguas-abajo.webp",
+     "agua/2026-11-20/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-11-20/control-maipo.webp",
+     "agua/2026-11-20/control-maipo-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.527,
     "control-maipo": 0.272,
@@ -3648,9 +4640,27 @@
     "control-maipo": "img/2026-11-28/control-maipo.webp",
     "centro": "img/2026-11-28/centro.webp",
     "lo-barnechea": "img/2026-11-28/lo-barnechea.webp",
-    "san-francisco": "img/2026-11-28/san-francisco.webp",
-    "general": "img/2026-11-28/general.webp"
+    "san-francisco": "img/2026-11-28/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-11-28/aguas-abajo.webp",
+     "agua/2026-11-28/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-11-28/control-maipo.webp",
+     "agua/2026-11-28/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2026-11-28/centro.webp",
+     "agua/2026-11-28/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2026-11-28/lo-barnechea.webp",
+     "agua/2026-11-28/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 1.0,
     "control-maipo": 1.0,
@@ -3697,9 +4707,27 @@
     "control-maipo": "img/2026-12-03/control-maipo.webp",
     "centro": "img/2026-12-03/centro.webp",
     "lo-barnechea": "img/2026-12-03/lo-barnechea.webp",
-    "san-francisco": "img/2026-12-03/san-francisco.webp",
-    "general": "img/2026-12-03/general.webp"
+    "san-francisco": "img/2026-12-03/san-francisco.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-12-03/aguas-abajo.webp",
+     "agua/2026-12-03/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-12-03/control-maipo.webp",
+     "agua/2026-12-03/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2026-12-03/centro.webp",
+     "agua/2026-12-03/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2026-12-03/lo-barnechea.webp",
+     "agua/2026-12-03/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.105,
     "control-maipo": 0.43,
@@ -3807,9 +4835,19 @@
    ],
    "imagenes": {
     "aguas-abajo": "img/2026-12-13/aguas-abajo.webp",
-    "control-maipo": "img/2026-12-13/control-maipo.webp",
-    "general": "img/2026-12-13/general.webp"
+    "control-maipo": "img/2026-12-13/control-maipo.webp"
    },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-12-13/aguas-abajo.webp",
+     "agua/2026-12-13/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-12-13/control-maipo.webp",
+     "agua/2026-12-13/control-maipo-foto.webp"
+    ]
+   },
+   "metodo": 2,
    "despejado": {
     "aguas-abajo": 0.115,
     "control-maipo": 0.176,

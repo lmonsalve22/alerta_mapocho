@@ -10,19 +10,22 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageFilter
 from rasterio.features import geometry_mask
 from rasterio.transform import from_bounds as transform_de_caja
 from rasterio.transform import from_origin
 from rasterio.warp import Resampling, reproject, transform_bounds, transform_geom
 from shapely.geometry import mapping, shape
 
+import cinta
 import cobertura
 import sentinel as s
 
 DATOS = s.RAIZ.parent / "public" / "data"
+BORDE = 200          # metros en que la imagen se desvanece
 FRANJA = 1000        # metros a cada lado del río que se ven en la imagen
-RES_TRAMO, RES_GENERAL = 12.0, 26.0  # metros de Web Mercator (≈10 m y ≈22 m en el terreno)
+RES_TRAMO = 12.0     # metros de Web Mercator (≈10 m en el terreno)
+METODO = 2           # al subirlo, se rehacen las fechas ya procesadas
 
 
 # ---------- qué fechas mirar ----------
@@ -84,11 +87,11 @@ def lienzo(caja_utm, res):
 
 
 def guardar_imagen(bloques, zona, res, ruta):
-    """Junta bloques UTM en un WebP en Web Mercator, transparente fuera de la franja del río."""
+    """Junta bloques UTM en un WebP en Web Mercator que se desvanece hacia los bordes de la franja del río."""
     caja, ancho, alto = lienzo(zona.bounds, res)
     t = transform_de_caja(*caja, ancho, alto)
     sal = np.zeros((4, alto, ancho), "uint8")
-    for lim, d in bloques:
+    for lim, d, _ in bloques:
         con_datos = np.where(np.isnan(d["rojo"]) | np.isnan(d["verde"]) | np.isnan(d["azul"]), 0, 255).astype("uint8")
         fuente = np.concatenate([color(d), con_datos[None]])
         parte = np.zeros_like(sal)
@@ -96,19 +99,24 @@ def guardar_imagen(bloques, zona, res, ruta):
                   dst_transform=t, dst_crs="EPSG:3857", resampling=Resampling.nearest)
         q = parte[3] > 0
         sal[:, q] = parte[:, q]
-    franja = shape(transform_geom(f"EPSG:{s.CFG['epsg']}", "EPSG:3857", mapping(zona)))
-    sal[:, geometry_mask([franja], (alto, ancho), t)] = 0
+    franja = shape(transform_geom(f"EPSG:{s.CFG['epsg']}", "EPSG:3857", mapping(zona.buffer(-BORDE))))
+    dentro = geometry_mask([franja], (alto, ancho), t, invert=True).astype("uint8") * 255
+    sal[3] = np.minimum(sal[3], np.asarray(Image.fromarray(dentro).filter(ImageFilter.GaussianBlur(BORDE / 25))))
+    sal[:, sal[3] == 0] = 0
     ruta.parent.mkdir(parents=True, exist_ok=True)
     Image.fromarray(sal.transpose(1, 2, 0), "RGBA").save(ruta, "WEBP", quality=76, method=4)
-    o, su, e, n = transform_bounds("EPSG:3857", "EPSG:4326", *caja)
-    return [round(v, 6) for v in (o, su, e, n)]
+    return caja_geo(caja), (caja, ancho, alto, t)
+
+
+def caja_geo(caja, de="EPSG:3857"):
+    return [round(v, 6) for v in transform_bounds(de, "EPSG:4326", *caja)]
 
 
 # ---------- una fecha ----------
-def procesar(fecha, items, ejes, puntos, periodo):
+def procesar(fecha, items, ejes, partes, puntos, periodo):
     utm = f"EPSG:{s.CFG['epsg']}"
     ficha = {"fecha": fecha, "periodo": periodo, "estado": None, "revisados": [i["id"] for i in items],
-             "escenas": [], "imagenes": {}}
+             "escenas": [], "imagenes": {}, "agua": {}, "metodo": METODO}
     utiles = [i for i in items
               if any(shape(transform_geom("EPSG:4326", utm, i["geometry"])).intersects(e) for e in ejes.values())]
     todos = np.vstack(list(puntos.values()))
@@ -133,28 +141,29 @@ def procesar(fecha, items, ejes, puntos, periodo):
     por_tramo = {t: list(s.bloques(e, FRANJA)) for t, e in ejes.items()}
     unicos = sorted({b for l in por_tramo.values() for b in l})
     datos = dict(zip(unicos, s.leer_todo(utiles, unicos, 8)))
-    fila, cajas = {}, {}
+    fila, cajas, color_partes = {}, {}, {}
     for t, e in ejes.items():
         c = s.CFG["tramos"][t]
-        if c.get("medible", True):
-            v = {b: [] for b in ("verde", "rojo", "borde_rojo")}
-            for b in por_tramo[t]:
-                m = s.analizar(datos[b], b, e, c["buffer_m"])["mndwi"]
-                for x in v:
-                    v[x].append(datos[b][x][m])
-            fila[t] = {"despejado": despejado[t],
-                       **cifras(*(np.concatenate(v[x]) for x in ("verde", "rojo", "borde_rojo")), s.CFG["min_pixeles"])}
+        medible = c.get("medible", True)
+        bl = [(b, datos[b], s.analizar(datos[b], b, e, c["buffer_m"])["mndwi"]) for b in por_tramo[t]]
+        if medible:
+            v = (np.concatenate([d[x][m] for _, d, m in bl]) for x in ("verde", "rojo", "borde_rojo"))
+            fila[t] = {"despejado": despejado[t], **cifras(*v, s.CFG["min_pixeles"])}
+            color_partes[t] = cinta.valores(partes[t], bl, s.CFG["min_pixeles"])
+            if despejado[t] < s.CFG["cobertura_minima"]:
+                color_partes[t]["v"] = [None] * len(partes[t])
         if despejado[t] >= s.CFG["despejado_minimo"]:
             ruta = f"img/{fecha}/{t}.webp"
-            cajas[t] = guardar_imagen([(b, datos[b]) for b in por_tramo[t]], e.buffer(FRANJA), RES_TRAMO, DATOS / ruta)
+            cajas[t], marco = guardar_imagen(bl, e.buffer(FRANJA), RES_TRAMO, DATOS / ruta)
             ficha["imagenes"][t] = ruta
-    zona = shape(mapping(next(iter(ejes.values()))))
-    for e in ejes.values():
-        zona = zona.union(e)
-    ruta = f"img/{fecha}/general.webp"
-    cajas["general"] = guardar_imagen(list(datos.items()), zona.buffer(FRANJA), RES_GENERAL, DATOS / ruta)
-    ficha["imagenes"]["general"] = ruta
+            if medible and any(m.any() for *_, m in bl):
+                ruta = f"agua/{fecha}/{t}"
+                cinta.capa_mapa(bl, *marco, DATOS / f"{ruta}.webp")
+                foto = cinta.junta(bl, s.encuadre(e, c["foto"]))
+                cinta.pintar(foto, (s.PX, s.PX * s.ALTO // s.ANCHO), DATOS / f"{ruta}-foto.webp")
+                ficha["agua"][t] = [f"{ruta}.webp", f"{ruta}-foto.webp"]
     ficha["estado"] = "con_datos"
+    escribir(f"cinta/{fecha}.json", color_partes, None)
     return ficha, {"fecha": fecha, "periodo": periodo, "tramos": fila}, cajas
 
 
@@ -167,7 +176,7 @@ def sin_vistazos(fila, cobertura_minima):
 
 
 def escribir(nombre, obj, sangria=1):
-    DATOS.mkdir(parents=True, exist_ok=True)
+    (DATOS / nombre).parent.mkdir(parents=True, exist_ok=True)
     (DATOS / nombre).write_text(json.dumps(obj, ensure_ascii=False, indent=sangria) + "\n", encoding="utf-8", newline="\n")
 
 
@@ -191,6 +200,7 @@ def main():
     filas = {f["fecha"]: f for f in serie["fechas"]}
     ejes = s.ejes()
     puntos = {t: cobertura.puntos(e) for t, e in ejes.items()}
+    partes = {t: cinta.partir(e) for t, e in ejes.items() if s.CFG["tramos"][t].get("medible", True)}
 
     consultas = [(p, m) for p, d, h in ventanas(hoy, s.CFG["desde"], s.CFG["hasta"]) for m in meses(d, h)]
     with ThreadPoolExecutor(4) as ex:
@@ -198,10 +208,15 @@ def main():
     pendientes = []
     for (periodo, _), items in zip(consultas, listas):
         for f, its in agrupar(items).items():
-            if (not a.solo or f in a.solo) and fichas.get(f, {}).get("revisados") != [i["id"] for i in its]:
+            v = fichas.get(f, {})
+            vieja = v.get("estado") == "con_datos" and v.get("metodo") != METODO
+            if (not a.solo or f in a.solo) and (vieja or v.get("revisados") != [i["id"] for i in its]):
                 pendientes.append((periodo, f, its))
     pendientes.sort(key=lambda p: (p[0] != "actual", p[1]))
     print(len(pendientes), "fechas por revisar", flush=True)
+
+    todo = np.array([e.bounds for e in ejes.values()])
+    general = caja_geo((*todo[:, :2].min(0), *todo[:, 2:].max(0)), f"EPSG:{s.CFG['epsg']}")
 
     def guardar():
         escribir("series.json", {"fechas": [sin_vistazos(filas[k], s.CFG["cobertura_minima"]) for k in sorted(filas)]})
@@ -210,14 +225,14 @@ def main():
         if time.time() - inicio > a.minutos * 60:
             print("Se acabó el tiempo; quedan", len(pendientes) - n, "para la próxima corrida")
             break
-        ficha, fila, cajas = procesar(f, its, ejes, puntos, periodo)
+        ficha, fila, cajas = procesar(f, its, ejes, partes, puntos, periodo)
         print(f, periodo, ficha["estado"], {t: v["n"] for t, v in fila["tramos"].items()} if fila else "",
               f"{time.time() - inicio:.0f}s", flush=True)
         fichas[f] = ficha
         filas.pop(f, None)
         if fila:
             filas[f] = fila
-        meta["cajas"].update(cajas)
+        meta["cajas"].update(cajas, general=general)
         escribir("metadata.json", {
             "fuente": "Copernicus Sentinel-2 L2A, vía Earth Search (Element 84) en AWS",
             "min_pixeles": s.CFG["min_pixeles"], "cobertura_minima": s.CFG["cobertura_minima"], "hasta": str(s.CFG["hasta"]),
@@ -231,6 +246,7 @@ def main():
         c = shape(f["geometry"]).simplify(0.00003).coords
         f["geometry"]["coordinates"] = [[round(x, 5), round(y, 5)] for x, y, *_ in c]
     escribir("rios.geojson", g, None)
+    escribir("cinta.geojson", cinta.geojson(partes), None)
 
 
 if __name__ == "__main__":

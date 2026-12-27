@@ -15,20 +15,12 @@ from rasterio.warp import transform
 from rasterio.windows import from_bounds
 from shapely.geometry import box
 
+import cinta
 import sentinel as s
-from procesar import DATOS, agrupar, color, escribir, leer
+from procesar import DATOS, color, escribir, leer
+from sentinel import ALTO, ANCHO, PX, encuadre
 
-ANCHO, ALTO = 3600, 1800   # metros en el terreno
-PX = 1200                  # la foto se amplía de 10 m a 3 m por punto sólo para verla suave: no agrega detalle
 AGUA = 45                  # metros a cada lado del eje que se destacan
-
-
-def encuadre(eje, parte):
-    """Caja centrada en un punto del propio río, a cierta parte del recorrido de oeste a este."""
-    lineas = getattr(eje, "geoms", [eje])
-    p = sorted(c for l in lineas for c in l.coords)
-    x, y = (round(v / 10) * 10 for v in p[int((len(p) - 1) * parte)][:2])
-    return x - ANCHO // 2, y - ALTO // 2, x + ANCHO // 2, y + ALTO // 2
 
 
 def trazo(eje, caja, ancho_m):
@@ -75,15 +67,21 @@ def visible(scl, eje, caja):
     return round(float((~np.isin(v, s.CFG["scl_descartar"])).mean()), 2)
 
 
+def guardar(d, clave, tramo):
+    a = color(d)
+    a[:, np.isnan(d["rojo"]) | np.isnan(d["verde"]) | np.isnan(d["azul"])] = 128  # sin dato: gris, para no parecer agua ni sombra
+    foto = Image.fromarray(a.transpose(1, 2, 0), "RGB")
+    for carpeta, ancho, calidad in (("foto", PX, 70), ("mini", 320, 62)):
+        ruta = DATOS / carpeta / clave / f"{tramo}.webp"
+        ruta.parent.mkdir(parents=True, exist_ok=True)
+        foto.resize((ancho, ancho * ALTO // ANCHO), Image.LANCZOS).save(ruta, "WEBP", quality=calidad, method=6)
+
+
 def hacer(fecha, items, tramo, eje, caja):
     d = s.con_reintento(recorte, items, caja)
     if np.isnan(d["rojo"]).mean() > 0.01:
         return None  # la órbita no cubre el encuadre completo
-    foto = Image.fromarray(color(d).transpose(1, 2, 0), "RGB")
-    for carpeta, ancho, calidad in (("foto", PX, 70), ("mini", 320, 62)):
-        ruta = DATOS / carpeta / fecha / f"{tramo}.webp"
-        ruta.parent.mkdir(parents=True, exist_ok=True)
-        foto.resize((ancho, ancho * ALTO // ANCHO), Image.LANCZOS).save(ruta, "WEBP", quality=calidad, method=6)
+    guardar(d, fecha, tramo)
     return visible(d["scl"], eje, caja)
 
 
@@ -128,6 +126,7 @@ def main():
     esquinas = {t: [geo(c[0], c[3]), geo(c[2], c[3]), geo(c[2], c[1]), geo(c[0], c[1])] for t, c in cajas.items()}
     escribir("fotos.json", {"cajas": {t: list(c) for t, c in cajas.items()}, "centros": centros, "esquinas": esquinas,
                             "rio": {t: trazo(e, cajas[t], max(AGUA, s.CFG["tramos"][t]["buffer_m"])) for t, e in ejes.items()},
+                            "partes": {t: cinta.en_foto(cinta.partir(e), cajas[t]) for t, e in ejes.items() if s.CFG["tramos"][t].get("medible", True)},
                             "fechas": {k: fotos["fechas"][k] for k in sorted(fotos["fechas"])}}, None)
     print(f"listo en {time.time() - t0:.0f} s; {fallas} fotos pendientes")
 

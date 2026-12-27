@@ -3,7 +3,7 @@ import { fechaDia, mes } from './calculos.js'
 const CASILLAS = [['bajo', 'Más café'], ['dentro', 'Normal'], ['sobre', 'Más verde']]
 
 // Una respuesta por lugar: tres casillas y una marcada. Sin números ni ejes.
-export default function Color({ nombre, l }) {
+export default function Color({ nombre, l, alVer }) {
   const sin = !l || l.lugar === 'sin_comparacion'
   return (
     <li className="color">
@@ -18,6 +18,7 @@ export default function Color({ nombre, l }) {
             </li>
           ))}
         </ul>
+        <button type="button" className="enlace" onClick={alVer}>Verlo en el mapa<span className="oculto">: {nombre}</span></button>
       </>}
     </li>
   )

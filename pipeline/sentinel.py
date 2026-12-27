@@ -24,6 +24,8 @@ from shapely.ops import unary_union
 RAIZ = Path(__file__).parent
 CFG = yaml.safe_load((RAIZ / "config.yml").read_text(encoding="utf-8"))
 LADO = 5120  # metros por bloque de lectura
+ANCHO, ALTO = 3600, 1800   # metros en el terreno de cada foto de portada
+PX = 1200                  # la foto se amplía de 10 m a 3 m por punto sólo para verla suave: no agrega detalle
 
 
 def ejes():
@@ -33,6 +35,14 @@ def ejes():
         r.setdefault(f["properties"]["tramo"], []).append(
             shape(transform_geom("EPSG:4326", f"EPSG:{CFG['epsg']}", f["geometry"])))
     return {t: unary_union(l) for t, l in r.items()}
+
+
+def encuadre(eje, parte):
+    """Caja centrada en un punto del propio río, a cierta parte del recorrido de oeste a este."""
+    lineas = getattr(eje, "geoms", [eje])
+    p = sorted(c for l in lineas for c in l.coords)
+    x, y = (round(v / 10) * 10 for v in p[int((len(p) - 1) * parte)][:2])
+    return x - ANCHO // 2, y - ALTO // 2, x + ANCHO // 2, y + ALTO // 2
 
 
 def buscar(desde, hasta):
@@ -120,6 +130,6 @@ def analizar(d, limites, eje, buffer_m):
         limpio &= ~np.isnan(d[k])
     with np.errstate(all="ignore"):
         mndwi = (d["verde"] - d["swir1"]) / (d["verde"] + d["swir1"])
-        ndwi = (d["verde"] - d["nir"]) / (d["verde"] + d["nir"])
-    return {"cauce": cauce, "limpio": limpio,
-            "mndwi": limpio & (mndwi > CFG["umbral_mndwi"]), "ndwi": limpio & (ndwi > CFG["umbral_ndwi"])}
+        ndwi = (d["verde"] - d["nir"]) / (d["verde"] + d["nir"]) if "nir" in d else np.full(f, np.nan)
+        return {"cauce": cauce, "limpio": limpio,
+                "mndwi": limpio & (mndwi > CFG["umbral_mndwi"]), "ndwi": limpio & (ndwi > CFG["umbral_ndwi"])}

@@ -10,7 +10,7 @@ const datos = {
   name: 'datos',
   resolveId: (id) => (id.startsWith('virtual:') ? '\0' + id : null),
   load(id) {
-    if (id === '\0virtual:resumen') return `export default ${JSON.stringify(resumir(leer('metadata'), leer('series'), leer('fotos')))}`
+    if (id === '\0virtual:resumen') return `export default ${JSON.stringify(resumir(leer('metadata'), leer('series'), leer('fotos'), leer('landsat')))}`
     if (id === '\0virtual:detalle') return `export const serie = ${JSON.stringify(leer('series'))};\nexport const meta = ${JSON.stringify(leer('metadata'))}`
     return null
   },

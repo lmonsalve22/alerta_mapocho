@@ -29,6 +29,11 @@ export const NOMBRES = {
   'control-maipo': 'Río Maipo',
 }
 
+// De dónde salió cada imagen: ficha pública de la escena original.
+export const origen = (id) => (id.startsWith('HLS')
+  ? `https://planetarycomputer.microsoft.com/api/stac/v1/collections/hls2-l30/items/${id}`
+  : `https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/${id}`)
+
 // De la cordillera al mar, en el orden en que baja el agua.
 export const LUGARES = [
   ['san-francisco', 'San Francisco', 'Baja de la cordillera y llega al Mapocho.'],
@@ -39,7 +44,7 @@ export const LUGARES = [
 ]
 
 export const LIMITES = [
-  ['No mide metales.', 'Desde el espacio sólo se ve el color. Para saber si hay metales hay que analizar el agua en un laboratorio.'],
+  ['No mide metales ni dice qué mineral hay.', 'Desde el espacio sólo se ve el color, y dos aguas distintas pueden verse iguales. Para saber qué tiene hay que analizarla en un laboratorio.'],
   ['No prueba contaminación ni su causa.', 'Si el color cambia, sabemos que algo cambió. No sabemos qué lo hizo ni quién fue.'],
   ['Mezcla agua y orilla.', 'Cada punto de la foto mide 10 metros. Donde el río es angosto, junta agua, piedras y tierra.'],
   ['El deshielo también cambia el color.', 'En primavera y verano la nieve se derrite y arrastra barro. Por eso comparamos con otros años y con el Maipo.'],
