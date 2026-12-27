@@ -1,0 +1,61 @@
+name: Buscar imágenes nuevas
+
+on:
+  schedule:
+    - cron: "17 13 */3 * *" # cada 3 días; el propio programa se detiene en la fecha de término
+  workflow_dispatch:
+  push: # si cambia el método, completa lo que falte
+    branches: [main, visor-mapocho]
+    paths: ["pipeline/**", ".github/workflows/actualizar.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write
+    outputs:
+      cambio: ${{ steps.guardar.outputs.cambio }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+      - run: pip install --only-binary=:all: -r pipeline/requirements.txt
+      - run: python -m pytest -q pipeline
+      - name: Procesar sólo las fechas que faltan
+        run: python pipeline/procesar.py --minutos 120
+      - name: Controles
+        run: python pipeline/validar.py
+      - name: Guardar los datos nuevos
+        id: guardar
+        run: |
+          git add public/data
+          if git diff --cached --quiet; then
+            echo "Sin cambios"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Datos: imágenes satelitales nuevas"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+          echo "cambio=si" >> "$GITHUB_OUTPUT"
+
+  # Un commit hecho por Actions no dispara otros flujos: la publicación se llama de forma explícita.
+  publicar:
+    needs: datos
+    if: needs.datos.outputs.cambio == 'si' && github.ref_name == 'main'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/publicar.yml

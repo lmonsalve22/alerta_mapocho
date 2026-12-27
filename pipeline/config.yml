@@ -1,0 +1,21 @@
+# Parámetros del pipeline. Los límites de tramos vienen de OpenStreetMap (ver rios.py).
+stac: https://earth-search.aws.element84.com/v1
+coleccion: sentinel-2-l2a
+desde: 2026-10-01
+hasta: 2027-03-31          # último día que se monitorea
+min_pixeles: 10            # con menos, "sin datos suficientes"
+despejado_minimo: 0.1      # si ningún tramo se ve al menos 10 %, la fecha queda como nublada
+epsg: 32719
+bandas: {azul: blue, verde: green, rojo: red, borde_rojo: rededge1, nir: nir, swir1: swir16, scl: scl}
+# SCL que se descarta: 0 vacío, 1 saturado, 3 sombra de nube, 8-9-10 nubes, 11 nieve.
+# No se exige la clase 6 (agua): podría botar agua de color raro.
+scl_descartar: [0, 1, 3, 8, 9, 10, 11]
+umbral_mndwi: 0.0
+umbral_ndwi: 0.0          # sólo diagnóstico en prueba.py: NDWI bota el agua turbia
+# buffer_m: distancia a cada lado del eje del río.
+tramos:
+  san-francisco: {nombre: Río San Francisco, buffer_m: 20, medible: false}  # muy angosto: sólo imagen
+  lo-barnechea: {nombre: Mapocho en Lo Barnechea, buffer_m: 30}
+  centro: {nombre: Mapocho centro, buffer_m: 30}
+  aguas-abajo: {nombre: Mapocho aguas abajo hasta el Maipo, buffer_m: 60}
+  control-maipo: {nombre: Maipo antes de recibir al Mapocho (control), buffer_m: 150, control: true}
