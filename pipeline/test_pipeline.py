@@ -4,7 +4,9 @@ from datetime import date
 
 import numpy as np
 import pytest
+from shapely.geometry import LineString
 
+import fotos
 import procesar as p
 import sentinel as s
 import validar
@@ -48,7 +50,6 @@ def test_linea_base_usa_los_mismos_meses():
 
 
 def test_agua_turbia_no_se_descarta_y_nube_si():
-    from shapely.geometry import LineString
     n = s.LADO // 10
     d = {k: np.full((n, n), .1, "float32") for k in s.CFG["bandas"]}
     d["nir"][:], d["swir1"][:], d["scl"][:] = .15, .05, 5  # NIR alto: NDWI la botaría
@@ -77,3 +78,28 @@ def test_validador_detecta_problemas(tmp_path):
     assert len(correr(9)) == 3
     (tmp_path / "a.tif").write_bytes(b"x")
     assert any("GeoTIFF" in e for e in correr(10))
+
+
+def test_validador_exige_origen_y_archivo_en_las_fotos(tmp_path):
+    meta = {"min_pixeles": 10, "cobertura_minima": .1, "tramos": [],
+            "fechas": [{"fecha": "2026-12-23", "estado": "nublado", "escenas": [{"id": "e", "url": "u"}], "imagenes": {}}]}
+    (tmp_path / "metadata.json").write_text(json.dumps(meta))
+    (tmp_path / "series.json").write_text('{"fechas": []}')
+    (tmp_path / "fotos.json").write_text('{"fechas": {"2026-12-23": {"x": 0}, "2026-12-24": {"x": null}}}')
+    e = validar.errores(tmp_path)[0]
+    assert sorted(e) == ["2026-12-24: foto sin escena de origen",
+                         "falta la imagen foto/2026-12-23/x.webp", "falta la imagen mini/2026-12-23/x.webp"]
+    (tmp_path / "mini").mkdir()
+    (tmp_path / "mini/suelta.webp").write_bytes(b"x")
+    assert "imagen sin ficha de origen: mini/suelta.webp" in validar.errores(tmp_path)[0]
+
+
+def test_el_contorno_calza_con_la_foto():
+    eje = LineString([(0, 0), (10000, 0)])
+    caja = fotos.encuadre(eje, 1)
+    assert caja == (8200, -900, 11800, 900)
+    d = fotos.trazo(eje, caja, 45)
+    nums = [tuple(map(int, p.split())) for p in d.strip("MZ").split("L")]
+    ys = [y for _, y in nums]
+    assert (min(ys), max(ys)) == (285, 315)           # 45 m a cada lado del centro (300), a 3 m por punto
+    assert max(x for x, _ in nums) in range(610, 618)  # el río termina en el centro, más el borde redondeado

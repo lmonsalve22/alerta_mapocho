@@ -34,6 +34,8 @@ jobs:
       - run: python -m pytest -q pipeline
       - name: Procesar sólo las fechas que faltan
         run: python pipeline/procesar.py --minutos 120
+      - name: Fotos de portada de las fechas nuevas
+        run: python pipeline/fotos.py
       - name: Controles
         run: python pipeline/validar.py
       - name: Guardar los datos nuevos

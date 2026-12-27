@@ -227,6 +227,9 @@ def main():
         guardar()
     guardar()
     g = json.loads((s.RAIZ / "geo/rios.geojson").read_text(encoding="utf-8"))
+    for f in g["features"]:  # más liviano para celulares: se quitan vértices a menos de 3 m de la línea
+        c = shape(f["geometry"]).simplify(0.00003).coords
+        f["geometry"]["coordinates"] = [[round(x, 5), round(y, 5)] for x, y, *_ in c]
     escribir("rios.geojson", g, None)
 
 

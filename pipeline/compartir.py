@@ -22,7 +22,7 @@ def main(f1, f2, tramo, parte):
     lon, lat = p[int((len(p) - 1) * float(parte))]
     o, s, e, n = leer("metadata.json", None)["cajas"][tramo]
     x, y = (lon - o) / (e - o), (n - lat) / (n - s)
-    hoja = Image.new("RGB", (1200, 630), "#0b5f56")
+    hoja = Image.new("RGB", (1200, 630), "#0e1a16")
     g = ImageDraw.Draw(hoja)
     for i, f in enumerate((f1, f2)):
         im = Image.open(DATOS / "img" / f / f"{tramo}.webp").convert("RGB")
@@ -30,7 +30,7 @@ def main(f1, f2, tramo, parte):
         hoja.paste(im.crop((cx - a // 2, cy - h // 2, cx - a // 2 + a, cy - h // 2 + h)).resize((597, 416), Image.LANCZOS), (i * 603, 0))
         t = f"{int(f[8:])} {MESES[int(f[5:7]) - 1]} {f[:4]}"
         ancho = g.textlength(t, font=fuente(30))
-        g.rectangle((i * 603 + 16, 16, i * 603 + 40 + ancho, 64), fill="#14302e")
+        g.rectangle((i * 603 + 16, 16, i * 603 + 40 + ancho, 64), fill="#0e1a16")
         g.text((i * 603 + 28, 20), t, font=fuente(30), fill="white")
     g.text((40, 440), "Río Mapocho: qué pasó y cuándo", font=fuente(56), fill="white")
     g.text((40, 530), "Compara el color del río con imágenes satelitales", font=fuente(34, False), fill="white")

@@ -2,55 +2,52 @@ export const SITIO = 'https://lmonsalve22.github.io/alerta_mapocho/'
 export const REPO = 'https://github.com/lmonsalve22/alerta_mapocho'
 export const CORREO = 'lmonsalve22@gmail.com'
 export const TITULO = 'Río Mapocho verde: qué pasó y cuándo, visto desde el satélite'
-export const DESCRIPCION = 'Mira cómo cambió el color del río Mapocho desde octubre de 2026. Compara imágenes satelitales del antes y el después, explicadas en palabras simples. Gratis y sin registro.'
+export const DESCRIPCION = 'Mira el río Mapocho desde el espacio, antes y después de la emergencia de noviembre de 2026. Fotos de satélite explicadas en palabras simples. Gratis.'
 
 export const HITOS = [
   {
     fecha: '2026-11-25',
     titulo: 'Comienza la emergencia',
-    texto: 'Se informa de vertimientos desde el sector Los Bronces hacia el estero San Francisco, que llega al Mapocho.',
+    texto: 'Se informa de vertimientos desde el sector Los Bronces, en la cordillera. Llegan al río San Francisco, que desemboca en el Mapocho.',
     fuente: 'BioBioChile',
     url: 'https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/la-cronologia-del-desastre-ambiental-de-anglo-american-en-el-mapocho-y-que-kast-abordo-26-dias-despues.shtml',
   },
   {
     fecha: '2026-12-19',
     titulo: 'El agua se ve verde',
-    texto: 'Vecinos y prensa muestran el río Mapocho de color verde en Santiago.',
+    texto: 'Vecinos y prensa muestran el Mapocho de color verde en Santiago.',
     fuente: 'El Mostrador',
     url: 'https://www.elmostrador.cl/noticias/pais/2026/12/19/el-dia-en-que-el-rio-mapocho-se-tino-de-verde-tras-un-nuevo-derrame-de-anglo-american/',
   },
 ]
 
-// Dónde se abre el mapa en cada tramo: parte del recorrido, de oeste (0) a este (1).
-export const VISTAS = { 'san-francisco': 0.12, 'lo-barnechea': 0.5, centro: 0.12, 'aguas-abajo': 0.45, 'control-maipo': 0.3 }
-
 export const NOMBRES = {
-  'san-francisco': 'San Francisco',
-  'lo-barnechea': 'Lo Barnechea',
-  centro: 'Santiago centro',
-  'aguas-abajo': 'Aguas abajo',
+  'san-francisco': 'Río San Francisco',
+  'lo-barnechea': 'Mapocho en Lo Barnechea',
+  centro: 'Mapocho en Santiago',
+  'aguas-abajo': 'Mapocho hacia el Maipo',
   'control-maipo': 'Río Maipo',
 }
 
-export const DONDE = {
-  'san-francisco': 'El río que baja de la cordillera y llega al Mapocho. Es tan angosto que sólo sirve para mirar, no para medir.',
-  'lo-barnechea': 'Desde la unión con el San Francisco hasta el límite con Vitacura.',
-  centro: 'Desde Vitacura hasta Cerro Navia, cruzando la ciudad.',
-  'aguas-abajo': 'Desde Cerro Navia hasta que el Mapocho se une al Maipo.',
-  'control-maipo': 'El Maipo antes de recibir al Mapocho. No recibe esa agua, así que sirve para comparar.',
-}
+// De la cordillera al mar, en el orden en que baja el agua.
+export const LUGARES = [
+  ['san-francisco', 'San Francisco', 'Baja de la cordillera y llega al Mapocho.'],
+  ['lo-barnechea', 'Lo Barnechea', 'Donde el Mapocho entra a la ciudad.'],
+  ['centro', 'Santiago', 'El Mapocho cruzando la ciudad, desde Vitacura hasta Cerro Navia.'],
+  ['aguas-abajo', 'Hacia el Maipo', 'El Mapocho saliendo de la ciudad, desde Cerro Navia.'],
+  ['control-maipo', 'Río Maipo', 'Otro río, que en esta parte no recibe agua del Mapocho. Sirve para comparar.'],
+]
 
 export const LIMITES = [
-  ['No mide metales.', 'El satélite ve el color del agua. Los metales disueltos no se ven: hay que tomar muestras y analizarlas en un laboratorio.'],
-  ['No prueba contaminación ni su causa.', 'Un cambio de color dice que algo cambió, no qué lo produjo ni quién es responsable.'],
-  ['Mezcla agua y orilla.', 'Cada cuadrito de la imagen mide 10 metros por lado. Donde el río es angosto, junta agua, piedras y tierra.'],
-  ['Los deshielos también cambian el color.', 'En primavera y verano la nieve se derrite y arrastra barro. Por eso comparamos con años anteriores y con el río Maipo.'],
-  ['Las nubes tapan el río.', 'Si ese día había nubes, no hay dato. Lo dejamos vacío: nunca inventamos un valor.'],
+  ['No mide metales.', 'Desde el espacio sólo se ve el color. Para saber si hay metales hay que analizar el agua en un laboratorio.'],
+  ['No prueba contaminación ni su causa.', 'Si el color cambia, sabemos que algo cambió. No sabemos qué lo hizo ni quién fue.'],
+  ['Mezcla agua y orilla.', 'Cada punto de la foto mide 10 metros. Donde el río es angosto, junta agua, piedras y tierra.'],
+  ['El deshielo también cambia el color.', 'En primavera y verano la nieve se derrite y arrastra barro. Por eso comparamos con otros años y con el Maipo.'],
 ]
 
 export const OFICIALES = [
-  ['Ministerio de Salud', 'Alertas sanitarias y consejos de salud', 'https://www.minsal.cl/'],
-  ['Senapred', 'Alertas y emergencias vigentes', 'https://senapred.cl/'],
-  ['Superintendencia del Medio Ambiente', 'Fiscalización y sanciones ambientales', 'https://portal.sma.gob.cl/'],
-  ['Dirección General de Aguas', 'Información oficial de los ríos', 'https://dga.mop.gob.cl/'],
+  ['Ministerio de Salud', 'Consejos y alertas de salud', 'https://www.minsal.cl/'],
+  ['Senapred', 'Emergencias vigentes', 'https://senapred.cl/'],
+  ['Superintendencia del Medio Ambiente', 'Fiscalización ambiental', 'https://portal.sma.gob.cl/'],
+  ['Dirección General de Aguas', 'Información de los ríos', 'https://dga.mop.gob.cl/'],
 ]

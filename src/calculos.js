@@ -7,6 +7,7 @@ const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', '
 export const mes = (f) => MESES[+f.slice(5, 7) - 1]
 export const fechaLarga = (f) => `${+f.slice(8)} de ${mes(f)} de ${f.slice(0, 4)}`
 export const fechaCorta = (f) => `${+f.slice(8)} ${mes(f).slice(0, 3)} ${f.slice(0, 4)}`
+export const fechaDia = (f) => `${+f.slice(8)} de ${mes(f)}${f < '2026-10' ? ` de ${f.slice(0, 4)}` : ''}`
 export const numero = (v) => v.toFixed(2).replace('.', ',').replace('-', '−')
 
 // Día dentro de la temporada (0 = 1 de octubre), igual para todos los años.
@@ -39,45 +40,51 @@ export function puntos(serie, tramo, medida) {
     .map((f) => ({ fecha: f.fecha, ...f.tramos[tramo][medida], n: f.tramos[tramo].n, despejado: f.tramos[tramo].despejado }))
 }
 
-// Compara la última fecha bien vista con el rango de años anteriores.
-export function lectura(serie, tramo) {
-  const p = puntos(serie, tramo, 'verde_rojo').filter((x) => x.despejado >= PARCIAL).at(-1)
+// Compara una fecha (o la última bien vista) con el rango de años anteriores.
+export function lectura(serie, tramo, fecha) {
+  const p = puntos(serie, tramo, 'verde_rojo').filter((x) => x.despejado >= PARCIAL && (!fecha || x.fecha === fecha)).at(-1)
   if (!p) return null
   const base = rangoBase(serie, tramo, 'verde_rojo')[p.fecha.slice(5, 7)]
   if (!base) return { p, base: null, lugar: 'sin_comparacion' }
   const c = (v) => Math.round(v * 100) // se compara lo mismo que se muestra: dos decimales
   return { p, base, lugar: c(p.mediana) > c(base.max) ? 'sobre' : c(p.mediana) < c(base.min) ? 'bajo' : 'dentro' }
 }
-
 // Primera imagen del Mapocho (no del río de control) bien vista desde el día del agua verde.
 export function imagenVerde(meta) {
   const ids = meta.tramos.filter((t) => t.medible && !t.control).map((t) => t.id)
   return meta.fechas.find((f) => f.fecha >= VERDE && f.estado === 'con_datos' && ids.some((t) => f.despejado[t] >= PARCIAL)) ?? null
 }
 
-export const fechasConImagen = (meta, tramo) => meta.fechas.filter((f) => f.imagenes[tramo])
+export const visto = (r, fecha, tramo) => r.fechas.find((f) => f.fecha === fecha)?.visto[tramo] ?? 0
 
-export function fechasIniciales(meta, tramo) {
-  const buenas = fechasConImagen(meta, tramo).filter((f) => f.periodo === 'actual' && f.despejado[tramo] >= PARCIAL)
-  const claras = (l) => l.filter((f) => f.despejado[tramo] >= 0.9).at(-1) ?? l.at(-1) // se prefiere un día bien despejado
-  const antes = claras(buenas.filter((f) => f.fecha < INICIO))
-  const despues = claras(buenas.filter((f) => f.fecha > INICIO))
-  return [antes?.fecha ?? null, despues?.fecha ?? null]
+// Últimas fotos claras de antes y de después del inicio de la emergencia. El mismo día no es ni antes ni después.
+export function fotosIniciales(r, tramo) {
+  const claras = r.fechas.filter((f) => f.actual && f.visto[tramo] >= 0.9)
+  return [claras.filter((f) => f.fecha < INICIO).at(-1)?.fecha ?? null, claras.filter((f) => f.fecha > INICIO).at(-1)?.fecha ?? null]
 }
 
-// Hitos, imágenes útiles y tandas de pasadas con nubes, en orden.
-export function relato(meta, hitos) {
-  const ids = meta.tramos.filter((t) => t.medible && !t.control).map((t) => t.id)
-  const filas = [
-    ...hitos.map((h) => ({ tipo: 'hito', ...h })),
-    ...meta.fechas.filter((f) => f.periodo === 'actual' && f.estado !== 'sin_cobertura')
-      .map((f) => ({ tipo: Object.values(f.despejado).some((d) => d >= PARCIAL) ? 'imagen' : 'nubes', fecha: f.fecha, completa: ids.every((t) => f.despejado[t] >= PARCIAL) })),
-  ].sort((a, b) => a.fecha.localeCompare(b.fecha) || (a.tipo === 'hito' ? -1 : 1))
-  const sal = []
-  for (const f of filas) {
-    const u = sal.at(-1)
-    if (f.tipo === 'nubes' && u?.tipo === 'nubes') u.fechas.push(f.fecha)
-    else sal.push(f.tipo === 'nubes' ? { tipo: 'nubes', fecha: f.fecha, fechas: [f.fecha] } : f)
+// Lo justo para la portada: qué fotos hay, cuánto se ve el río en cada una y cómo salió su color.
+export function resumir(meta, serie, fotos) {
+  const tramos = meta.tramos.map((t) => t.id)
+  const pasadas = meta.fechas.filter((f) => f.periodo === 'actual' && f.estado !== 'sin_cobertura')
+  const corta = (l) => l && { fecha: l.p.fecha, valor: l.p.mediana, min: l.base?.min ?? null, max: l.base?.max ?? null, lugar: l.lugar }
+  return {
+    hasta: meta.hasta,
+    rio: fotos.rio,
+    centros: fotos.centros,
+    esquinas: fotos.esquinas,
+    cajas: meta.cajas,
+    medibles: meta.tramos.filter((t) => t.medible && !t.control).map((t) => t.id),
+    verde: imagenVerde(meta)?.fecha ?? null,
+    desdeVerde: pasadas.filter((f) => f.fecha >= VERDE).map((f) => f.fecha),
+    ultimas: Object.fromEntries(tramos.map((t) => [t, corta(lectura(serie, t))])),
+    fechas: meta.fechas.filter((f) => Object.values(fotos.fechas[f.fecha] ?? {}).some((v) => v !== null)).map((f) => ({
+      fecha: f.fecha,
+      actual: f.periodo === 'actual',
+      visto: Object.fromEntries(Object.entries(fotos.fechas[f.fecha]).filter(([, v]) => v !== null)),
+      escenas: f.escenas.map((e) => e.id),
+      mapa: tramos.filter((t) => f.imagenes[t]),
+      color: f.periodo === 'actual' ? Object.fromEntries(tramos.map((t) => [t, lectura(serie, t, f.fecha)?.lugar]).filter(([, l]) => l)) : {},
+    })),
   }
-  return sal
 }

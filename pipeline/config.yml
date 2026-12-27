@@ -14,9 +14,10 @@ scl_descartar: [0, 1, 3, 8, 9, 10, 11]
 umbral_mndwi: 0.0
 umbral_ndwi: 0.0          # sólo diagnóstico en prueba.py: NDWI bota el agua turbia
 # buffer_m: distancia a cada lado del eje del río.
+# foto: dónde se centra la foto de portada, como parte del recorrido de oeste (0) a este (1).
 tramos:
-  san-francisco: {nombre: Río San Francisco, buffer_m: 20, medible: false}  # muy angosto: sólo imagen
-  lo-barnechea: {nombre: Mapocho en Lo Barnechea, buffer_m: 30}
-  centro: {nombre: Mapocho centro, buffer_m: 30}
-  aguas-abajo: {nombre: Mapocho aguas abajo hasta el Maipo, buffer_m: 60}
-  control-maipo: {nombre: Maipo antes de recibir al Mapocho (control), buffer_m: 150, control: true}
+  san-francisco: {nombre: Río San Francisco, buffer_m: 20, foto: 0.08, medible: false}  # muy angosto: sólo imagen
+  lo-barnechea: {nombre: Mapocho en Lo Barnechea, buffer_m: 30, foto: 0.22}
+  centro: {nombre: Mapocho centro, buffer_m: 30, foto: 0.7}
+  aguas-abajo: {nombre: Mapocho aguas abajo hasta el Maipo, buffer_m: 60, foto: 0.22}
+  control-maipo: {nombre: Maipo antes de recibir al Mapocho (control), buffer_m: 150, foto: 0.08, control: true}

@@ -1,8 +1,8 @@
 // Deja el contenido completo en el HTML: se lee sin JavaScript y lo entienden los buscadores.
-import { readFileSync, rmSync, writeFileSync } from 'node:fs'
-import { DESCRIPCION, SITIO, TITULO, html, meta } from '../dist-ssr/entrada-servidor.js'
+import { readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
+import { DESCRIPCION, SITIO, TITULO, html, resumen } from '../dist-ssr/entrada-servidor.js'
 
-const ultima = meta.fechas.filter((f) => f.estado === 'con_datos').at(-1).fecha
+const ultima = resumen.fechas.at(-1).fecha
 const ld = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -11,12 +11,15 @@ const ld = {
       '@type': 'Dataset', name: 'Color del río Mapocho medido con Sentinel-2', url: SITIO, inLanguage: 'es-CL', isAccessibleForFree: true,
       description: 'Relación entre luz verde y luz roja del agua del río Mapocho, por tramo y fecha, desde octubre de 2026 y en los mismos meses de años anteriores.',
       creator: { '@type': 'Person', name: 'Luis Monsalve' }, spatialCoverage: 'Río Mapocho, Región Metropolitana, Chile',
-      temporalCoverage: `${meta.fechas[0].fecha}/${ultima}`,
+      temporalCoverage: `${resumen.fechas[0].fecha}/${ultima}`,
       distribution: [{ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITIO}data/series.json` }],
     },
   ],
 }
-const cabeza = `<meta name="description" content="${DESCRIPCION}" />
+const letra = readdirSync('dist/assets').find((n) => n.startsWith('figtree-latin-wght-normal'))
+if (!letra) throw new Error('Falta la tipografía')
+const cabeza = `<link rel="preload" as="font" type="font/woff2" href="/alerta_mapocho/assets/${letra}" crossorigin />
+    <meta name="description" content="${DESCRIPCION}" />
     <link rel="canonical" href="${SITIO}" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_CL" />

@@ -27,6 +27,7 @@ python -m venv pipeline/.venv
 pipeline/.venv/bin/pip install -r pipeline/requirements.txt    # Windows: pipeline\.venv\Scripts\pip
 python -m pytest pipeline
 python pipeline/procesar.py        # sólo procesa las fechas que faltan
+python pipeline/fotos.py           # fotos livianas de la portada, con nubes incluidas
 python pipeline/validar.py         # controles antes de publicar
 ```
 
@@ -37,7 +38,7 @@ python pipeline/validar.py         # controles antes de publicar
 | `pipeline/cobertura.py FECHA FECHA` | Qué parte del río se vio cada día |
 | `pipeline/prueba.py FECHA` | Recortes con la máscara de agua, para revisarla a ojo |
 | `pipeline/compartir.py` | Imagen que aparece al compartir el enlace |
-| `public/data/` | `series.json`, `metadata.json`, `rios.geojson` e imágenes WebP |
+| `public/data/` | `series.json`, `metadata.json`, `fotos.json`, `rios.geojson` e imágenes WebP (`img/` tramos completos, `foto/` portada, `mini/` miniaturas) |
 
 ## Método
 
@@ -49,9 +50,14 @@ python pipeline/validar.py         # controles antes de publicar
 6. **Agua.** MNDWI > 0 dentro de una franja a cada lado del eje. NDWI se descartó porque botaba casi toda el agua turbia (en el centro dejaba 8 píxeles de 8.259 el 14-10-2026). No se ha podido comprobar la máscara con agua verde: al 27-12-2026 no hay imagen despejada posterior al 19-12.
 7. **Medidas.** Por tramo y fecha: mediana, p25, p75 y número de píxeles de verde/rojo (B3/B4), NDTI = (B4−B3)/(B4+B3) y NDCI = (B5−B4)/(B5+B4). **Verde/rojo y NDTI son la misma señal invertida**, no dos evidencias.
 8. **Vacíos.** Con menos de 10 píxeles válidos el valor es `null`. También si se vio menos del 10 % del tramo, porque los bordes de nube falsean el color. No se interpola ni se rellena. Si ningún tramo se ve al menos en un 10 %, la fecha queda como "nublado".
-9. **Comparación.** La franja gris del gráfico es el mínimo y el máximo del mismo mes en años anteriores, sólo con fechas en que se vio al menos la mitad del tramo.
+9. **Fotos de portada.** Cada tramo tiene un encuadre fijo de 3,6 × 1,8 km centrado en el propio río (`foto` en `config.yml`). Se amplían de 10 a 3 m por punto sólo para verlas suaves: no agregan detalle. El sitio oscurece lo que rodea al río.
+10. **Comparación.** "Más café", "Normal" y "Más verde" salen de comparar verde/rojo con la franja gris del gráfico, que es el mínimo y el máximo del mismo mes en años anteriores, sólo con fechas en que se vio al menos la mitad del tramo.
 
 El **San Francisco se muestra sólo como imagen**: es tan angosto que sus píxeles mezclan agua, orilla y camino.
+
+## Cómo carga el sitio
+
+La primera pantalla son dos fotos simples con una cortina, incluidas en el HTML. MapLibre se baja después y se abre en el mismo lugar cuando alguien se acerca o pide ver todo el río. Los gráficos y las cifras completas se bajan sólo si se abre "Para especialistas".
 
 ## Publicación
 

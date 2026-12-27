@@ -34,12 +34,23 @@ def errores(datos):
             usadas.add(r)
             if not (datos / r).exists():
                 e.append(f"falta la imagen {r}")
+    fotos = datos / "fotos.json"
+    if fotos.exists():
+        for fecha, por_tramo in json.loads(fotos.read_text(encoding="utf-8"))["fechas"].items():
+            if not fichas.get(fecha, {}).get("escenas"):
+                e.append(f"{fecha}: foto sin escena de origen")
+            for t, v in por_tramo.items():
+                if v is not None:
+                    for r in (f"foto/{fecha}/{t}.webp", f"mini/{fecha}/{t}.webp"):
+                        usadas.add(r)
+                        if not (datos / r).exists():
+                            e.append(f"falta la imagen {r}")
     archivos = [p for p in datos.rglob("*") if p.is_file()]
     for p in archivos:
         r = p.relative_to(datos).as_posix()
         if p.suffix.lower() in (".tif", ".tiff"):
             e.append(f"no se publican GeoTIFF: {r}")
-        if r.startswith("img/") and r not in usadas:
+        if r.endswith(".webp") and r not in usadas:
             e.append(f"imagen sin ficha de origen: {r}")
     mb = sum(p.stat().st_size for p in archivos) / 1e6
     if mb >= MAX_MB:
