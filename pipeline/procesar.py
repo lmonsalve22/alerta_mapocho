@@ -158,9 +158,17 @@ def procesar(fecha, items, ejes, puntos, periodo):
     return ficha, {"fecha": fecha, "periodo": periodo, "tramos": fila}, cajas
 
 
-def escribir(nombre, obj):
+def sin_vistazos(fila, cobertura_minima):
+    """Quita el valor (queda null) si se vio muy poco del tramo."""
+    for v in fila["tramos"].values():
+        if v["despejado"] < cobertura_minima:
+            v.update(verde_rojo=None, ndti=None, ndci=None)
+    return fila
+
+
+def escribir(nombre, obj, sangria=1):
     DATOS.mkdir(parents=True, exist_ok=True)
-    (DATOS / nombre).write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    (DATOS / nombre).write_text(json.dumps(obj, ensure_ascii=False, indent=sangria) + "\n", encoding="utf-8", newline="\n")
 
 
 def leer(nombre, defecto):
@@ -195,6 +203,9 @@ def main():
     pendientes.sort(key=lambda p: (p[0] != "actual", p[1]))
     print(len(pendientes), "fechas por revisar", flush=True)
 
+    def guardar():
+        escribir("series.json", {"fechas": [sin_vistazos(filas[k], s.CFG["cobertura_minima"]) for k in sorted(filas)]})
+
     for n, (periodo, f, its) in enumerate(pendientes):
         if time.time() - inicio > a.minutos * 60:
             print("Se acabó el tiempo; quedan", len(pendientes) - n, "para la próxima corrida")
@@ -209,13 +220,14 @@ def main():
         meta["cajas"].update(cajas)
         escribir("metadata.json", {
             "fuente": "Copernicus Sentinel-2 L2A, vía Earth Search (Element 84) en AWS",
-            "min_pixeles": s.CFG["min_pixeles"], "hasta": str(s.CFG["hasta"]),
+            "min_pixeles": s.CFG["min_pixeles"], "cobertura_minima": s.CFG["cobertura_minima"], "hasta": str(s.CFG["hasta"]),
             "tramos": [{"id": t, "nombre": c["nombre"], "medible": c.get("medible", True),
                         "control": c.get("control", False)} for t, c in s.CFG["tramos"].items()],
             "cajas": meta["cajas"], "fechas": [fichas[k] for k in sorted(fichas)]})
-        escribir("series.json", {"fechas": [filas[k] for k in sorted(filas)]})
+        guardar()
+    guardar()
     g = json.loads((s.RAIZ / "geo/rios.geojson").read_text(encoding="utf-8"))
-    escribir("rios.geojson", g)
+    escribir("rios.geojson", g, None)
 
 
 if __name__ == "__main__":

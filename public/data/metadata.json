@@ -1,6 +1,7 @@
 {
  "fuente": "Copernicus Sentinel-2 L2A, vía Earth Search (Element 84) en AWS",
  "min_pixeles": 10,
+ "cobertura_minima": 0.1,
  "hasta": "2027-03-31",
  "tramos": [
   {

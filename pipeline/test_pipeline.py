@@ -58,12 +58,18 @@ def test_agua_turbia_no_se_descarta_y_nube_si():
     assert m["mndwi"][:, :n // 2].sum() == 0
 
 
+def test_un_vistazo_entre_nubes_no_da_valor():
+    f = {"tramos": {"a": {"n": 60, "despejado": .01, "verde_rojo": 1, "ndti": 1, "ndci": 1}, "b": {"n": 60, "despejado": .5, "verde_rojo": 1}}}
+    r = p.sin_vistazos(f, .1)["tramos"]
+    assert r["a"]["verde_rojo"] is None and r["a"]["n"] == 60 and r["b"]["verde_rojo"] == 1
+
+
 def test_validador_detecta_problemas(tmp_path):
     v = {"p25": 1, "mediana": 1, "p75": 1}
-    meta = {"min_pixeles": 10, "tramos": [{"id": "x", "medible": True}],
+    meta = {"min_pixeles": 10, "cobertura_minima": .1, "tramos": [{"id": "x", "medible": True}],
             "fechas": [{"fecha": "2026-10-14", "estado": "con_datos", "escenas": [{"id": "e", "url": "u"}], "imagenes": {}}]}
     def correr(n):
-        fila = {"n": n, "verde_rojo": v, "ndti": v, "ndci": v}
+        fila = {"n": n, "despejado": 1, "verde_rojo": v, "ndti": v, "ndci": v}
         (tmp_path / "metadata.json").write_text(json.dumps(meta))
         (tmp_path / "series.json").write_text(json.dumps({"fechas": [{"fecha": "2026-10-14", "tramos": {"x": fila}}]}))
         return validar.errores(tmp_path)[0]

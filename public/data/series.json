@@ -345,21 +345,9 @@
     "aguas-abajo": {
      "despejado": 0.015,
      "n": 286,
-     "verde_rojo": {
-      "p25": 0.8494,
-      "mediana": 0.8691,
-      "p75": 0.8977
-     },
-     "ndti": {
-      "p25": 0.0539,
-      "mediana": 0.07,
-      "p75": 0.0814
-     },
-     "ndci": {
-      "p25": 0.0337,
-      "mediana": 0.0437,
-      "p75": 0.0567
-     }
+     "verde_rojo": null,
+     "ndti": null,
+     "ndci": null
     },
     "control-maipo": {
      "despejado": 0.0,
@@ -1476,40 +1464,16 @@
     "control-maipo": {
      "despejado": 0.09,
      "n": 3528,
-     "verde_rojo": {
-      "p25": 0.8415,
-      "mediana": 0.862,
-      "p75": 0.8877
-     },
-     "ndti": {
-      "p25": 0.0595,
-      "mediana": 0.0741,
-      "p75": 0.0861
-     },
-     "ndci": {
-      "p25": 0.0299,
-      "mediana": 0.0392,
-      "p75": 0.0503
-     }
+     "verde_rojo": null,
+     "ndti": null,
+     "ndci": null
     },
     "centro": {
      "despejado": 0.003,
      "n": 14,
-     "verde_rojo": {
-      "p25": 0.8931,
-      "mediana": 0.9122,
-      "p75": 0.9222
-     },
-     "ndti": {
-      "p25": 0.0405,
-      "mediana": 0.0459,
-      "p75": 0.0565
-     },
-     "ndci": {
-      "p25": -0.0002,
-      "mediana": 0.0132,
-      "p75": 0.0219
-     }
+     "verde_rojo": null,
+     "ndti": null,
+     "ndci": null
     },
     "lo-barnechea": {
      "despejado": 0.0,
@@ -3138,21 +3102,9 @@
     "control-maipo": {
      "despejado": 0.005,
      "n": 333,
-     "verde_rojo": {
-      "p25": 0.9056,
-      "mediana": 0.9343,
-      "p75": 0.9557
-     },
-     "ndti": {
-      "p25": 0.0227,
-      "mediana": 0.034,
-      "p75": 0.0495
-     },
-     "ndci": {
-      "p25": 0.0213,
-      "mediana": 0.0349,
-      "p75": 0.0461
-     }
+     "verde_rojo": null,
+     "ndti": null,
+     "ndci": null
     },
     "centro": {
      "despejado": 1.0,
@@ -4185,21 +4137,9 @@
     "aguas-abajo": {
      "despejado": 0.023,
      "n": 481,
-     "verde_rojo": {
-      "p25": 0.968,
-      "mediana": 1.0259,
-      "p75": 1.0978
-     },
-     "ndti": {
-      "p25": -0.0466,
-      "mediana": -0.0128,
-      "p75": 0.0163
-     },
-     "ndci": {
-      "p25": 0.0734,
-      "mediana": 0.1102,
-      "p75": 0.1475
-     }
+     "verde_rojo": null,
+     "ndti": null,
+     "ndci": null
     },
     "control-maipo": {
      "despejado": 0.0,
@@ -4455,21 +4395,9 @@
     "centro": {
      "despejado": 0.008,
      "n": 28,
-     "verde_rojo": {
-      "p25": 0.7621,
-      "mediana": 0.7908,
-      "p75": 0.8356
-     },
-     "ndti": {
-      "p25": 0.0896,
-      "mediana": 0.1168,
-      "p75": 0.135
-     },
-     "ndci": {
-      "p25": 0.0123,
-      "mediana": 0.0299,
-      "p75": 0.051
-     }
+     "verde_rojo": null,
+     "ndti": null,
+     "ndci": null
     },
     "lo-barnechea": {
      "despejado": 1.0,
@@ -4578,21 +4506,9 @@
     "lo-barnechea": {
      "despejado": 0.019,
      "n": 60,
-     "verde_rojo": {
-      "p25": 1.1137,
-      "mediana": 1.1644,
-      "p75": 1.2288
-     },
-     "ndti": {
-      "p25": -0.1027,
-      "mediana": -0.076,
-      "p75": -0.0538
-     },
-     "ndci": {
-      "p25": 0.0118,
-      "mediana": 0.0404,
-      "p75": 0.0784
-     }
+     "verde_rojo": null,
+     "ndti": null,
+     "ndci": null
     }
    }
   },

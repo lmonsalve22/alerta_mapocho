@@ -1,0 +1,52 @@
+// Casos de prueba de la lógica; estos números nunca se publican.
+import assert from 'node:assert/strict'
+import test from 'node:test'
+import { dia, fechaLarga, fechasIniciales, imagenVerde, lectura, rangoBase, relato } from './calculos.js'
+
+const v = (m) => ({ p25: m, mediana: m, p75: m })
+const fila = (fecha, periodo, m, despejado = 1) => ({ fecha, periodo, tramos: { x: { n: 50, despejado, verde_rojo: m === null ? null : v(m) } } })
+const ficha = (fecha, estado, d) => ({ fecha, periodo: 'actual', estado, despejado: { x: d, c: 1 }, imagenes: estado === 'con_datos' ? { x: 'i' } : {} })
+const tramos = [{ id: 'x', medible: true, control: false }, { id: 'c', medible: true, control: true }]
+
+test('el día de temporada calza entre años y cruza el año nuevo', () => {
+  assert.equal(dia('2026-10-01'), 0)
+  assert.equal(dia('2027-01-01'), 92)
+  assert.equal(dia('2023-11-25'), dia('2026-11-25'))
+  assert.equal(fechaLarga('2026-12-09'), '9 de diciembre de 2026')
+})
+
+test('el rango base ignora 2026, los vacíos y lo visto a medias', () => {
+  const s = { fechas: [fila('2023-11-01', 'base', 0.7), fila('2024-11-01', 'base', 0.9), fila('2024-11-09', 'base', 5, 0.2),
+    fila('2025-11-01', 'base', null), fila('2026-11-28', 'actual', 1)] }
+  assert.deepEqual(rangoBase(s, 'x', 'verde_rojo'), { 11: { mes: '11', min: 0.7, max: 0.9, n: 2 } })
+  assert.equal(lectura(s, 'x').lugar, 'sobre')
+})
+
+test('una diferencia que no se alcanza a mostrar no cuenta como cambio', () => {
+  const s = (m) => ({ fechas: [fila('2023-11-29', 'base', 0.791), fila('2026-11-28', 'actual', m)] })
+  assert.equal(lectura(s(0.788), 'x').lugar, 'dentro')
+  assert.equal(lectura(s(0.77), 'x').lugar, 'bajo')
+})
+
+test('sin años anteriores no se afirma nada', () => {
+  assert.equal(lectura({ fechas: [fila('2026-11-28', 'actual', 1)] }, 'x').lugar, 'sin_comparacion')
+  assert.equal(lectura({ fechas: [] }, 'x'), null)
+})
+
+test('una imagen que sólo muestra el control no cuenta como imagen del agua verde', () => {
+  assert.equal(imagenVerde({ tramos, fechas: [ficha('2026-12-28', 'con_datos', 0.1)] }), null)
+  assert.equal(imagenVerde({ tramos, fechas: [ficha('2026-12-28', 'con_datos', 0.9)] }).fecha, '2026-12-28')
+})
+
+test('el día del inicio no es ni antes ni después', () => {
+  const fechas = ['2026-11-13', '2026-11-25', '2026-11-28'].map((f) => ficha(f, 'con_datos', 1))
+  assert.deepEqual(fechasIniciales({ fechas }, 'x'), ['2026-11-13', '2026-11-28'])
+  assert.deepEqual(fechasIniciales({ fechas: fechas.slice(1, 2) }, 'x'), [null, null])
+})
+
+test('el relato junta pasadas nubladas seguidas', () => {
+  const nub = (f) => ({ ...ficha(f, 'nublado', 0), despejado: { x: 0, c: 0 } })
+  const r = relato({ tramos, fechas: [nub('2026-12-08'), nub('2026-12-10'), ficha('2026-12-28', 'con_datos', 1)] }, [{ fecha: '2026-12-19' }])
+  assert.deepEqual(r.map((x) => x.tipo), ['nubes', 'hito', 'imagen'])
+  assert.equal(r[0].fechas.length, 2)
+})

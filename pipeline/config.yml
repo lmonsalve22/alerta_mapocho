@@ -5,6 +5,7 @@ desde: 2026-10-01
 hasta: 2027-03-31          # último día que se monitorea
 min_pixeles: 10            # con menos, "sin datos suficientes"
 despejado_minimo: 0.1      # si ningún tramo se ve al menos 10 %, la fecha queda como nublada
+cobertura_minima: 0.1      # con menos del tramo a la vista no se da valor: los bordes de nube falsean el color
 epsg: 32719
 bandas: {azul: blue, verde: green, rojo: red, borde_rojo: rededge1, nir: nir, swir1: swir16, scl: scl}
 # SCL que se descarta: 0 vacío, 1 saturado, 3 sombra de nube, 8-9-10 nubes, 11 nieve.

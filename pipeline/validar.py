@@ -22,7 +22,7 @@ def errores(datos):
             e.append(f"{f['fecha']}: tramos inesperados")
         for t, v in f["tramos"].items():
             for k in ("verde_rojo", "ndti", "ndci"):
-                if (v[k] is None) != (v["n"] < meta["min_pixeles"]):
+                if (v[k] is None) != (v["n"] < meta["min_pixeles"] or v["despejado"] < meta["cobertura_minima"]):
                     e.append(f"{f['fecha']} {t} {k}: no respeta el mínimo de píxeles")
                 elif v[k] and not v[k]["p25"] <= v[k]["mediana"] <= v[k]["p75"]:
                     e.append(f"{f['fecha']} {t} {k}: percentiles desordenados")

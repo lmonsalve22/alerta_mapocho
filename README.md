@@ -1,2 +1,65 @@
-# alerta_mapocho
+# Mapocho a la vista
 
+Visor web gratuito que muestra cómo cambió el **color** del río Mapocho desde octubre de 2026, con imágenes Sentinel-2.
+
+**Sitio:** https://lmonsalve22.github.io/alerta_mapocho/ · **Contacto:** lmonsalve22@gmail.com
+
+No es un sitio oficial. No mide metales, no prueba contaminación ni su causa y no dice si el agua es segura.
+
+## Ver el sitio en tu computador
+
+Necesitas Node 24.
+
+```bash
+npm ci
+npm run dev        # abre la dirección que aparece en pantalla
+npm test           # pruebas de los cálculos
+npm run build      # versión final en dist/
+npm run preview    # revisar la versión final
+```
+
+## Actualizar los datos
+
+Necesitas Python 3.12. No se usan claves.
+
+```bash
+python -m venv pipeline/.venv
+pipeline/.venv/bin/pip install -r pipeline/requirements.txt    # Windows: pipeline\.venv\Scripts\pip
+python -m pytest pipeline
+python pipeline/procesar.py        # sólo procesa las fechas que faltan
+python pipeline/validar.py         # controles antes de publicar
+```
+
+| Archivo | Para qué sirve |
+|---|---|
+| `pipeline/config.yml` | Fechas, umbrales, bandas y tramos |
+| `pipeline/rios.py` | Descarga los ríos desde OpenStreetMap |
+| `pipeline/cobertura.py FECHA FECHA` | Qué parte del río se vio cada día |
+| `pipeline/prueba.py FECHA` | Recortes con la máscara de agua, para revisarla a ojo |
+| `pipeline/compartir.py` | Imagen que aparece al compartir el enlace |
+| `public/data/` | `series.json`, `metadata.json`, `rios.geojson` e imágenes WebP |
+
+## Método
+
+1. **Escenas.** Sentinel-2 L2A desde [Earth Search](https://earth-search.aws.element84.com/v1). Se revisan la temporada actual (desde el 1-10-2026) y los mismos meses de las tres temporadas anteriores.
+2. **Ríos.** Ejes de OpenStreetMap, sin coordenadas inventadas. Los cortes del Mapocho usan los límites comunales de Vitacura y Cerro Navia. OSM no tiene un "estero San Francisco": se usa "Río San Francisco" completo. En el Maipo de control faltan unos 1,3 km en OSM y no se rellenaron.
+3. **Lectura.** Sólo las ventanas de cada COG que tocan el río. Las bandas de 20 m se llevan a la grilla de 10 m.
+4. **Reflectancia.** Earth Search entrega el offset ya aplicado (`earthsearch:boa_offset_applied`); en ese caso sólo se usa la escala. Restarlo otra vez arruinaría la comparación.
+5. **Nubes.** Se descartan con la capa SCL las nubes, sombras y nieve. El porcentaje de nubes del catálogo no se usa para elegir fechas, porque ignora lo que queda fuera de la franja del satélite: se mide sobre el propio río.
+6. **Agua.** MNDWI > 0 dentro de una franja a cada lado del eje. NDWI se descartó porque botaba casi toda el agua turbia (en el centro dejaba 8 píxeles de 8.259 el 14-10-2026). No se ha podido comprobar la máscara con agua verde: al 27-12-2026 no hay imagen despejada posterior al 19-12.
+7. **Medidas.** Por tramo y fecha: mediana, p25, p75 y número de píxeles de verde/rojo (B3/B4), NDTI = (B4−B3)/(B4+B3) y NDCI = (B5−B4)/(B5+B4). **Verde/rojo y NDTI son la misma señal invertida**, no dos evidencias.
+8. **Vacíos.** Con menos de 10 píxeles válidos el valor es `null`. También si se vio menos del 10 % del tramo, porque los bordes de nube falsean el color. No se interpola ni se rellena. Si ningún tramo se ve al menos en un 10 %, la fecha queda como "nublado".
+9. **Comparación.** La franja gris del gráfico es el mínimo y el máximo del mismo mes en años anteriores, sólo con fechas en que se vio al menos la mitad del tramo.
+
+El **San Francisco se muestra sólo como imagen**: es tan angosto que sus píxeles mezclan agua, orilla y camino.
+
+## Publicación
+
+- `publicar.yml` controla los datos, compila y publica en GitHub Pages.
+- `actualizar.yml` busca imágenes cada 3 días, procesa sólo las que faltan, hace commit y publica. Se detiene después del 31-03-2027.
+- Si un control falla, no se publica y GitHub avisa por correo.
+- Los GeoTIFF nunca se guardan y `public/data` no puede pasar de 300 MB.
+
+## Fuentes
+
+Contiene datos modificados de Copernicus Sentinel 2023-2027. Ríos y límites: © colaboradores de OpenStreetMap (ODbL). Mapa base: OpenFreeMap.
