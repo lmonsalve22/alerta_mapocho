@@ -92,7 +92,7 @@ nav a:not(:last-child) { display: none; }
 .rotulo-antes { left: var(--lado); }
 .rotulo-despues { right: var(--lado); }
 .cortina { position: absolute; inset-block: 0; left: var(--corte); width: 3px; margin-left: -1.5px; background: #fff; pointer-events: none; z-index: 4; }
-.cortina-mango { pointer-events: auto; touch-action: none; cursor: ew-resize; position: absolute; top: 66%; left: 50%; translate: -50% -50%; width: 60px; height: 60px; border-radius: 50%; background: #fff; color: var(--tinta); display: grid; place-items: center; box-shadow: 0 2px 12px rgb(0 0 0 / .45); }
+.cortina-mango { pointer-events: auto; touch-action: pan-y; cursor: ew-resize; position: absolute; top: 66%; left: 50%; translate: -50% -50%; width: 60px; height: 60px; border-radius: 50%; background: #fff; color: var(--tinta); display: grid; place-items: center; box-shadow: 0 2px 12px rgb(0 0 0 / .45); }
 .cortina-control { position: absolute; bottom: 0; left: 0; width: 100%; opacity: 0; pointer-events: none; }
 .mandos { position: absolute; right: var(--lado); bottom: 5.6rem; z-index: 5; display: grid; grid-template-columns: 48px 48px; justify-content: end; gap: .4rem; }
 .mandos button { font: inherit; font-size: 1.6rem; font-weight: 600; line-height: 1; min-height: 48px; border: 0; border-radius: var(--radio); background: #fff; color: var(--tinta); cursor: pointer; touch-action: manipulation; box-shadow: 0 1px 8px rgb(0 0 0 / .35); }

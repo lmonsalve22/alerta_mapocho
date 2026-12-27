@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { dia, fechaDia, fechaLarga, fotosIniciales, imagenVerde, lectura, rangoBase, resumir } from './calculos.js'
+import { duenoDeRueda } from './rueda.js'
 
 const v = (m) => ({ p25: m, mediana: m, p75: m })
 const fila = (fecha, periodo, m, despejado = 1) => ({ fecha, periodo, tramos: { x: { n: 50, despejado, verde_rojo: m === null ? null : v(m) } } })
@@ -64,4 +65,17 @@ test('el resumen conserva las nubes, bota lo no cubierto y no inventa color', ()
 test('las fechas de otros años dicen el año', () => {
   assert.equal(fechaDia('2026-11-28'), '28 de noviembre')
   assert.equal(fechaDia('2025-11-28'), '28 de noviembre de 2025')
+})
+
+test('la rueda hace zoom en el mapa sin teclas y nunca deja atrapada la página', () => {
+  const mapa = { abierto: true, alFondo: false, arriba: true, visible: 1 }
+  assert.equal(duenoDeRueda({ ...mapa, baja: false }), 'mapa')
+  assert.equal(duenoDeRueda({ ...mapa, baja: true }), 'mapa')
+  assert.equal(duenoDeRueda({ ...mapa, baja: true, alFondo: true }), 'pagina')
+  assert.equal(duenoDeRueda({ ...mapa, baja: false, alFondo: true }), 'mapa')
+  assert.equal(duenoDeRueda({ ...mapa, baja: false, visible: 0.3 }), 'pagina')
+  const fotos = { abierto: false, visible: 1 }
+  assert.equal(duenoDeRueda({ ...fotos, baja: false, arriba: true }), 'mapa')
+  assert.equal(duenoDeRueda({ ...fotos, baja: true, arriba: true }), 'pagina')
+  assert.equal(duenoDeRueda({ ...fotos, baja: false, arriba: false }), 'pagina')
 })

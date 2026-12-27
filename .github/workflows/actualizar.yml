@@ -2,7 +2,7 @@ name: Buscar imágenes nuevas
 
 on:
   schedule:
-    - cron: "17 13 */3 * *" # cada 3 días; el propio programa se detiene en la fecha de término
+    - cron: "17 13 * * *" # una vez al día; el propio programa se detiene en la fecha de término
   workflow_dispatch:
   push: # si cambia el método, completa lo que falte
     branches: [main]

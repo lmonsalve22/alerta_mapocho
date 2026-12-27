@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { fechaDia } from './calculos.js'
+import { duenoDeRueda } from './rueda.js'
 
 const pedirMapa = () => import('./Mapa.jsx')
 const Mapa = lazy(pedirMapa)
@@ -34,17 +35,58 @@ export default function Comparador({ antes, despues, tramo, datos, nombre, escen
     const r = caja.current.getBoundingClientRect()
     mover(((e.clientX - r.left) / r.width) * 100)
   }
+  const dedo = useRef(null) // dónde partió el dedo, hasta saber si va hacia el lado o hacia abajo
   const arrastre = {
-    onPointerDown: (e) => { if (e.button === 0) { e.currentTarget.setPointerCapture(e.pointerId); if (e.pointerType === 'mouse') seguir(e) } },
-    onPointerMove: (e) => { if (e.currentTarget.hasPointerCapture(e.pointerId)) seguir(e) },
+    onPointerDown: (e) => {
+      if (e.button !== 0) return
+      e.currentTarget.setPointerCapture(e.pointerId)
+      dedo.current = e.pointerType === 'mouse' ? null : { x: e.clientX, y: e.clientY }
+      if (!dedo.current) seguir(e)
+    },
+    onPointerMove: (e) => {
+      if (!e.currentTarget.hasPointerCapture(e.pointerId)) return
+      if (dedo.current) {
+        const lado = Math.abs(e.clientX - dedo.current.x)
+        if (lado < 6 || lado <= Math.abs(e.clientY - dedo.current.y)) return // está bajando la página
+        dedo.current = null
+      }
+      seguir(e)
+    },
   }
   const pedir = (accion) => {
     setTocado(true)
     if (accion === 'todo') setLejos(true)
     if (accion === 'volver') setLejos(false)
-    if (mapa.current) mapa.current(accion)
+    if (mapa.current) mapa.current.accion(accion)
     else setAbierto((a) => a ?? accion)
   }
+  const pedirRef = useRef(pedir)
+  pedirRef.current = pedir
+
+  useEffect(() => { // la rueda del mouse hace zoom sobre el mapa, sin teclas
+    const c = caja.current
+    let ultima = -Infinity
+    let nueva = true
+    let dueno = 'pagina'
+    const reloj = (e) => { if (e.isTrusted) { nueva = e.timeStamp - ultima > 500; ultima = e.timeStamp } }
+    const rueda = (e) => {
+      if (!e.isTrusted) return // reenviada por nosotros
+      const m = mapa.current
+      if (nueva || e.ctrlKey) {
+        const r = c.getBoundingClientRect()
+        const visible = (Math.min(r.bottom, innerHeight) - Math.max(r.top, 0)) / Math.min(r.height, innerHeight)
+        dueno = duenoDeRueda({ baja: e.deltaY > 0, tecla: e.ctrlKey, abierto: Boolean(m), alFondo: m?.alFondo(), arriba: scrollY < 2, visible })
+      }
+      e.stopPropagation() // MapLibre recibe sólo la rueda que le entregamos
+      if (dueno === 'pagina') return
+      e.preventDefault()
+      if (m) m.rueda(e)
+      else pedirRef.current('acercar')
+    }
+    addEventListener('wheel', reloj, { capture: true, passive: true })
+    c.addEventListener('wheel', rueda, { capture: true, passive: false })
+    return () => { removeEventListener('wheel', reloj, { capture: true }); c.removeEventListener('wheel', rueda, { capture: true }) }
+  }, [])
   const ficha = (f) => datos.fechas.find((x) => x.fecha === f)
   const tapado = ficha(despues).visto[tramo] < 0.5
 
@@ -64,7 +106,7 @@ export default function Comparador({ antes, despues, tramo, datos, nombre, escen
         </div>}
         {abierto && <Suspense fallback={null}>
           <Mapa antes={ficha(antes)} despues={ficha(despues)} tramo={tramo} datos={datos} escena={escena} corte={corte} primera={abierto}
-            alListo={(accion) => { mapa.current = accion; setListo(true) }} />
+            alListo={(m) => { mapa.current = m; setListo(true) }} />
         </Suspense>}
         <div className="cortina">
           <span className="cortina-mango" {...arrastre}>

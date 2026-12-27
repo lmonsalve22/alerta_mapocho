@@ -9,8 +9,6 @@ const BASE = import.meta.env.BASE_URL
 // Se bajan junto con este archivo, antes de que alguien toque el mapa.
 if (typeof window !== 'undefined') for (const a of [urlWorker, `data/rios.geojson`]) fetch(a).catch(() => {})
 const TEXTOS = {
-  'CooperativeGesturesHandler.WindowsHelpText': 'Usa Ctrl y la rueda del mouse para acercar el mapa',
-  'CooperativeGesturesHandler.MacHelpText': 'Usa ⌘ y la rueda del mouse para acercar el mapa',
   'CooperativeGesturesHandler.MobileHelpText': 'Usa dos dedos para mover el mapa',
   'AttributionControl.ToggleAttribution': 'Mostrar fuentes del mapa',
   'Popup.Close': 'Cerrar',
@@ -130,7 +128,14 @@ export default function Mapa({ antes, despues, tramo, datos, escena, corte, prim
     }).then(() => {
       if (!vivo) return
       setEstado('listo')
-      alListo(accion)
+      alListo({
+        accion,
+        alFondo: () => abajo.getZoom() <= abajo.getMinZoom() + 0.01,
+        // Los gestos cooperativos quedan puestos para que un dedo siempre pueda bajar por la página.
+        // A la rueda del mouse no se le pide Ctrl: se le entrega al mapa como si ya estuviera apretado.
+        rueda: ({ deltaX, deltaY, deltaMode, clientX, clientY, shiftKey }) => abajo.getCanvas().dispatchEvent(
+          new WheelEvent('wheel', { deltaX, deltaY, deltaMode, clientX, clientY, shiftKey, ctrlKey: true, bubbles: true, cancelable: true })),
+      })
       accion(primera)
       // Las fuentes parten plegadas en su botón, para no tapar el río; también están al pie de la página.
       const plegar = () => {

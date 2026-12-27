@@ -183,7 +183,7 @@ export default function App() {
         <div className="ancho">
           <p><strong>No es un sitio oficial.</strong> Es una iniciativa personal de Luis Monsalve, libre y gratuita, a disposición del Estado de Chile y de quien la necesite.</p>
           <p>Contiene datos modificados de Copernicus Sentinel 2023-2026, obtenidos de <Externo href="https://earth-search.aws.element84.com/v1">Earth Search</Externo>. Las fotos se ampliaron y se oscureció lo que rodea al río; su color no se retocó por fecha. Ríos y mapa base: © <Externo href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</Externo>, <Externo href="https://openfreemap.org/">OpenFreeMap</Externo>.</p>
-          <p>Busca fotos nuevas cada 3 días hasta el {fechaLarga(r.hasta)}. <Externo href={REPO}>Método, código y datos</Externo>.</p>
+          <p>Busca fotos nuevas una vez al día hasta el {fechaLarga(r.hasta)}. <Externo href={REPO}>Método, código y datos</Externo>.</p>
         </div>
       </footer>
     </>

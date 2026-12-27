@@ -62,7 +62,7 @@ La primera pantalla son dos fotos simples con una cortina, incluidas en el HTML.
 ## Publicación
 
 - `publicar.yml` controla los datos, compila y publica en GitHub Pages.
-- `actualizar.yml` busca imágenes cada 3 días, procesa sólo las que faltan, hace commit y publica. Se detiene después del 31-03-2027.
+- `actualizar.yml` busca imágenes una vez al día, procesa sólo las que faltan, hace commit y publica. Se detiene después del 31-03-2027.
 - Si un control falla, no se publica y GitHub avisa por correo.
 - Los GeoTIFF nunca se guardan y `public/data` no puede pasar de 300 MB.
 
