@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import r from 'virtual:resumen'
 import { meta, serie } from 'virtual:detalle'
 import { ESCALA, lectura, mes, numero, fechaLarga } from './calculos.js'
 import { NOMBRES } from './contenido.js'
@@ -38,8 +39,8 @@ export default function Detalle() {
       <h3>Cómo se pinta el «color exagerado»</h3>
       <p>El río se corta en partes de unos 200 metros. Cada parte lleva el valor del medio (mediana) de verde/rojo de sus puntos de agua: los mismos que se usan en los gráficos. Si una parte tiene menos de {meta.min_pixeles} puntos, queda en gris: no se rellena con sus vecinas.</p>
       <p>La escala es la misma para todas las fechas: café en {numero(ESCALA[0] / 100)} o menos, crema en {numero(ESCALA[1] / 100)} y verde en {numero(ESCALA[2] / 100)} o más. El centro es el valor del medio de las 8.601 partes medidas en el Mapocho entre octubre y el 27 de diciembre de 2023, 2024 y 2025. Más de 99 de cada 100 quedaron entre los dos extremos.</p>
-      <h3>Por qué «otro satélite» no entra en los gráficos</h3>
-      <p>Landsat ve puntos de 30 metros y Sentinel-2, de 10. Además mide los colores de otra forma: en días cercanos da valores algo distintos para la misma agua. Mezclarlos podría parecer un cambio del río cuando sólo cambió el satélite.</p>
+      {r.fechas.some((f) => f.landsat) && <><h3>Por qué «otro satélite» no entra en los gráficos</h3>
+      <p>Landsat ve puntos de 30 metros y Sentinel-2, de 10. Además mide los colores de otra forma: en días cercanos da valores algo distintos para la misma agua. Mezclarlos podría parecer un cambio del río cuando sólo cambió el satélite.</p></>}
       <p>El río San Francisco no tiene gráfico: es muy angosto y la medición mezcla agua con orilla.</p>
     </div>
   )

@@ -74,7 +74,10 @@ def errores(datos):
 
     fotos, landsat = datos / "fotos.json", datos / "landsat.json"
     if fotos.exists():
-        for fecha, por_tramo in json.loads(fotos.read_text(encoding="utf-8"))["fechas"].items():
+        f = json.loads(fotos.read_text(encoding="utf-8"))
+        for fecha, por_tramo in f["fechas"].items():
+            medido = f.get("cielo", {}).get(fecha, {})
+            e += [f"{fecha} {t}: foto sin medir sus nubes" for t, v in por_tramo.items() if (v is None) != (medido.get(t) is None)]
             if not fichas.get(fecha, {}).get("escenas"):
                 e.append(f"{fecha}: foto sin escena de origen")
             exigir(fecha, [t for t, v in por_tramo.items() if v is not None])

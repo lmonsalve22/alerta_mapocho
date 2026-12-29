@@ -79,7 +79,6 @@ function globo(ficha, tramo, origen) {
   }
   linea(fechaLarga(ficha.fecha), 'globo-fecha')
   if (ficha.landsat) linea('Foto de otro satélite, Landsat: es menos nítida.', '')
-  if (ficha.visto[tramo] < 0.5) linea('Ese día las nubes taparon el río.', '')
   for (const id of ficha.escenas) {
     linea(id, 'globo-id')
     const a = document.createElement('a')

@@ -96,7 +96,7 @@ def test_validador_exige_origen_y_archivo_en_las_fotos(tmp_path):
     (tmp_path / "series.json").write_text('{"fechas": []}')
     (tmp_path / "fotos.json").write_text('{"fechas": {"2026-12-23": {"x": 0}, "2026-12-24": {"x": null}}}')
     e = validar.errores(tmp_path)[0]
-    assert sorted(e) == ["2026-12-24: foto sin escena de origen",
+    assert sorted(e) == ["2026-12-23 x: foto sin medir sus nubes", "2026-12-24: foto sin escena de origen",
                          "falta la imagen foto/2026-12-23/x.webp", "falta la imagen mini/2026-12-23/x.webp"]
     (tmp_path / "mini").mkdir()
     (tmp_path / "mini/suelta.webp").write_bytes(b"x")
@@ -155,6 +155,14 @@ def test_la_foto_y_la_cinta_calzan():
     ys = {int(p.split()[1]) for _, t in r for p in t.strip("M").split("L")}
     assert (min(xs), max(xs), ys) == (0, 1200, {300})
     assert [i for i, _ in r] == list(range(r[0][0], r[-1][0] + 1))
+
+
+def test_el_cielo_mira_la_foto_completa():
+    scl = np.full((180, 360), 5, "float32")
+    scl[:18] = 9  # una franja de nubes lejos del río
+    assert fotos.cielo(scl) == 0.9
+    scl[18:36] = np.nan
+    assert fotos.cielo(scl) == 0.8
 
 
 def test_nubes_de_landsat_se_traducen():

@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect, useState } from 'react'
 import r from 'virtual:resumen'
-import { INICIO, PARCIAL, VERDE, elegirPareja, escribirEnlace, fechaDia, fechaLarga, fotosIniciales, leerEnlace } from './calculos.js'
+import { INICIO, VERDE, elegirPareja, escribirEnlace, fechaDia, fechaLarga, fotosIniciales, leerEnlace } from './calculos.js'
 import { CORREO, HITOS, LIMITES, LUGARES, NOMBRES, OFICIALES, REPO, SITIO, origen } from './contenido.js'
 import Comparador from './Comparador.jsx'
 import Color from './Color.jsx'
@@ -15,9 +15,8 @@ const ficha = (id) => r.fechas.find((f) => f.id === id)
 const Externo = ({ href, children, ...p }) => <a href={href} target="_blank" rel="noopener" {...p}>{children}</a>
 
 // La respuesta en una frase, según lo que se midió en la foto elegida.
-function Respuesta({ foto: f, tramo, entero }) {
+function Respuesta({ foto: f, tramo }) {
   const dia = fechaDia(f.fecha)
-  if (f.visto[tramo] < PARCIAL && !(entero && f.color[tramo])) return <>El {dia} <strong>las nubes taparon el río.</strong> No se puede saber de qué color estaba el agua.</>
   if (tramo === 'san-francisco') return <><strong>Este río es muy angosto.</strong> Desde el espacio sirve para mirarlo, no para medir su color.</>
   const maipo = tramo === 'control-maipo'
   const falta = !maipo && f.actual && f.fecha > INICIO && f.fecha < VERDE && (r.verde || r.verdeLandsat
@@ -72,7 +71,7 @@ function ultimoMomento() {
 export default function App() {
   const [tramo, setTramo] = useState('centro')
   const [fotos, setFotos] = useState(() => fotosIniciales(r, 'centro'))
-  const [vista, setVista] = useState('normal')
+  const [vista, setVista] = useState('color')
   const [lado, setLado] = useState('despues') // qué foto cambia la línea de tiempo
   const [lejos, setLejos] = useState(null) // mirando el río entero o un tramo completo: guarda la vista a la que se vuelve
   const [detalle, setDetalle] = useState(false)
@@ -125,7 +124,7 @@ export default function App() {
           <div className="panel">
             <div className="panel-vista">
               <Vistas vista={vista} alElegir={con(setVista)} />
-              <p className="respuesta" aria-live="polite"><Respuesta foto={despues} tramo={tramo} entero={Boolean(lejos)} /></p>
+              <p className="respuesta" aria-live="polite"><Respuesta foto={despues} tramo={tramo} /></p>
             </div>
             <div className="panel-donde">
               <Lugares tramo={tramo} alElegir={irALugar} />
@@ -184,7 +183,7 @@ export default function App() {
       <footer className="oscuro">
         <div className="ancho">
           <p><strong>No es un sitio oficial.</strong> Es una iniciativa personal de Luis Monsalve, libre y gratuita, a disposición del Estado de Chile y de quien la necesite.</p>
-          <p>Contiene datos modificados de Copernicus Sentinel 2023-2026, obtenidos de <Externo href="https://earth-search.aws.element84.com/v1">Earth Search</Externo>. Las fotos marcadas «otro satélite» son de Landsat 8 y 9 (NASA y USGS), producto <Externo href="https://doi.org/10.5067/HLS/HLSL30.002">HLS</Externo>, obtenidas de <Externo href="https://planetarycomputer.microsoft.com/dataset/hls2-l30">Planetary Computer</Externo>. Las fotos se ampliaron; en la vista normal, su color no se retocó por fecha. Ríos y mapa base: © <Externo href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</Externo>, <Externo href="https://openfreemap.org/">OpenFreeMap</Externo>.</p>
+          <p>Contiene datos modificados de Copernicus Sentinel 2023-2026, obtenidos de <Externo href="https://earth-search.aws.element84.com/v1">Earth Search</Externo>. {r.fechas.some((f) => f.landsat) && <>Las fotos marcadas «otro satélite» son de Landsat 8 y 9 (NASA y USGS), producto <Externo href="https://doi.org/10.5067/HLS/HLSL30.002">HLS</Externo>, obtenidas de <Externo href="https://planetarycomputer.microsoft.com/dataset/hls2-l30">Planetary Computer</Externo>. </>}Las fotos se ampliaron; en la vista normal, su color no se retocó por fecha. Ríos y mapa base: © <Externo href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</Externo>, <Externo href="https://openfreemap.org/">OpenFreeMap</Externo>.</p>
           <p>Busca fotos nuevas una vez al día hasta el {fechaLarga(r.hasta)}. <Externo href={REPO}>Método, código y datos</Externo>.</p>
         </div>
       </footer>

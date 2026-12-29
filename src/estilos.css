@@ -91,7 +91,6 @@ nav a:hover { color: #fff; text-decoration: underline; }
 .foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background-size: cover; background-position: center; color: transparent; }
 .vista-agua .foto-base, .vista-color .foto-base { filter: grayscale(1) brightness(.72); }
 .foco { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-.foco-solo-antes { clip-path: inset(0 calc(100% - var(--corte)) 0 0); }
 .foco-sombra { fill: #08110e; opacity: .38; }
 .foco-borde { fill: none; stroke: #fff; stroke-width: 1.5; vector-effect: non-scaling-stroke; opacity: .75; }
 .cinta, .cinta-borde, .cinta-vacia { fill: none; stroke-width: 13; stroke-linecap: round; stroke-linejoin: round; }
@@ -129,6 +128,27 @@ nav a:hover { color: #fff; text-decoration: underline; }
 .mando:active, .nota-vista button:active, .rotulo:active, .compartir-boton:active { scale: .97; }
 .mandos { position: absolute; right: var(--lado); bottom: 4.6rem; z-index: 4; display: flex; gap: .4rem; }
 .mando-todo { position: absolute; left: var(--lado); bottom: 4.6rem; z-index: 4; font-size: 1rem; font-weight: 700; padding: .3rem .8rem; }
+.mando-video { position: absolute; left: 50%; translate: -50% 0; bottom: 7.9rem; z-index: 4; display: inline-flex; align-items: center; gap: .5rem; font-size: 1.1rem; font-weight: 750; min-height: 50px; padding: .4rem 1.2rem .4rem 1rem; border-radius: 99px; white-space: nowrap; }
+
+/* El cambio como un video: una fecha tras otra, a pantalla completa del visor. */
+.video { position: absolute; inset: 0; z-index: 8; background: var(--noche-2); }
+.video .foto { filter: grayscale(1) brightness(.72); opacity: 0; transition: opacity .9s linear; }
+.video .foto.a-la-vista { opacity: 1; }
+.video .cinta { transition: stroke .9s linear, opacity .9s linear; }
+.video .cinta-borde { transition: opacity .9s linear; }
+.video-arriba { position: absolute; top: .7rem; left: var(--lado); right: calc(var(--lado) + 3.4rem); display: grid; gap: .4rem; justify-items: start; line-height: 1.25; }
+.video-arriba p { background: rgb(14 26 22 / .88); border-radius: var(--radio); padding: .4rem .75rem; }
+.video-fecha b { display: block; font-size: clamp(1.4rem, 1.1rem + 1.6vw, 2.2rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.video .escala { display: flex; align-items: center; gap: .6rem; font-weight: 700; white-space: nowrap; }
+.video-cerrar { position: absolute; top: .7rem; right: var(--lado); display: grid; place-items: center; }
+.video-abajo { position: absolute; inset: auto var(--lado) .8rem; display: flex; align-items: center; gap: 1rem; background: var(--noche); border-radius: var(--radio); padding: .5rem 1.3rem .5rem .5rem; }
+.video-abajo .mando { flex: none; display: inline-flex; align-items: center; gap: .4rem; font-size: 1rem; font-weight: 700; padding: .3rem .8rem; box-shadow: none; }
+.video-linea { position: relative; flex: 1; height: 20px; }
+.video-linea::before { content: ''; position: absolute; inset: 9px 0; background: var(--noche-linea); }
+.video-linea i { position: absolute; top: 3px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: var(--noche); border: 2.5px solid var(--noche-texto); }
+.video-linea i.paso { background: #fff; border-color: #fff; }
+.video-linea i.hito-video { top: 0; width: 3px; height: 20px; margin-left: -1.5px; border: 0; border-radius: 0; background: var(--aviso); }
+.video-espera { position: absolute; inset: 45% 1rem auto; margin-inline: auto; width: fit-content; background: var(--noche); padding: .6rem 1rem; border-radius: var(--radio); }
 @media (prefers-reduced-motion: no-preference) { .invita { animation: invita 2.6s 1.2s ease-in-out both; } }
 @keyframes invita { 0%, 100% { --corte: 50%; } 35% { --corte: 32%; } 72% { --corte: 66%; } }
 
@@ -172,8 +192,6 @@ legend { padding: 0; margin-bottom: .6rem; font-weight: 700; }
 .tira label { position: relative; flex: 0 0 5.9rem; scroll-snap-align: center; cursor: pointer; display: grid; touch-action: manipulation; line-height: 1.25; font-size: .95rem; }
 .cuadro { position: relative; display: block; margin-bottom: .25rem; }
 .cuadro img { display: block; width: 100%; height: 3rem; object-fit: cover; border-radius: 8px; background: var(--noche-2); }
-.cuadro svg { position: absolute; inset: 0; margin: auto; color: #5d6f68; pointer-events: none; }
-.cuadro:has(svg) img { opacity: .72; }
 .cuadro em { position: absolute; left: 0; bottom: 0; font-style: normal; font-weight: 750; font-size: .85rem; line-height: 1; padding: .22rem .4rem .26rem; border-radius: 0 7px 0 8px; background: var(--noche); color: #fff; }
 .tira .en-uso img { box-shadow: 0 0 0 2px var(--noche), 0 0 0 3.5px var(--noche-texto); }
 .tira label:has(input:checked) img { box-shadow: 0 0 0 2px var(--noche), 0 0 0 5px #fff; }
@@ -317,4 +335,14 @@ footer strong { color: #fff; }
   .cuadro img { height: 2.3rem; }
   .vistas span { min-height: 40px; }
 }
+/* Mapa bajo: el botón del video queda sólo con su símbolo, para no tapar la cortina ni el río. */
+@media (max-width: 47.99rem) and (max-height: 50rem), (max-height: 30rem) and (orientation: landscape) {
+  .mando-video { bottom: 4.6rem; width: 48px; min-height: 44px; padding: 0; justify-content: center; border-radius: var(--radio); }
+  .mando-video span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .video-arriba { gap: .25rem; }
+  .video-arriba p { padding-block: .2rem; }
+  .video-fecha { font-size: .95rem; }
+  .video-fecha b { font-size: 1.25rem; }
+}
+@media (max-width: 22rem) and (max-height: 50rem) { .mando-video { margin-left: 1.15rem; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

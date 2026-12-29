@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import { ESCALA, aviso, dia, diaParecido, elegirPareja, escribirEnlace, fechaDia, fechaLarga, fotosIniciales, imagenVerde, lectura, leerEnlace, rangoBase, resumir, tono } from './calculos.js'
+import { ESCALA, aviso, cuadros, dia, diaParecido, elegirPareja, escribirEnlace, fechaDia, fechaLarga, fotosIniciales, imagenVerde, lectura, leerEnlace, rangoBase, resumir, tono } from './calculos.js'
 import { duenoDeRueda } from './rueda.js'
 
 const v = (m) => ({ p25: m, mediana: m, p75: m })
@@ -53,11 +53,11 @@ test('la portada no parte con una foto nublada ni de otro año', () => {
   assert.deepEqual(fotosIniciales({ fechas }, 'x'), ['2026-11-13', '2026-11-28'])
 })
 
-test('el resumen conserva las nubes, bota lo no cubierto y no inventa color', () => {
+test('el resumen bota las nubladas y lo no cubierto, pero cuenta que el satélite pasó', () => {
   const nub = { ...ficha('2026-12-23', 'nublado', 0), escenas: [{ id: 'S2' }] }
   const fuera = { ...ficha('2026-12-25', 'sin_cobertura', 0), escenas: [] }
   const s = resumir({ hasta: '2027-03-31', cajas: {}, tramos, fechas: [nub, fuera] }, { fechas: [] }, { rio: {}, fechas: { '2026-12-23': { x: 0, c: null } } })
-  assert.deepEqual(s.fechas, [{ id: '2026-12-23', fecha: '2026-12-23', actual: true, visto: { x: 0 }, escenas: ['S2'], mapa: [], agua: [], cinta: false, color: {} }])
+  assert.deepEqual(s.fechas, [])
   assert.deepEqual(s.desdeVerde, ['2026-12-23'])
   assert.equal(s.verde, null)
   assert.equal(s.ultimas.x, null)
@@ -83,12 +83,36 @@ test('la rueda hace zoom en el mapa sin teclas y nunca deja atrapada la página'
 
 const otra = (x) => ({ visto: { x }, agua: ['x'], escenas: [{ id: 'HLS' }], revisados: ['HLS'] })
 const resumen = (fichas, landsat) => resumir({ hasta: '', cajas: {}, tramos, fechas: fichas.map((f) => ({ ...f, escenas: [{ id: 'S2' }] })) }, { fechas: [] },
-  { fechas: Object.fromEntries(fichas.map((f) => [f.fecha, { x: f.despejado.x }])) }, { fechas: landsat })
+  { fechas: Object.fromEntries(fichas.map((f) => [f.fecha, { x: f.despejado.x }])), cielo: Object.fromEntries(fichas.map((f) => [f.fecha, { x: f.cielo ?? 1 }])) }, { fechas: landsat })
 
-test('dos satélites el mismo día son dos fotos, y la de Landsat nunca trae color medido', () => {
+test('una foto se muestra sólo si se ve el río y también lo que lo rodea', () => {
+  const con = (d, cielo) => resumen([{ ...ficha('2026-12-28', 'con_datos', d), cielo }], {}).fechas.length
+  assert.deepEqual([con(1, 1), con(0.9, 0.98), con(0.89, 1), con(1, 0.938)], [1, 1, 0, 0]) // 0,938: Lo Barnechea el 29-10-2026
+})
+
+test('con los datos publicados, no llega ninguna foto nublada y toda medición anunciada tiene su foto', () => {
+  const leer = (a) => JSON.parse(readFileSync(new URL(`../public/data/${a}.json`, import.meta.url), 'utf8'))
+  const fotos = leer('fotos'), r = resumir(leer('metadata'), leer('series'), fotos, leer('landsat'))
+  const hay = (fecha, t) => r.fechas.some((f) => f.fecha === fecha && f.visto[t] !== undefined)
+  assert.ok(!hay('2026-10-29', 'lo-barnechea') && !hay('2026-10-24', 'aguas-abajo') && !hay('2026-10-09', 'control-maipo'))
+  for (const t of Object.keys(r.centros)) {
+    assert.ok(fotosIniciales(r, t).every(Boolean), t)
+    if (r.ultimas[t]) assert.ok(hay(r.ultimas[t].fecha, t), t)
+  }
+})
+
+test('el video pasa en orden sólo fotos de esta temporada con color medido', () => {
+  const fechas = [conFoto('2025-11-10', 1, false), conFoto('2026-11-13', 1), conFoto('2026-12-20L', 1), conFoto('2026-12-28', 1)]
+  assert.deepEqual(cuadros({ partes: { x: [] }, fechas }, 'x').map((f) => f.id), ['2026-11-13', '2026-12-28'])
+  assert.deepEqual(cuadros({ partes: { x: [] }, fechas: fechas.slice(0, 2) }, 'x'), [])
+  assert.deepEqual(cuadros({ partes: {}, fechas }, 'x'), []) // río muy angosto para medirlo
+})
+
+test('Landsat se muestra sólo donde nadie más vio el agua verde, y nunca trae color medido', () => {
   const s = resumen([ficha('2026-12-28', 'con_datos', 1)], { '2026-12-28': otra(1), '2026-12-29': { revisados: ['HLS'] } })
-  assert.deepEqual(s.fechas.map((f) => f.id), ['2026-12-28', '2026-12-28L'])
-  assert.deepEqual([s.fechas[1].landsat, s.fechas[1].color, s.fechas[1].cinta, s.fechas[1].mapa], [true, {}, false, []])
+  assert.deepEqual(s.fechas.map((f) => f.id), ['2026-12-28'])
+  const [l, ...mas] = resumen([ficha('2026-12-23', 'nublado', 0)], { '2026-11-26': otra(1), '2026-12-20': otra(0.6), '2026-12-28': otra(1) }).fechas
+  assert.deepEqual([l.id, l.landsat, l.color, l.cinta, l.mapa, mas], ['2026-12-28L', true, {}, false, [], []])
 })
 
 test('una foto de Landsat del agua verde se anuncia aparte, no como medición', () => {
@@ -118,7 +142,7 @@ test('un enlace compartido abre lo mismo, y uno inventado se ignora', () => {
 test('la tarjeta de color se muestra contra el día más parecido de otro año en que se vio el agua', () => {
   const f = (fecha, n, despejado = 1, periodo = 'base') => ({ fecha, periodo, tramos: { x: { n, despejado, verde_rojo: v(0.8) } } })
   const p = { fecha: '2026-12-03', n: 100 }
-  const elegir = (...fechas) => diaParecido({ fechas }, { fechas: Object.fromEntries(fechas.map((x) => [x.fecha, { x: x.sinFoto ? null : 1 }])) }, 'x', p)
+  const elegir = (...fechas) => diaParecido({ fechas }, { fechas: Object.fromEntries(fechas.map((x) => [x.fecha, { x: x.sinFoto ? null : 1 }])), cielo: Object.fromEntries(fechas.map((x) => [x.fecha, { x: 1 }])) }, 'x', p)
   assert.equal(elegir(f('2023-12-24', 900), f('2024-12-08', 60)), '2024-12-08')
   assert.equal(elegir(f('2025-12-03', 49), f('2024-12-08', 50)), '2024-12-08') // poca agua: casi nada que pintar
   assert.equal(elegir(f('2025-12-03', 90, 0.6), f('2024-12-08', 60)), '2024-12-08') // con nubes
@@ -160,7 +184,6 @@ test('cada vista explica lo que no puede mostrar', () => {
   const s2 = conFoto('2026-11-28', 1), l = conFoto('2026-11-26L', 1), partes = [[0, 'M'], [1, 'M']]
   const ver = (foto, vista, cinta, p = partes) => aviso({ foto, tramo: 'x', vista, cinta, partes: p })
   assert.equal(ver(s2, 'normal'), null)
-  assert.match(ver(conFoto('2026-12-23', 0), 'color'), /Nubes/)
   assert.match(ver(l, 'color'), /otro satélite/)
   assert.equal(ver(l, 'agua'), null)
   assert.equal(ver(s2, 'color', { x: { v: [null, 80] } }), null)

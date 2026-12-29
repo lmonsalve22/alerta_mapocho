@@ -1,13 +1,14 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
-import { aviso, fechaBreve, fechaDia, tono } from './calculos.js'
+import { aviso, cuadros, fechaBreve, fechaDia, tono } from './calculos.js'
 import { pedirCinta, useCinta } from './cinta.js'
 import { duenoDeRueda } from './rueda.js'
+import Video from './Video.jsx'
 import { Leyenda } from './Vistas.jsx'
 
 const pedirMapa = () => import('./Mapa.jsx')
 const Mapa = lazy(pedirMapa)
 const BASE = import.meta.env.BASE_URL
-const foto = (id, t) => `${BASE}data/foto/${id}/${t}.webp`
+export const foto = (id, t) => `${BASE}data/foto/${id}/${t}.webp`
 export const mini = (id, t) => `${BASE}data/mini/${id}/${t}.webp`
 const lugar = (a) => ({ backgroundImage: `url(${a})` })
 
@@ -19,7 +20,7 @@ function Cara({ f, tramo, vista, cinta, partes, nombre, clase }) {
       <img className="foto foto-base" src={foto(f.id, tramo)} style={lugar(mini(f.id, tramo))} width="1200" height="600" fetchPriority="high" draggable="false"
         alt={`${nombre} visto desde el satélite el ${fechaDia(f.fecha)}`} />
       {vista === 'agua' && f.agua.includes(tramo) && <img className="foto" key={f.id + tramo} src={`${BASE}data/agua/${f.id}/${tramo}-foto.webp`} width="1200" height="600" alt="" draggable="false" />}
-      {vista === 'color' && partes && f.cinta && f.visto[tramo] >= 0.5 && (
+      {vista === 'color' && partes && f.cinta && (
         <svg className="foco" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
           <path className="cinta-vacia" d={partes.map(([, d]) => d).join('')} />
           <path className="cinta-borde" d={pintadas.map(([, d]) => d).join('')} />
@@ -40,6 +41,8 @@ export default function Comparador({ fotos: [antes, despues], tramo, vista, lejo
   const [abierto, setAbierto] = useState(null) // primera acción pedida al mapa
   const [listo, setListo] = useState(false)
   const partes = datos.partes[tramo]
+  const [video, setVideo] = useState(false)
+  const pelicula = cuadros(datos, tramo)
   const cintas = [useCinta(antes, vista === 'color'), useCinta(despues, vista === 'color')]
   const avisos = [antes, despues].map((f, i) => aviso({ foto: f, tramo, vista, cinta: cintas[i], partes }))
 
@@ -114,10 +117,11 @@ export default function Comparador({ fotos: [antes, despues], tramo, vista, lejo
     c.addEventListener('wheel', rueda, { capture: true, passive: false })
     return () => { removeEventListener('wheel', reloj, { capture: true }); c.removeEventListener('wheel', rueda, { capture: true }) }
   }, [])
+  useEffect(() => setVideo(false), [antes, despues, tramo, vista, lejos]) // elegir otra cosa cierra el video
   const igual = avisos[0] && avisos[0] === avisos[1]
   const rotulo = (f, k, texto) => (
     <button type="button" className={`rotulo rotulo-${k}`} aria-pressed={lado === k} onClick={() => alLado(k)}>
-      <span>{texto}{f.visto[tramo] < 0.5 && !(lejos && f.color[tramo]) && ', nublado'}{f.landsat && ', otro satélite'}</span>
+      <span>{texto}{f.landsat && ', otro satélite'}</span>
       <b>{fechaBreve(f)}</b>
       <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" /></svg>
       <span className="oculto">. Cambiar esta fecha</span>
@@ -129,7 +133,7 @@ export default function Comparador({ fotos: [antes, despues], tramo, vista, lejo
       {!listo && <div className="fotos" {...arrastre}>
         <Cara f={despues} clase="cara-despues" {...{ tramo, vista, partes, nombre }} cinta={cintas[1]} />
         <Cara f={antes} clase="cara-antes" {...{ tramo, vista, partes, nombre }} cinta={cintas[0]} />
-        {vista === 'normal' && <svg className={`foco${despues.visto[tramo] < 0.5 ? ' foco-solo-antes' : ''}`} viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        {vista === 'normal' && <svg className="foco" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
           <path d={`M0 0H1200V600H0Z${datos.rio[tramo]}`} fillRule="evenodd" className="foco-sombra" />
           <path d={datos.rio[tramo]} className="foco-borde" />
         </svg>}
@@ -155,11 +159,15 @@ export default function Comparador({ fotos: [antes, despues], tramo, vista, lejo
       {rotulo(antes, 'antes', 'Antes')}
       {rotulo(despues, 'despues', 'Después')}
       <button type="button" className="mando mando-todo" onClick={() => alLejos(!lejos)}>{lejos ? 'Ver de cerca' : 'Ver todo el río'}</button>
+      {pelicula.length > 0 && !lejos && <button type="button" className="mando mando-video" onClick={() => { setTocado(true); setVideo(true) }}>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor" /></svg><span>Ver el cambio</span>
+      </button>}
       <div className="mandos">
         <button type="button" className="mando" onClick={() => pedir('alejar')} aria-label="Alejar el mapa">−</button>
         <button type="button" className="mando" onClick={() => pedir('acercar')} aria-label="Acercar el mapa">+</button>
       </div>
       {abierto && !listo && <p className="mapa-aviso" role="status">Abriendo el mapa…</p>}
+      {video && <Video fechas={pelicula} {...{ tramo, partes, nombre }} alCerrar={() => setVideo(false)} />}
     </div>
   )
 }

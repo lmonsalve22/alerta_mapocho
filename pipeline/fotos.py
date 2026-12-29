@@ -67,6 +67,11 @@ def visible(scl, eje, caja):
     return round(float((~np.isin(v, s.CFG["scl_descartar"])).mean()), 2)
 
 
+def cielo(scl):
+    """Parte de la foto completa sin nubes, sombra ni nieve: el río puede verse entero en una foto llena de nubes."""
+    return round(float((~np.isin(np.nan_to_num(scl), s.CFG["scl_descartar"])).mean()), 3)
+
+
 def guardar(d, clave, tramo):
     a = color(d)
     a[:, np.isnan(d["rojo"]) | np.isnan(d["verde"]) | np.isnan(d["azul"])] = 128  # sin dato: gris, para no parecer agua ni sombra
@@ -80,9 +85,9 @@ def guardar(d, clave, tramo):
 def hacer(fecha, items, tramo, eje, caja):
     d = s.con_reintento(recorte, items, caja)
     if np.isnan(d["rojo"]).mean() > 0.01:
-        return None  # la órbita no cubre el encuadre completo
+        return None, None  # la órbita no cubre el encuadre completo
     guardar(d, fecha, tramo)
-    return visible(d["scl"], eje, caja)
+    return visible(d["scl"], eje, caja), cielo(d["scl"])
 
 
 def main():
@@ -91,12 +96,13 @@ def main():
     fotos = leer("fotos.json", {"fechas": {}})
     cajas = {t: encuadre(e, s.CFG["tramos"][t]["foto"]) for t, e in ejes.items()}
     if fotos.get("cajas") != {t: list(c) for t, c in cajas.items()}:
-        fotos["fechas"] = {}  # cambió el encuadre: se rehace todo para que las fotos calcen
+        fotos["fechas"], fotos["cielo"] = {}, {}  # cambió el encuadre: se rehace todo para que las fotos calcen
+    limpias = fotos.setdefault("cielo", {})
     faltan = []
     for f in meta["fechas"]:
         if f["estado"] == "sin_cobertura":
             continue
-        listos = fotos["fechas"].get(f["fecha"], {})
+        listos = limpias.get(f["fecha"], {})
         # De años anteriores sólo interesan los días bien despejados.
         ts = [t for t in ejes if t not in listos and (f["periodo"] == "actual" or f["despejado"][t] >= 0.95)]
         if ts:
@@ -121,13 +127,14 @@ def main():
                 fallas += 1
                 print("pendiente por la red:", fecha, t, flush=True)
             else:
-                fotos["fechas"].setdefault(fecha, {})[t] = v
+                fotos["fechas"].setdefault(fecha, {})[t], limpias.setdefault(fecha, {})[t] = v
     centros = {t: geo((c[0] + c[2]) / 2, (c[1] + c[3]) / 2) for t, c in cajas.items()}
     esquinas = {t: [geo(c[0], c[3]), geo(c[2], c[3]), geo(c[2], c[1]), geo(c[0], c[1])] for t, c in cajas.items()}
     escribir("fotos.json", {"cajas": {t: list(c) for t, c in cajas.items()}, "centros": centros, "esquinas": esquinas,
                             "rio": {t: trazo(e, cajas[t], max(AGUA, s.CFG["tramos"][t]["buffer_m"])) for t, e in ejes.items()},
                             "partes": {t: cinta.en_foto(cinta.partir(e), cajas[t]) for t, e in ejes.items() if s.CFG["tramos"][t].get("medible", True)},
-                            "fechas": {k: fotos["fechas"][k] for k in sorted(fotos["fechas"])}}, None)
+                            "fechas": {k: fotos["fechas"][k] for k in sorted(fotos["fechas"])},
+                            "cielo": {k: limpias[k] for k in sorted(limpias)}}, None)
     print(f"listo en {time.time() - t0:.0f} s; {fallas} fotos pendientes")
 
 
