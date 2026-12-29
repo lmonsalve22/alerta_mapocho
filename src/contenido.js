@@ -1,8 +1,8 @@
 export const SITIO = 'https://lmonsalve22.github.io/alerta_mapocho/'
 export const REPO = 'https://github.com/lmonsalve22/alerta_mapocho'
 export const CORREO = 'lmonsalve22@gmail.com'
-export const TITULO = 'Río Mapocho verde: qué pasó y cuándo, visto desde el satélite'
-export const DESCRIPCION = 'Mira el río Mapocho desde el espacio, antes y después de la emergencia de noviembre de 2026. Fotos de satélite explicadas en palabras simples. Gratis.'
+export const TITULO = 'Río Mapocho verde: imágenes satelitales antes y después'
+export const DESCRIPCION = 'Imágenes satelitales del río Mapocho antes y después de la emergencia de Los Bronces. Mira cómo cambió el color del agua, fecha por fecha. Gratis.'
 
 export const HITOS = [
   {
