@@ -3,7 +3,7 @@ import { INICIO, TONOS, VERDE, dia, fechaDia, tono } from './calculos.js'
 import { pedirCinta } from './cinta.js'
 import { foto } from './Comparador.jsx'
 
-const PAUSA = 2000 // lo que dura cada fecha, con su fundido
+const PAUSA = 1300 // lo que dura cada fecha, con su fundido
 const momento = (f) => (f >= VERDE ? 'Después de verse verde' : f >= INICIO ? 'Después de empezar la emergencia' : 'Antes de la emergencia')
 const cargarFoto = (url) => new Promise((ok, mal) => { const i = new Image(); i.onload = ok; i.onerror = mal; i.src = url })
 

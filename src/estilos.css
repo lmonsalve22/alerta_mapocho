@@ -132,10 +132,10 @@ nav a:hover { color: #fff; text-decoration: underline; }
 
 /* El cambio como un video: una fecha tras otra, a pantalla completa del visor. */
 .video { position: absolute; inset: 0; z-index: 8; background: var(--noche-2); }
-.video .foto { filter: grayscale(1) brightness(.72); opacity: 0; transition: opacity .9s linear; }
+.video .foto { filter: grayscale(1) brightness(.72); opacity: 0; transition: opacity .6s linear; }
 .video .foto.a-la-vista { opacity: 1; }
-.video .cinta { transition: stroke .9s linear, opacity .9s linear; }
-.video .cinta-borde { transition: opacity .9s linear; }
+.video .cinta { transition: stroke .6s linear, opacity .6s linear; }
+.video .cinta-borde { transition: opacity .6s linear; }
 .video-arriba { position: absolute; top: .7rem; left: var(--lado); right: calc(var(--lado) + 3.4rem); display: grid; gap: .4rem; justify-items: start; line-height: 1.25; }
 .video-arriba p { background: rgb(14 26 22 / .88); border-radius: var(--radio); padding: .4rem .75rem; }
 .video-fecha b { display: block; font-size: clamp(1.4rem, 1.1rem + 1.6vw, 2.2rem); line-height: 1.1; font-variant-numeric: tabular-nums; }

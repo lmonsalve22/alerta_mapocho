@@ -41,7 +41,10 @@ export default function Comparador({ fotos: [antes, despues], tramo, vista, lejo
   const [abierto, setAbierto] = useState(null) // primera acción pedida al mapa
   const [listo, setListo] = useState(false)
   const partes = datos.partes[tramo]
-  const [video, setVideo] = useState(false)
+  // El video vale sólo para lo que estaba elegido al abrirlo: al elegir otra cosa se cierra en ese mismo instante.
+  const clave = [tramo, antes.id, despues.id, vista, lejos].join()
+  const [video, setVideo] = useState(null)
+  if (video !== null && video !== clave) setVideo(null)
   const pelicula = cuadros(datos, tramo)
   const cintas = [useCinta(antes, vista === 'color'), useCinta(despues, vista === 'color')]
   const avisos = [antes, despues].map((f, i) => aviso({ foto: f, tramo, vista, cinta: cintas[i], partes }))
@@ -117,7 +120,6 @@ export default function Comparador({ fotos: [antes, despues], tramo, vista, lejo
     c.addEventListener('wheel', rueda, { capture: true, passive: false })
     return () => { removeEventListener('wheel', reloj, { capture: true }); c.removeEventListener('wheel', rueda, { capture: true }) }
   }, [])
-  useEffect(() => setVideo(false), [antes, despues, tramo, vista, lejos]) // elegir otra cosa cierra el video
   const igual = avisos[0] && avisos[0] === avisos[1]
   const rotulo = (f, k, texto) => (
     <button type="button" className={`rotulo rotulo-${k}`} aria-pressed={lado === k} onClick={() => alLado(k)}>
@@ -159,7 +161,7 @@ export default function Comparador({ fotos: [antes, despues], tramo, vista, lejo
       {rotulo(antes, 'antes', 'Antes')}
       {rotulo(despues, 'despues', 'Después')}
       <button type="button" className="mando mando-todo" onClick={() => alLejos(!lejos)}>{lejos ? 'Ver de cerca' : 'Ver todo el río'}</button>
-      {pelicula.length > 0 && !lejos && <button type="button" className="mando mando-video" onClick={() => { setTocado(true); setVideo(true) }}>
+      {pelicula.length > 0 && !lejos && <button type="button" className="mando mando-video" onClick={() => { setTocado(true); setVideo(clave) }}>
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor" /></svg><span>Ver el cambio</span>
       </button>}
       <div className="mandos">
@@ -167,7 +169,7 @@ export default function Comparador({ fotos: [antes, despues], tramo, vista, lejo
         <button type="button" className="mando" onClick={() => pedir('acercar')} aria-label="Acercar el mapa">+</button>
       </div>
       {abierto && !listo && <p className="mapa-aviso" role="status">Abriendo el mapa…</p>}
-      {video && <Video fechas={pelicula} {...{ tramo, partes, nombre }} alCerrar={() => setVideo(false)} />}
+      {video === clave && <Video fechas={pelicula} {...{ tramo, partes, nombre }} alCerrar={() => setVideo(null)} />}
     </div>
   )
 }
