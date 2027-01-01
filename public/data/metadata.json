@@ -1192,6 +1192,407 @@
    "imagenes": {}
   },
   {
+   "fecha": "2024-01-03",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20240103_0_L2A",
+    "S2A_19HCD_20240103_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20240103_0_L2A",
+     "hora": "2024-01-03T14:52:15.835000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20240103_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20240103_0_L2A",
+     "hora": "2024-01-03T14:52:01.275000Z",
+     "nubes": 1.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20240103_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-01-03/aguas-abajo.webp",
+    "control-maipo": "img/2024-01-03/control-maipo.webp",
+    "centro": "img/2024-01-03/centro.webp",
+    "lo-barnechea": "img/2024-01-03/lo-barnechea.webp",
+    "san-francisco": "img/2024-01-03/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-01-03/aguas-abajo.webp",
+     "agua/2024-01-03/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-01-03/control-maipo.webp",
+     "agua/2024-01-03/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-01-03/centro.webp",
+     "agua/2024-01-03/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-01-03/lo-barnechea.webp",
+     "agua/2024-01-03/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2024-01-05",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20240105_0_L2A",
+    "S2B_19HCD_20240105_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2024-01-08",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20240108_0_L2A",
+    "S2B_19HCD_20240108_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20240108_0_L2A",
+     "hora": "2024-01-08T14:52:18.024000Z",
+     "nubes": 0.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20240108_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20240108_0_L2A",
+     "hora": "2024-01-08T14:52:03.467000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20240108_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-01-08/aguas-abajo.webp",
+    "control-maipo": "img/2024-01-08/control-maipo.webp",
+    "centro": "img/2024-01-08/centro.webp",
+    "lo-barnechea": "img/2024-01-08/lo-barnechea.webp",
+    "san-francisco": "img/2024-01-08/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-01-08/aguas-abajo.webp",
+     "agua/2024-01-08/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-01-08/control-maipo.webp",
+     "agua/2024-01-08/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-01-08/centro.webp",
+     "agua/2024-01-08/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-01-08/lo-barnechea.webp",
+     "agua/2024-01-08/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2024-01-10",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20240110_0_L2A",
+    "S2A_19HCD_20240110_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2024-01-13",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20240113_0_L2A",
+    "S2A_19HCD_20240113_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20240113_0_L2A",
+     "hora": "2024-01-13T14:52:12.951000Z",
+     "nubes": 1.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20240113_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20240113_0_L2A",
+     "hora": "2024-01-13T14:51:58.379000Z",
+     "nubes": 0.7,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20240113_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-01-13/aguas-abajo.webp",
+    "control-maipo": "img/2024-01-13/control-maipo.webp",
+    "centro": "img/2024-01-13/centro.webp",
+    "lo-barnechea": "img/2024-01-13/lo-barnechea.webp",
+    "san-francisco": "img/2024-01-13/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-01-13/aguas-abajo.webp",
+     "agua/2024-01-13/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-01-13/control-maipo.webp",
+     "agua/2024-01-13/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-01-13/centro.webp",
+     "agua/2024-01-13/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-01-13/lo-barnechea.webp",
+     "agua/2024-01-13/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2024-01-18",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20240118_0_L2A",
+    "S2B_19HCD_20240118_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20240118_0_L2A",
+     "hora": "2024-01-18T14:52:18.368000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20240118_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20240118_0_L2A",
+     "hora": "2024-01-18T14:52:03.813000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20240118_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-01-18/aguas-abajo.webp",
+    "control-maipo": "img/2024-01-18/control-maipo.webp",
+    "centro": "img/2024-01-18/centro.webp",
+    "lo-barnechea": "img/2024-01-18/lo-barnechea.webp",
+    "san-francisco": "img/2024-01-18/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-01-18/aguas-abajo.webp",
+     "agua/2024-01-18/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-01-18/control-maipo.webp",
+     "agua/2024-01-18/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-01-18/centro.webp",
+     "agua/2024-01-18/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-01-18/lo-barnechea.webp",
+     "agua/2024-01-18/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2024-01-20",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20240120_0_L2A",
+    "S2A_19HCD_20240120_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2024-01-23",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20240123_0_L2A",
+    "S2A_19HCD_20240123_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20240123_0_L2A",
+     "hora": "2024-01-23T14:52:12.481000Z",
+     "nubes": 2.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20240123_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20240123_0_L2A",
+     "hora": "2024-01-23T14:51:57.906000Z",
+     "nubes": 0.7,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20240123_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-01-23/aguas-abajo.webp",
+    "control-maipo": "img/2024-01-23/control-maipo.webp",
+    "centro": "img/2024-01-23/centro.webp",
+    "lo-barnechea": "img/2024-01-23/lo-barnechea.webp",
+    "san-francisco": "img/2024-01-23/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-01-23/aguas-abajo.webp",
+     "agua/2024-01-23/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-01-23/control-maipo.webp",
+     "agua/2024-01-23/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-01-23/centro.webp",
+     "agua/2024-01-23/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-01-23/lo-barnechea.webp",
+     "agua/2024-01-23/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 0.991,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2024-01-25",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20240125_0_L2A",
+    "S2B_19HCD_20240125_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2024-01-28",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20240128_0_L2A",
+    "S2B_19HCD_20240128_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20240128_0_L2A",
+     "hora": "2024-01-28T14:52:17.274000Z",
+     "nubes": 10.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20240128_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20240128_0_L2A",
+     "hora": "2024-01-28T14:52:02.700000Z",
+     "nubes": 10.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20240128_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2024-01-28/aguas-abajo.webp",
+    "control-maipo": "img/2024-01-28/control-maipo.webp",
+    "centro": "img/2024-01-28/centro.webp",
+    "lo-barnechea": "img/2024-01-28/lo-barnechea.webp",
+    "san-francisco": "img/2024-01-28/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2024-01-28/aguas-abajo.webp",
+     "agua/2024-01-28/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2024-01-28/control-maipo.webp",
+     "agua/2024-01-28/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2024-01-28/centro.webp",
+     "agua/2024-01-28/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2024-01-28/lo-barnechea.webp",
+     "agua/2024-01-28/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 0.983,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2024-01-30",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20240130_0_L2A",
+    "S2A_19HCD_20240130_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
    "fecha": "2024-10-01",
    "periodo": "base",
    "estado": "sin_cobertura",
@@ -2458,6 +2859,364 @@
    ],
    "escenas": [],
    "imagenes": {}
+  },
+  {
+   "fecha": "2025-01-02",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20250102_0_L2A",
+    "S2B_19HCD_20250102_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20250102_0_L2A",
+     "hora": "2025-01-02T14:52:19.072000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20250102_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20250102_0_L2A",
+     "hora": "2025-01-02T14:52:04.503000Z",
+     "nubes": 0.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20250102_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-01-02/aguas-abajo.webp",
+    "control-maipo": "img/2025-01-02/control-maipo.webp",
+    "centro": "img/2025-01-02/centro.webp",
+    "lo-barnechea": "img/2025-01-02/lo-barnechea.webp",
+    "san-francisco": "img/2025-01-02/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-01-02/aguas-abajo.webp",
+     "agua/2025-01-02/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-01-02/control-maipo.webp",
+     "agua/2025-01-02/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-01-02/centro.webp",
+     "agua/2025-01-02/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-01-02/lo-barnechea.webp",
+     "agua/2025-01-02/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2025-01-04",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20250104_0_L2A",
+    "S2A_19HCD_20250104_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2025-01-09",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20250109_0_L2A",
+    "S2B_19HCD_20250109_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2025-01-12",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20250112_0_L2A",
+    "S2B_19HCD_20250112_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20250112_0_L2A",
+     "hora": "2025-01-12T14:52:18.624000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20250112_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20250112_0_L2A",
+     "hora": "2025-01-12T14:52:04.046000Z",
+     "nubes": 18.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20250112_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-01-12/aguas-abajo.webp",
+    "control-maipo": "img/2025-01-12/control-maipo.webp",
+    "centro": "img/2025-01-12/centro.webp",
+    "lo-barnechea": "img/2025-01-12/lo-barnechea.webp",
+    "san-francisco": "img/2025-01-12/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-01-12/aguas-abajo.webp",
+     "agua/2025-01-12/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-01-12/control-maipo.webp",
+     "agua/2025-01-12/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-01-12/centro.webp",
+     "agua/2025-01-12/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-01-12/lo-barnechea.webp",
+     "agua/2025-01-12/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2025-01-14",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20250114_0_L2A",
+    "S2A_19HCD_20250114_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2025-01-17",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2A_19HCC_20250117_0_L2A",
+    "S2A_19HCD_20250117_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2A_19HCC_20250117_0_L2A",
+     "hora": "2025-01-17T14:52:17.720000Z",
+     "nubes": 0.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCC_20250117_0_L2A"
+    },
+    {
+     "id": "S2A_19HCD_20250117_0_L2A",
+     "hora": "2025-01-17T14:52:03.148000Z",
+     "nubes": 0.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_19HCD_20250117_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-01-17/aguas-abajo.webp",
+    "control-maipo": "img/2025-01-17/control-maipo.webp",
+    "centro": "img/2025-01-17/centro.webp",
+    "lo-barnechea": "img/2025-01-17/lo-barnechea.webp",
+    "san-francisco": "img/2025-01-17/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-01-17/aguas-abajo.webp",
+     "agua/2025-01-17/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-01-17/control-maipo.webp",
+     "agua/2025-01-17/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-01-17/centro.webp",
+     "agua/2025-01-17/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-01-17/lo-barnechea.webp",
+     "agua/2025-01-17/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2025-01-19",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20250119_0_L2A",
+    "S2B_19HCD_20250119_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2025-01-22",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20250122_0_L2A",
+    "S2B_19HCD_20250122_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20250122_0_L2A",
+     "hora": "2025-01-22T14:52:20.488000Z",
+     "nubes": 3.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20250122_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20250122_0_L2A",
+     "hora": "2025-01-22T14:52:05.930000Z",
+     "nubes": 3.3,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20250122_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-01-22/aguas-abajo.webp",
+    "control-maipo": "img/2025-01-22/control-maipo.webp",
+    "centro": "img/2025-01-22/centro.webp",
+    "lo-barnechea": "img/2025-01-22/lo-barnechea.webp",
+    "san-francisco": "img/2025-01-22/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-01-22/aguas-abajo.webp",
+     "agua/2025-01-22/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-01-22/control-maipo.webp",
+     "agua/2025-01-22/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-01-22/centro.webp",
+     "agua/2025-01-22/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-01-22/lo-barnechea.webp",
+     "agua/2025-01-22/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2025-01-24",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20250124_0_L2A",
+    "S2C_19HCD_20250124_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2025-01-27",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20250127_0_L2A",
+    "S2C_19HCD_20250127_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20250127_0_L2A",
+     "hora": "2025-01-27T14:52:47.059000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20250127_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20250127_0_L2A",
+     "hora": "2025-01-27T14:52:32.508000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20250127_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2025-01-27/aguas-abajo.webp",
+    "control-maipo": "img/2025-01-27/control-maipo.webp",
+    "centro": "img/2025-01-27/centro.webp",
+    "lo-barnechea": "img/2025-01-27/lo-barnechea.webp",
+    "san-francisco": "img/2025-01-27/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2025-01-27/aguas-abajo.webp",
+     "agua/2025-01-27/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2025-01-27/control-maipo.webp",
+     "agua/2025-01-27/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2025-01-27/centro.webp",
+     "agua/2025-01-27/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2025-01-27/lo-barnechea.webp",
+     "agua/2025-01-27/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2025-01-29",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20250129_0_L2A",
+    "S2B_19HCD_20250129_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
   },
   {
    "fecha": "2025-10-01",
@@ -3894,6 +4653,428 @@
    ],
    "escenas": [],
    "imagenes": {}
+  },
+  {
+   "fecha": "2026-01-02",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20260102_0_L2A",
+    "S2C_19HCD_20260102_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20260102_0_L2A",
+     "hora": "2026-01-02T14:52:25.828000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20260102_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20260102_0_L2A",
+     "hora": "2026-01-02T14:52:11.282000Z",
+     "nubes": 1.4,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20260102_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-01-02/aguas-abajo.webp",
+    "control-maipo": "img/2026-01-02/control-maipo.webp",
+    "centro": "img/2026-01-02/centro.webp",
+    "lo-barnechea": "img/2026-01-02/lo-barnechea.webp",
+    "san-francisco": "img/2026-01-02/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-01-02/aguas-abajo.webp",
+     "agua/2026-01-02/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-01-02/control-maipo.webp",
+     "agua/2026-01-02/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2026-01-02/centro.webp",
+     "agua/2026-01-02/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2026-01-02/lo-barnechea.webp",
+     "agua/2026-01-02/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2026-01-04",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20260104_0_L2A",
+    "S2B_19HCD_20260104_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2026-01-07",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20260107_0_L2A",
+    "S2B_19HCD_20260107_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20260107_0_L2A",
+     "hora": "2026-01-07T14:52:16.644000Z",
+     "nubes": 0.2,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20260107_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20260107_0_L2A",
+     "hora": "2026-01-07T14:52:02.074000Z",
+     "nubes": 0.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20260107_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-01-07/aguas-abajo.webp",
+    "control-maipo": "img/2026-01-07/control-maipo.webp",
+    "centro": "img/2026-01-07/centro.webp",
+    "lo-barnechea": "img/2026-01-07/lo-barnechea.webp",
+    "san-francisco": "img/2026-01-07/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-01-07/aguas-abajo.webp",
+     "agua/2026-01-07/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-01-07/control-maipo.webp",
+     "agua/2026-01-07/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2026-01-07/centro.webp",
+     "agua/2026-01-07/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2026-01-07/lo-barnechea.webp",
+     "agua/2026-01-07/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2026-01-09",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20260109_0_L2A",
+    "S2C_19HCD_20260109_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2026-01-11",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2A_19HCC_20260111_0_L2A",
+    "S2A_19HCD_20260111_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2026-01-12",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20260112_0_L2A",
+    "S2C_19HCD_20260112_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20260112_0_L2A",
+     "hora": "2026-01-12T14:52:21.606000Z",
+     "nubes": 22.7,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20260112_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20260112_0_L2A",
+     "hora": "2026-01-12T14:52:07.038000Z",
+     "nubes": 30.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20260112_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-01-12/aguas-abajo.webp",
+    "control-maipo": "img/2026-01-12/control-maipo.webp",
+    "centro": "img/2026-01-12/centro.webp",
+    "san-francisco": "img/2026-01-12/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-01-12/aguas-abajo.webp",
+     "agua/2026-01-12/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-01-12/control-maipo.webp",
+     "agua/2026-01-12/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2026-01-12/centro.webp",
+     "agua/2026-01-12/centro-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 0.909,
+    "control-maipo": 0.958,
+    "centro": 0.175,
+    "lo-barnechea": 0.0,
+    "san-francisco": 0.674
+   }
+  },
+  {
+   "fecha": "2026-01-14",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20260114_0_L2A",
+    "S2B_19HCD_20260114_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2026-01-17",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20260117_0_L2A",
+    "S2B_19HCD_20260117_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20260117_0_L2A",
+     "hora": "2026-01-17T14:52:16.112000Z",
+     "nubes": 0.0,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20260117_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20260117_0_L2A",
+     "hora": "2026-01-17T14:52:01.543000Z",
+     "nubes": 0.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20260117_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-01-17/aguas-abajo.webp",
+    "control-maipo": "img/2026-01-17/control-maipo.webp",
+    "centro": "img/2026-01-17/centro.webp",
+    "lo-barnechea": "img/2026-01-17/lo-barnechea.webp",
+    "san-francisco": "img/2026-01-17/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-01-17/aguas-abajo.webp",
+     "agua/2026-01-17/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-01-17/control-maipo.webp",
+     "agua/2026-01-17/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2026-01-17/centro.webp",
+     "agua/2026-01-17/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2026-01-17/lo-barnechea.webp",
+     "agua/2026-01-17/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2026-01-19",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20260119_0_L2A",
+    "S2C_19HCD_20260119_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2026-01-22",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2C_19HCC_20260122_0_L2A",
+    "S2C_19HCD_20260122_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2C_19HCC_20260122_0_L2A",
+     "hora": "2026-01-22T14:52:18.778000Z",
+     "nubes": 1.8,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCC_20260122_0_L2A"
+    },
+    {
+     "id": "S2C_19HCD_20260122_0_L2A",
+     "hora": "2026-01-22T14:52:04.199000Z",
+     "nubes": 16.6,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_19HCD_20260122_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-01-22/aguas-abajo.webp",
+    "control-maipo": "img/2026-01-22/control-maipo.webp",
+    "centro": "img/2026-01-22/centro.webp",
+    "lo-barnechea": "img/2026-01-22/lo-barnechea.webp",
+    "san-francisco": "img/2026-01-22/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-01-22/aguas-abajo.webp",
+     "agua/2026-01-22/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-01-22/control-maipo.webp",
+     "agua/2026-01-22/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2026-01-22/centro.webp",
+     "agua/2026-01-22/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2026-01-22/lo-barnechea.webp",
+     "agua/2026-01-22/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 0.995,
+    "lo-barnechea": 0.962,
+    "san-francisco": 0.988
+   }
+  },
+  {
+   "fecha": "2026-01-24",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2B_19HCC_20260124_0_L2A",
+    "S2B_19HCD_20260124_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
+  },
+  {
+   "fecha": "2026-01-27",
+   "periodo": "base",
+   "estado": "con_datos",
+   "revisados": [
+    "S2B_19HCC_20260127_0_L2A",
+    "S2B_19HCD_20260127_0_L2A"
+   ],
+   "escenas": [
+    {
+     "id": "S2B_19HCC_20260127_0_L2A",
+     "hora": "2026-01-27T14:52:14.380000Z",
+     "nubes": 3.1,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCC_20260127_0_L2A"
+    },
+    {
+     "id": "S2B_19HCD_20260127_0_L2A",
+     "hora": "2026-01-27T14:51:59.792000Z",
+     "nubes": 1.5,
+     "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_19HCD_20260127_0_L2A"
+    }
+   ],
+   "imagenes": {
+    "aguas-abajo": "img/2026-01-27/aguas-abajo.webp",
+    "control-maipo": "img/2026-01-27/control-maipo.webp",
+    "centro": "img/2026-01-27/centro.webp",
+    "lo-barnechea": "img/2026-01-27/lo-barnechea.webp",
+    "san-francisco": "img/2026-01-27/san-francisco.webp"
+   },
+   "agua": {
+    "aguas-abajo": [
+     "agua/2026-01-27/aguas-abajo.webp",
+     "agua/2026-01-27/aguas-abajo-foto.webp"
+    ],
+    "control-maipo": [
+     "agua/2026-01-27/control-maipo.webp",
+     "agua/2026-01-27/control-maipo-foto.webp"
+    ],
+    "centro": [
+     "agua/2026-01-27/centro.webp",
+     "agua/2026-01-27/centro-foto.webp"
+    ],
+    "lo-barnechea": [
+     "agua/2026-01-27/lo-barnechea.webp",
+     "agua/2026-01-27/lo-barnechea-foto.webp"
+    ]
+   },
+   "metodo": 2,
+   "despejado": {
+    "aguas-abajo": 1.0,
+    "control-maipo": 1.0,
+    "centro": 1.0,
+    "lo-barnechea": 1.0,
+    "san-francisco": 1.0
+   }
+  },
+  {
+   "fecha": "2026-01-29",
+   "periodo": "base",
+   "estado": "sin_cobertura",
+   "revisados": [
+    "S2C_19HCC_20260129_0_L2A",
+    "S2C_19HCD_20260129_0_L2A"
+   ],
+   "escenas": [],
+   "imagenes": {},
+   "agua": {},
+   "metodo": 2
   },
   {
    "fecha": "2026-10-01",
